@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="workshop_background">#10151D</color>
+    <color name="workshop_surface">#19222D</color>
+    <color name="workshop_border">#304355</color>
+    <color name="workshop_divider">#273443</color>
+    <color name="workshop_text">#F4F7FA</color>
+    <color name="workshop_secondary">#B0BECE</color>
+    <color name="workshop_hint">#93A6BA</color>
+    <color name="workshop_accent">#68E8B8</color>
+    <color name="workshop_on_accent">#10271F</color>
+    <color name="workshop_rank_background">#203E36</color>
 </resources>

@@ -1,0 +1,65 @@
+<resources>
+    <style name="WorkshopText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textColor">@color/workshop_text</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+    <style name="WorkshopHeading" parent="WorkshopText">
+        <item name="android:textSize">30sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="WorkshopBody" parent="WorkshopText">
+        <item name="android:textColor">@color/workshop_secondary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:lineSpacingExtra">5dp</item>
+    </style>
+    <style name="WorkshopLabel" parent="WorkshopText">
+        <item name="android:textColor">@color/workshop_secondary</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+    <style name="WorkshopButton" parent="Widget.Material3.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="cornerRadius">13dp</item>
+        <item name="backgroundTint">@color/workshop_accent</item>
+        <item name="android:textColor">@color/workshop_on_accent</item>
+    </style>
+    <style name="WorkshopSecondaryButton" parent="WorkshopButton">
+        <item name="backgroundTint">@color/workshop_surface</item>
+        <item name="android:textColor">@color/workshop_text</item>
+        <item name="strokeColor">@color/workshop_border</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+    <style name="WorkshopInput" parent="Widget.AppCompat.EditText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">54dp</item>
+        <item name="android:padding">14dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/workshop_text</item>
+        <item name="android:textColorHint">@color/workshop_hint</item>
+        <item name="android:background">@drawable/background_input</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:saveEnabled">false</item>
+    </style>
+    <style name="WorkshopSection" parent="WorkshopText">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_marginTop">40dp</item>
+        <item name="android:layout_marginBottom">12dp</item>
+    </style>
+</resources>

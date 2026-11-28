@@ -1,9 +1,17 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.PocketPCWorkshop" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+<resources>
+    <style name="Base.Theme.PocketPCWorkshop" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/workshop_accent</item>
+        <item name="colorOnPrimary">@color/workshop_on_accent</item>
+        <item name="colorSurface">@color/workshop_surface</item>
+        <item name="android:colorBackground">@color/workshop_background</item>
+        <item name="android:windowBackground">@color/workshop_background</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:textColorPrimary">@color/workshop_text</item>
+        <item name="android:textColorSecondary">@color/workshop_secondary</item>
+        <item name="android:statusBarColor">@color/workshop_background</item>
+        <item name="android:navigationBarColor">@color/workshop_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
     </style>
-
     <style name="Theme.PocketPCWorkshop" parent="Base.Theme.PocketPCWorkshop" />
 </resources>

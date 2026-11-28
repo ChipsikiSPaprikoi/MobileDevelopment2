@@ -1,0 +1,25 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:minHeight="65dp" android:layout_marginBottom="8dp"
+    android:clickable="true" android:focusable="true" android:background="@drawable/background_catalog_row" android:gravity="center_vertical"
+    android:orientation="horizontal" android:padding="10dp">
+    <ImageView android:id="@+id/item_image" android:layout_width="47dp"
+        android:layout_height="47dp" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_weight="1" android:layout_marginStart="13dp"
+        android:orientation="vertical">
+        <TextView android:id="@+id/item_title" style="@style/WorkshopText"
+            android:textSize="14sp" android:textStyle="bold" />
+        <TextView android:id="@+id/item_subtitle" style="@style/WorkshopBody"
+            android:textSize="11sp" android:layout_marginTop="7dp" android:visibility="gone" />
+    </LinearLayout>
+    <TextView android:id="@+id/item_rank" style="@style/WorkshopText"
+        android:layout_width="34dp" android:layout_height="wrap_content"
+        android:minHeight="26dp" android:padding="5dp" android:layout_marginStart="8dp"
+        android:gravity="center" android:textSize="12sp" android:textStyle="bold"
+        android:textColor="@color/workshop_accent" android:background="@drawable/background_rank"
+        android:visibility="gone" />
+    <TextView android:id="@+id/item_chevron" style="@style/WorkshopText"
+        android:layout_width="22dp" android:gravity="center" android:text="@string/chevron"
+        android:textColor="@color/workshop_hint" android:textSize="24sp" />
+</LinearLayout>

@@ -1,0 +1,4231 @@
+{
+  "schemaVersion": 1,
+  "components": [
+    {
+      "id": "amd-ryzen-3-4100",
+      "category": "CPU",
+      "name": "AMD Ryzen 3 4100",
+      "manufacturer": "AMD",
+      "summary": "AM4",
+      "rank": "C",
+      "marketPrice": 4800,
+      "specifications": [
+        {
+          "type": "CORES_THREADS",
+          "value": "4 / 8"
+        },
+        {
+          "type": "FREQUENCY",
+          "value": "3,8–4,0 ГГц"
+        },
+        {
+          "type": "TDP",
+          "value": "65 Вт"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SOCKET",
+          "value": "AM4"
+        },
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR4"
+        }
+      ],
+      "sources": [
+        "https://www.amd.com/en/newsroom/press-releases/2022-3-15-amd-launches-the-ultimate-gaming-processor-brings.html"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-5500",
+      "category": "CPU",
+      "name": "AMD Ryzen 5 5500",
+      "manufacturer": "AMD",
+      "summary": "AM4",
+      "rank": "C",
+      "marketPrice": 6400,
+      "specifications": [
+        {
+          "type": "CORES_THREADS",
+          "value": "6 / 12"
+        },
+        {
+          "type": "FREQUENCY",
+          "value": "3,6–4,2 ГГц"
+        },
+        {
+          "type": "TDP",
+          "value": "65 Вт"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SOCKET",
+          "value": "AM4"
+        },
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR4"
+        }
+      ],
+      "sources": [
+        "https://www.amd.com/en/newsroom/press-releases/2022-3-15-amd-launches-the-ultimate-gaming-processor-brings.html"
+      ]
+    },
+    {
+      "id": "amd-ryzen-5-5600",
+      "category": "CPU",
+      "name": "AMD Ryzen 5 5600",
+      "manufacturer": "AMD",
+      "summary": "AM4",
+      "rank": "B",
+      "marketPrice": 8500,
+      "specifications": [
+        {
+          "type": "CORES_THREADS",
+          "value": "6 / 12"
+        },
+        {
+          "type": "FREQUENCY",
+          "value": "3,5–4,4 ГГц"
+        },
+        {
+          "type": "TDP",
+          "value": "65 Вт"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SOCKET",
+          "value": "AM4"
+        },
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR4"
+        }
+      ],
+      "sources": [
+        "https://www.amd.com/en/newsroom/press-releases/2022-3-15-amd-launches-the-ultimate-gaming-processor-brings.html"
+      ]
+    },
+    {
+      "id": "intel-core-i5-12400f",
+      "category": "CPU",
+      "name": "Intel Core i5-12400F",
+      "manufacturer": "Intel",
+      "summary": "LGA1700",
+      "rank": "B",
+      "marketPrice": 9600,
+      "specifications": [
+        {
+          "type": "CORES_THREADS",
+          "value": "6 / 12"
+        },
+        {
+          "type": "FREQUENCY",
+          "value": "2,5–4,4 ГГц (P-ядра)"
+        },
+        {
+          "type": "BASE_POWER",
+          "value": "65 Вт"
+        },
+        {
+          "type": "MAX_TURBO_POWER",
+          "value": "117 Вт"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SOCKET",
+          "value": "LGA1700"
+        },
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR4 / DDR5"
+        }
+      ],
+      "sources": [
+        "https://www.intel.com/content/www/us/en/products/sku/134587/intel-core-i512400f-processor-18m-cache-up-to-4-40-ghz/specifications.html"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-5700x",
+      "category": "CPU",
+      "name": "AMD Ryzen 7 5700X",
+      "manufacturer": "AMD",
+      "summary": "AM4",
+      "rank": "A",
+      "marketPrice": 15000,
+      "specifications": [
+        {
+          "type": "CORES_THREADS",
+          "value": "8 / 16"
+        },
+        {
+          "type": "FREQUENCY",
+          "value": "3,4–4,6 ГГц"
+        },
+        {
+          "type": "TDP",
+          "value": "65 Вт"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SOCKET",
+          "value": "AM4"
+        },
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR4"
+        }
+      ],
+      "sources": [
+        "https://www.amd.com/en/newsroom/press-releases/2022-3-15-amd-launches-the-ultimate-gaming-processor-brings.html"
+      ]
+    },
+    {
+      "id": "intel-core-i5-13400f",
+      "category": "CPU",
+      "name": "Intel Core i5-13400F",
+      "manufacturer": "Intel",
+      "summary": "LGA1700",
+      "rank": "A",
+      "marketPrice": 18500,
+      "specifications": [
+        {
+          "type": "CORES_THREADS",
+          "value": "10 / 16"
+        },
+        {
+          "type": "FREQUENCY",
+          "value": "2,5–4,6 ГГц (P-ядра)"
+        },
+        {
+          "type": "BASE_POWER",
+          "value": "65 Вт"
+        },
+        {
+          "type": "MAX_TURBO_POWER",
+          "value": "148 Вт"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SOCKET",
+          "value": "LGA1700"
+        },
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR4 / DDR5"
+        }
+      ],
+      "sources": [
+        "https://www.intel.com/content/www/us/en/products/sku/230501/intel-core-i513400f-processor-20m-cache-up-to-4-60-ghz/specifications.html"
+      ]
+    },
+    {
+      "id": "amd-ryzen-7-7800x3d",
+      "category": "CPU",
+      "name": "AMD Ryzen 7 7800X3D",
+      "manufacturer": "AMD",
+      "summary": "AM5",
+      "rank": "S",
+      "marketPrice": 37000,
+      "specifications": [
+        {
+          "type": "CORES_THREADS",
+          "value": "8 / 16"
+        },
+        {
+          "type": "FREQUENCY",
+          "value": "4,2–5,0 ГГц"
+        },
+        {
+          "type": "TDP",
+          "value": "120 Вт"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SOCKET",
+          "value": "AM5"
+        },
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR5"
+        }
+      ],
+      "sources": [
+        "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7800x3d.html"
+      ]
+    },
+    {
+      "id": "intel-core-i7-14700k",
+      "category": "CPU",
+      "name": "Intel Core i7-14700K",
+      "manufacturer": "Intel",
+      "summary": "LGA1700",
+      "rank": "S",
+      "marketPrice": 41000,
+      "specifications": [
+        {
+          "type": "CORES_THREADS",
+          "value": "20 / 28"
+        },
+        {
+          "type": "FREQUENCY",
+          "value": "3,4–5,6 ГГц (P-ядра)"
+        },
+        {
+          "type": "BASE_POWER",
+          "value": "125 Вт"
+        },
+        {
+          "type": "MAX_TURBO_POWER",
+          "value": "253 Вт"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SOCKET",
+          "value": "LGA1700"
+        },
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR4 / DDR5"
+        }
+      ],
+      "sources": [
+        "https://www.intel.com/content/www/us/en/products/sku/236783/intel-core-i7-processor-14700k-33m-cache-up-to-5-60-ghz/specifications.html"
+      ]
+    },
+    {
+      "id": "amd-ryzen-9-7950x3d",
+      "category": "CPU",
+      "name": "AMD Ryzen 9 7950X3D",
+      "manufacturer": "AMD",
+      "summary": "AM5",
+      "rank": "S_PLUS",
+      "marketPrice": 58000,
+      "specifications": [
+        {
+          "type": "CORES_THREADS",
+          "value": "16 / 32"
+        },
+        {
+          "type": "FREQUENCY",
+          "value": "4,2–5,7 ГГц"
+        },
+        {
+          "type": "TDP",
+          "value": "120 Вт"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SOCKET",
+          "value": "AM5"
+        },
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR5"
+        }
+      ],
+      "sources": [
+        "https://shop-us-en.amd.com/amd-ryzen-9-7950x3d-processor/"
+      ]
+    },
+    {
+      "id": "intel-core-i9-14900k",
+      "category": "CPU",
+      "name": "Intel Core i9-14900K",
+      "manufacturer": "Intel",
+      "summary": "LGA1700",
+      "rank": "S_PLUS",
+      "marketPrice": 55000,
+      "specifications": [
+        {
+          "type": "CORES_THREADS",
+          "value": "24 / 32"
+        },
+        {
+          "type": "FREQUENCY",
+          "value": "3,2–6,0 ГГц (P-ядра)"
+        },
+        {
+          "type": "BASE_POWER",
+          "value": "125 Вт"
+        },
+        {
+          "type": "MAX_TURBO_POWER",
+          "value": "253 Вт"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SOCKET",
+          "value": "LGA1700"
+        },
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR4 / DDR5"
+        }
+      ],
+      "sources": [
+        "https://www.intel.com/content/www/us/en/products/sku/236773/intel-core-i9-processor-14900k-36m-cache-up-to-6-00-ghz/specifications.html"
+      ]
+    },
+    {
+      "id": "msi-gtx-1650-d6-ventus-xs-ocv1",
+      "category": "GPU",
+      "name": "GeForce GTX 1650 D6 VENTUS XS OCV1",
+      "manufacturer": "MSI",
+      "summary": "4 ГБ GDDR6",
+      "rank": "C",
+      "marketPrice": 11000,
+      "specifications": [
+        {
+          "type": "VIDEO_MEMORY",
+          "value": "4 ГБ GDDR6"
+        },
+        {
+          "type": "MEMORY_BUS",
+          "value": "128 бит"
+        },
+        {
+          "type": "BOOST_FREQUENCY",
+          "value": "До 1620 МГц"
+        },
+        {
+          "type": "POWER",
+          "value": "75 Вт"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "INTERFACE",
+          "value": "PCIe 3.0 x16"
+        },
+        {
+          "type": "RECOMMENDED_PSU",
+          "value": "От 300 Вт"
+        },
+        {
+          "type": "DIMENSIONS",
+          "value": "179 × 115 × 42 мм"
+        },
+        {
+          "type": "POWER_CONNECTORS",
+          "value": "1 × 6-pin"
+        }
+      ],
+      "sources": [
+        "https://us.msi.com/Graphics-Card/GeForce-GTX-1650-D6-VENTUS-XS-OCV1/Specification"
+      ]
+    },
+    {
+      "id": "sapphire-pulse-rx-6400",
+      "category": "GPU",
+      "name": "PULSE Radeon RX 6400",
+      "manufacturer": "Sapphire",
+      "summary": "4 ГБ GDDR6",
+      "rank": "C",
+      "marketPrice": 10500,
+      "specifications": [
+        {
+          "type": "VIDEO_MEMORY",
+          "value": "4 ГБ GDDR6"
+        },
+        {
+          "type": "MEMORY_BUS",
+          "value": "64 бит"
+        },
+        {
+          "type": "BOOST_FREQUENCY",
+          "value": "До 2321 МГц"
+        },
+        {
+          "type": "POWER",
+          "value": "55 Вт"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "INTERFACE",
+          "value": "PCIe 4.0 x4"
+        },
+        {
+          "type": "RECOMMENDED_PSU",
+          "value": "От 350 Вт"
+        },
+        {
+          "type": "DIMENSIONS",
+          "value": "170 × 56,2 × 17,2 мм"
+        },
+        {
+          "type": "POWER_CONNECTORS",
+          "value": "Не требуется"
+        }
+      ],
+      "sources": [
+        "https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-6400-4g-gddr6"
+      ]
+    },
+    {
+      "id": "msi-geforce-rtx-3060",
+      "category": "GPU",
+      "name": "GeForce RTX 3060 VENTUS 2X 12G OC",
+      "manufacturer": "MSI",
+      "summary": "12 ГБ GDDR6",
+      "rank": "B",
+      "marketPrice": 26000,
+      "specifications": [
+        {
+          "type": "VIDEO_MEMORY",
+          "value": "12 ГБ GDDR6"
+        },
+        {
+          "type": "MEMORY_BUS",
+          "value": "192 бит"
+        },
+        {
+          "type": "BOOST_FREQUENCY",
+          "value": "До 1807 МГц"
+        },
+        {
+          "type": "POWER",
+          "value": "170 Вт"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "INTERFACE",
+          "value": "PCIe 4.0 x16"
+        },
+        {
+          "type": "RECOMMENDED_PSU",
+          "value": "От 550 Вт"
+        },
+        {
+          "type": "DIMENSIONS",
+          "value": "235 × 124 × 42 мм"
+        },
+        {
+          "type": "POWER_CONNECTORS",
+          "value": "1 × 8-pin"
+        }
+      ],
+      "sources": [
+        "https://us.msi.com/Graphics-Card/GeForce-RTX-3060-VENTUS-2X-12G-OC/Specification"
+      ]
+    },
+    {
+      "id": "sapphire-pulse-rx-6600",
+      "category": "GPU",
+      "name": "PULSE Radeon RX 6600",
+      "manufacturer": "Sapphire",
+      "summary": "8 ГБ GDDR6",
+      "rank": "B",
+      "marketPrice": 22500,
+      "specifications": [
+        {
+          "type": "VIDEO_MEMORY",
+          "value": "8 ГБ GDDR6"
+        },
+        {
+          "type": "MEMORY_BUS",
+          "value": "128 бит"
+        },
+        {
+          "type": "BOOST_FREQUENCY",
+          "value": "До 2491 МГц"
+        },
+        {
+          "type": "POWER",
+          "value": "140 Вт"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "INTERFACE",
+          "value": "PCIe 4.0 x8"
+        },
+        {
+          "type": "RECOMMENDED_PSU",
+          "value": "От 500 Вт"
+        },
+        {
+          "type": "DIMENSIONS",
+          "value": "193 × 120,05 × 40,05 мм"
+        },
+        {
+          "type": "POWER_CONNECTORS",
+          "value": "1 × 8-pin"
+        }
+      ],
+      "sources": [
+        "https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-6600-8g-gddr6"
+      ]
+    },
+    {
+      "id": "msi-rtx-4060-ventus-2x-black-8g-oc",
+      "category": "GPU",
+      "name": "GeForce RTX 4060 VENTUS 2X BLACK 8G OC",
+      "manufacturer": "MSI",
+      "summary": "8 ГБ GDDR6",
+      "rank": "A",
+      "marketPrice": 32000,
+      "specifications": [
+        {
+          "type": "VIDEO_MEMORY",
+          "value": "8 ГБ GDDR6"
+        },
+        {
+          "type": "MEMORY_BUS",
+          "value": "128 бит"
+        },
+        {
+          "type": "BOOST_FREQUENCY",
+          "value": "До 2490 МГц"
+        },
+        {
+          "type": "POWER",
+          "value": "115–120 Вт"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "INTERFACE",
+          "value": "PCIe 4.0 x8"
+        },
+        {
+          "type": "RECOMMENDED_PSU",
+          "value": "От 550 Вт"
+        },
+        {
+          "type": "DIMENSIONS",
+          "value": "199 × 120 × 41 мм"
+        },
+        {
+          "type": "POWER_CONNECTORS",
+          "value": "1 × 8-pin"
+        }
+      ],
+      "sources": [
+        "https://storage-asset.msi.com/datasheet/vga/us/GeForce-RTX-4060-VENTUS-2X-BLACK-8G-OC.pdf"
+      ]
+    },
+    {
+      "id": "sapphire-pulse-rx-7600",
+      "category": "GPU",
+      "name": "PULSE Radeon RX 7600",
+      "manufacturer": "Sapphire",
+      "summary": "8 ГБ GDDR6",
+      "rank": "A",
+      "marketPrice": 28500,
+      "specifications": [
+        {
+          "type": "VIDEO_MEMORY",
+          "value": "8 ГБ GDDR6"
+        },
+        {
+          "type": "MEMORY_BUS",
+          "value": "128 бит"
+        },
+        {
+          "type": "BOOST_FREQUENCY",
+          "value": "До 2755 МГц"
+        },
+        {
+          "type": "POWER",
+          "value": "185 Вт"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "INTERFACE",
+          "value": "PCIe 4.0 x8"
+        },
+        {
+          "type": "RECOMMENDED_PSU",
+          "value": "От 550 Вт"
+        },
+        {
+          "type": "DIMENSIONS",
+          "value": "240 × 107,1 × 44,07 мм"
+        },
+        {
+          "type": "POWER_CONNECTORS",
+          "value": "1 × 8-pin"
+        }
+      ],
+      "sources": [
+        "https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-7600-8g-gddr6"
+      ]
+    },
+    {
+      "id": "msi-rtx-4070-super-ventus-2x-oc",
+      "category": "GPU",
+      "name": "GeForce RTX 4070 SUPER 12G VENTUS 2X OC",
+      "manufacturer": "MSI",
+      "summary": "12 ГБ GDDR6X",
+      "rank": "S",
+      "marketPrice": 65000,
+      "specifications": [
+        {
+          "type": "VIDEO_MEMORY",
+          "value": "12 ГБ GDDR6X"
+        },
+        {
+          "type": "MEMORY_BUS",
+          "value": "192 бит"
+        },
+        {
+          "type": "BOOST_FREQUENCY",
+          "value": "До 2505 МГц"
+        },
+        {
+          "type": "POWER",
+          "value": "220 Вт"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "INTERFACE",
+          "value": "PCIe 4.0 x16"
+        },
+        {
+          "type": "RECOMMENDED_PSU",
+          "value": "От 650 Вт"
+        },
+        {
+          "type": "DIMENSIONS",
+          "value": "242 × 125 × 43 мм"
+        },
+        {
+          "type": "POWER_CONNECTORS",
+          "value": "1 × 16-pin"
+        }
+      ],
+      "sources": [
+        "https://www.msi.com/Graphics-Card/GeForce-RTX-4070-SUPER-12G-VENTUS-2X-OC/Specification"
+      ]
+    },
+    {
+      "id": "sapphire-pulse-rx-7800-xt",
+      "category": "GPU",
+      "name": "PULSE Radeon RX 7800 XT",
+      "manufacturer": "Sapphire",
+      "summary": "16 ГБ GDDR6",
+      "rank": "S",
+      "marketPrice": 57000,
+      "specifications": [
+        {
+          "type": "VIDEO_MEMORY",
+          "value": "16 ГБ GDDR6"
+        },
+        {
+          "type": "MEMORY_BUS",
+          "value": "256 бит"
+        },
+        {
+          "type": "BOOST_FREQUENCY",
+          "value": "До 2430 МГц"
+        },
+        {
+          "type": "POWER",
+          "value": "266 Вт"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "INTERFACE",
+          "value": "PCIe 4.0 x16"
+        },
+        {
+          "type": "RECOMMENDED_PSU",
+          "value": "От 700 Вт"
+        },
+        {
+          "type": "DIMENSIONS",
+          "value": "280 × 128,75 × 52,57 мм"
+        },
+        {
+          "type": "POWER_CONNECTORS",
+          "value": "2 × 8-pin"
+        }
+      ],
+      "sources": [
+        "https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-7800-xt-16g-gddr6"
+      ]
+    },
+    {
+      "id": "msi-rtx-4090-ventus-3x-24g-oc",
+      "category": "GPU",
+      "name": "GeForce RTX 4090 VENTUS 3X 24G OC",
+      "manufacturer": "MSI",
+      "summary": "24 ГБ GDDR6X",
+      "rank": "S_PLUS",
+      "marketPrice": 180000,
+      "specifications": [
+        {
+          "type": "VIDEO_MEMORY",
+          "value": "24 ГБ GDDR6X"
+        },
+        {
+          "type": "MEMORY_BUS",
+          "value": "384 бит"
+        },
+        {
+          "type": "BOOST_FREQUENCY",
+          "value": "До 2550 МГц"
+        },
+        {
+          "type": "POWER",
+          "value": "450 Вт"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "INTERFACE",
+          "value": "PCIe 4.0 x16"
+        },
+        {
+          "type": "RECOMMENDED_PSU",
+          "value": "От 850 Вт"
+        },
+        {
+          "type": "DIMENSIONS",
+          "value": "322 × 136 × 62 мм"
+        },
+        {
+          "type": "POWER_CONNECTORS",
+          "value": "1 × 16-pin"
+        }
+      ],
+      "sources": [
+        "https://de.msi.com/Graphics-Card/GeForce-RTX-4090-VENTUS-3X-24G-OC/Specification"
+      ]
+    },
+    {
+      "id": "sapphire-pulse-rx-7900-xtx",
+      "category": "GPU",
+      "name": "PULSE Radeon RX 7900 XTX",
+      "manufacturer": "Sapphire",
+      "summary": "24 ГБ GDDR6",
+      "rank": "S_PLUS",
+      "marketPrice": 100000,
+      "specifications": [
+        {
+          "type": "VIDEO_MEMORY",
+          "value": "24 ГБ GDDR6"
+        },
+        {
+          "type": "MEMORY_BUS",
+          "value": "384 бит"
+        },
+        {
+          "type": "BOOST_FREQUENCY",
+          "value": "До 2525 МГц"
+        },
+        {
+          "type": "POWER",
+          "value": "370 Вт"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "INTERFACE",
+          "value": "PCIe 4.0 x16"
+        },
+        {
+          "type": "RECOMMENDED_PSU",
+          "value": "От 800 Вт"
+        },
+        {
+          "type": "DIMENSIONS",
+          "value": "313 × 133,75 × 52,67 мм"
+        },
+        {
+          "type": "POWER_CONNECTORS",
+          "value": "3 × 8-pin"
+        }
+      ],
+      "sources": [
+        "https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-7900-xtx-24g-gddr6"
+      ]
+    },
+    {
+      "id": "kingston-valueram-4gb-2666",
+      "category": "RAM",
+      "name": "Kingston ValueRAM 4 ГБ DDR4-2666",
+      "manufacturer": "Kingston",
+      "summary": "DDR4 · 4 ГБ",
+      "rank": "C",
+      "marketPrice": 1100,
+      "specifications": [
+        {
+          "type": "PART_NUMBER",
+          "value": "KVR26N19S6/4"
+        },
+        {
+          "type": "RAM_CAPACITY",
+          "value": "4 ГБ"
+        },
+        {
+          "type": "RAM_MODULES",
+          "value": "1 × 4 ГБ"
+        },
+        {
+          "type": "RAM_SPEED",
+          "value": "2666 МТ/с (JEDEC)"
+        },
+        {
+          "type": "RAM_TIMINGS",
+          "value": "CL19"
+        },
+        {
+          "type": "VOLTAGE",
+          "value": "1,2 В"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR4"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "DIMM, 288 контактов"
+        }
+      ],
+      "sources": [
+        "https://www.kingston.com/datasheets/KVR26N19S6_4.pdf"
+      ]
+    },
+    {
+      "id": "kingston-valueram-8gb-3200",
+      "category": "RAM",
+      "name": "Kingston ValueRAM 8 ГБ DDR4-3200",
+      "manufacturer": "Kingston",
+      "summary": "DDR4 · 8 ГБ",
+      "rank": "C",
+      "marketPrice": 1800,
+      "specifications": [
+        {
+          "type": "PART_NUMBER",
+          "value": "KVR32N22S6/8"
+        },
+        {
+          "type": "RAM_CAPACITY",
+          "value": "8 ГБ"
+        },
+        {
+          "type": "RAM_MODULES",
+          "value": "1 × 8 ГБ"
+        },
+        {
+          "type": "RAM_SPEED",
+          "value": "3200 МТ/с (JEDEC)"
+        },
+        {
+          "type": "RAM_TIMINGS",
+          "value": "CL22"
+        },
+        {
+          "type": "VOLTAGE",
+          "value": "1,2 В"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR4"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "DIMM, 288 контактов"
+        }
+      ],
+      "sources": [
+        "https://www.kingston.com/datasheets/KVR32N22S6_8.pdf"
+      ]
+    },
+    {
+      "id": "kingston-fury-beast",
+      "category": "RAM",
+      "name": "Kingston FURY Beast 16 ГБ (2×8) DDR4-3200",
+      "manufacturer": "Kingston",
+      "summary": "DDR4 · 16 ГБ",
+      "rank": "B",
+      "marketPrice": 4200,
+      "specifications": [
+        {
+          "type": "PART_NUMBER",
+          "value": "KF432C16BBK2/16"
+        },
+        {
+          "type": "RAM_CAPACITY",
+          "value": "16 ГБ"
+        },
+        {
+          "type": "RAM_MODULES",
+          "value": "2 × 8 ГБ"
+        },
+        {
+          "type": "RAM_SPEED",
+          "value": "3200 МТ/с (XMP 2.0)"
+        },
+        {
+          "type": "RAM_TIMINGS",
+          "value": "CL16"
+        },
+        {
+          "type": "VOLTAGE",
+          "value": "1,35 В"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR4"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "DIMM, 288 контактов"
+        }
+      ],
+      "sources": [
+        "https://www.kingston.com/datasheets/KF432C16BBK2_16.pdf"
+      ]
+    },
+    {
+      "id": "kingston-fury-beast-16gb-single-3200",
+      "category": "RAM",
+      "name": "Kingston FURY Beast 16 ГБ (1×16) DDR4-3200",
+      "manufacturer": "Kingston",
+      "summary": "DDR4 · 16 ГБ",
+      "rank": "B",
+      "marketPrice": 3900,
+      "specifications": [
+        {
+          "type": "PART_NUMBER",
+          "value": "KF432C16BB/16"
+        },
+        {
+          "type": "RAM_CAPACITY",
+          "value": "16 ГБ"
+        },
+        {
+          "type": "RAM_MODULES",
+          "value": "1 × 16 ГБ"
+        },
+        {
+          "type": "RAM_SPEED",
+          "value": "3200 МТ/с (XMP 2.0)"
+        },
+        {
+          "type": "RAM_TIMINGS",
+          "value": "CL16"
+        },
+        {
+          "type": "VOLTAGE",
+          "value": "1,35 В"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR4"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "DIMM, 288 контактов"
+        }
+      ],
+      "sources": [
+        "https://www.kingston.com/datasheets/KF432C16BB_16.pdf"
+      ]
+    },
+    {
+      "id": "kingston-fury-beast-32gb-3600",
+      "category": "RAM",
+      "name": "Kingston FURY Beast 32 ГБ DDR4-3600",
+      "manufacturer": "Kingston",
+      "summary": "DDR4 · 32 ГБ",
+      "rank": "A",
+      "marketPrice": 7500,
+      "specifications": [
+        {
+          "type": "PART_NUMBER",
+          "value": "KF436C18BBK2/32"
+        },
+        {
+          "type": "RAM_CAPACITY",
+          "value": "32 ГБ"
+        },
+        {
+          "type": "RAM_MODULES",
+          "value": "2 × 16 ГБ"
+        },
+        {
+          "type": "RAM_SPEED",
+          "value": "3600 МТ/с (XMP 2.0)"
+        },
+        {
+          "type": "RAM_TIMINGS",
+          "value": "CL18"
+        },
+        {
+          "type": "VOLTAGE",
+          "value": "1,35 В"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR4"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "DIMM, 288 контактов"
+        }
+      ],
+      "sources": [
+        "https://www.kingston.com/datasheets/KF436C18BBK2_32.pdf"
+      ]
+    },
+    {
+      "id": "kingston-fury-beast-64gb-3600",
+      "category": "RAM",
+      "name": "Kingston FURY Beast 64 ГБ DDR4-3600",
+      "manufacturer": "Kingston",
+      "summary": "DDR4 · 64 ГБ",
+      "rank": "A",
+      "marketPrice": 14000,
+      "specifications": [
+        {
+          "type": "PART_NUMBER",
+          "value": "KF436C18BBK2/64"
+        },
+        {
+          "type": "RAM_CAPACITY",
+          "value": "64 ГБ"
+        },
+        {
+          "type": "RAM_MODULES",
+          "value": "2 × 32 ГБ"
+        },
+        {
+          "type": "RAM_SPEED",
+          "value": "3600 МТ/с (XMP 2.0)"
+        },
+        {
+          "type": "RAM_TIMINGS",
+          "value": "CL18"
+        },
+        {
+          "type": "VOLTAGE",
+          "value": "1,35 В"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR4"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "DIMM, 288 контактов"
+        }
+      ],
+      "sources": [
+        "https://www.kingston.com/datasheets/KF436C18BBK2_64.pdf"
+      ]
+    },
+    {
+      "id": "kingston-fury-beast-32gb-6000",
+      "category": "RAM",
+      "name": "Kingston FURY Beast 32 ГБ DDR5-6000",
+      "manufacturer": "Kingston",
+      "summary": "DDR5 · 32 ГБ",
+      "rank": "S",
+      "marketPrice": 11500,
+      "specifications": [
+        {
+          "type": "PART_NUMBER",
+          "value": "KF560C36BBEK2-32"
+        },
+        {
+          "type": "RAM_CAPACITY",
+          "value": "32 ГБ"
+        },
+        {
+          "type": "RAM_MODULES",
+          "value": "2 × 16 ГБ"
+        },
+        {
+          "type": "RAM_SPEED",
+          "value": "6000 МТ/с (EXPO / XMP 3.0)"
+        },
+        {
+          "type": "RAM_TIMINGS",
+          "value": "CL36"
+        },
+        {
+          "type": "VOLTAGE",
+          "value": "1,35 В"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR5"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "DIMM, 288 контактов"
+        }
+      ],
+      "sources": [
+        "https://www.kingston.com/datasheets/KF560C36BBEK2-32.pdf"
+      ]
+    },
+    {
+      "id": "kingston-fury-beast-64gb-6000",
+      "category": "RAM",
+      "name": "Kingston FURY Beast 64 ГБ DDR5-6000",
+      "manufacturer": "Kingston",
+      "summary": "DDR5 · 64 ГБ",
+      "rank": "S",
+      "marketPrice": 20500,
+      "specifications": [
+        {
+          "type": "PART_NUMBER",
+          "value": "KF560C36BBEK2-64"
+        },
+        {
+          "type": "RAM_CAPACITY",
+          "value": "64 ГБ"
+        },
+        {
+          "type": "RAM_MODULES",
+          "value": "2 × 32 ГБ"
+        },
+        {
+          "type": "RAM_SPEED",
+          "value": "6000 МТ/с (EXPO / XMP 3.0)"
+        },
+        {
+          "type": "RAM_TIMINGS",
+          "value": "CL36"
+        },
+        {
+          "type": "VOLTAGE",
+          "value": "1,35 В"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR5"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "DIMM, 288 контактов"
+        }
+      ],
+      "sources": [
+        "https://www.kingston.com/datasheets/KF560C36BBEK2-64.pdf"
+      ]
+    },
+    {
+      "id": "kingston-fury-beast-32gb-6400",
+      "category": "RAM",
+      "name": "Kingston FURY Beast 32 ГБ DDR5-6400",
+      "manufacturer": "Kingston",
+      "summary": "DDR5 · 32 ГБ",
+      "rank": "S_PLUS",
+      "marketPrice": 15500,
+      "specifications": [
+        {
+          "type": "PART_NUMBER",
+          "value": "KF564C32BBEK2-32"
+        },
+        {
+          "type": "RAM_CAPACITY",
+          "value": "32 ГБ"
+        },
+        {
+          "type": "RAM_MODULES",
+          "value": "2 × 16 ГБ"
+        },
+        {
+          "type": "RAM_SPEED",
+          "value": "6400 МТ/с (EXPO / XMP 3.0)"
+        },
+        {
+          "type": "RAM_TIMINGS",
+          "value": "CL32"
+        },
+        {
+          "type": "VOLTAGE",
+          "value": "1,4 В"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR5"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "DIMM, 288 контактов"
+        }
+      ],
+      "sources": [
+        "https://www.kingston.com/datasheets/KF564C32BBEK2-32.pdf"
+      ]
+    },
+    {
+      "id": "kingston-fury-beast-64gb-6400",
+      "category": "RAM",
+      "name": "Kingston FURY Beast 64 ГБ DDR5-6400",
+      "manufacturer": "Kingston",
+      "summary": "DDR5 · 64 ГБ",
+      "rank": "S_PLUS",
+      "marketPrice": 26000,
+      "specifications": [
+        {
+          "type": "PART_NUMBER",
+          "value": "KF564C32BBEK2-64"
+        },
+        {
+          "type": "RAM_CAPACITY",
+          "value": "64 ГБ"
+        },
+        {
+          "type": "RAM_MODULES",
+          "value": "2 × 32 ГБ"
+        },
+        {
+          "type": "RAM_SPEED",
+          "value": "6400 МТ/с (EXPO / XMP 3.0)"
+        },
+        {
+          "type": "RAM_TIMINGS",
+          "value": "CL32"
+        },
+        {
+          "type": "VOLTAGE",
+          "value": "1,4 В"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR5"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "DIMM, 288 контактов"
+        }
+      ],
+      "sources": [
+        "https://www.kingston.com/datasheets/KF564C32BBEK2-64.pdf"
+      ]
+    },
+    {
+      "id": "msi-a320m-a-pro",
+      "category": "MOTHERBOARD",
+      "name": "MSI A320M-A PRO",
+      "manufacturer": "MSI",
+      "summary": "AM4 · microATX",
+      "rank": "C",
+      "marketPrice": 4800,
+      "specifications": [
+        {
+          "type": "CHIPSET",
+          "value": "AMD A320"
+        },
+        {
+          "type": "MEMORY_SLOTS",
+          "value": "2"
+        },
+        {
+          "type": "MAX_MEMORY",
+          "value": "64 ГБ"
+        },
+        {
+          "type": "M2_SLOTS",
+          "value": "0"
+        },
+        {
+          "type": "SATA_PORTS",
+          "value": "4 × SATA 6 Гбит/с"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SOCKET",
+          "value": "AM4"
+        },
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR4"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "microATX"
+        },
+        {
+          "type": "PCIE_SLOT",
+          "value": "PCIe 3.0 x16"
+        }
+      ],
+      "sources": [
+        "https://www.msi.com/Motherboard/A320M-A-PRO/Specification"
+      ]
+    },
+    {
+      "id": "msi-pro-h610m-g-ddr4",
+      "category": "MOTHERBOARD",
+      "name": "MSI PRO H610M-G DDR4",
+      "manufacturer": "MSI",
+      "summary": "LGA1700 · microATX",
+      "rank": "C",
+      "marketPrice": 6500,
+      "specifications": [
+        {
+          "type": "CHIPSET",
+          "value": "Intel H610"
+        },
+        {
+          "type": "MEMORY_SLOTS",
+          "value": "2"
+        },
+        {
+          "type": "MAX_MEMORY",
+          "value": "64 ГБ"
+        },
+        {
+          "type": "M2_SLOTS",
+          "value": "1 (PCIe 3.0 / SATA)"
+        },
+        {
+          "type": "SATA_PORTS",
+          "value": "4 × SATA 6 Гбит/с"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SOCKET",
+          "value": "LGA1700"
+        },
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR4"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "microATX"
+        },
+        {
+          "type": "PCIE_SLOT",
+          "value": "PCIe 4.0 x16"
+        }
+      ],
+      "sources": [
+        "https://www.msi.com/Motherboard/PRO-H610M-G-DDR4/Specification"
+      ]
+    },
+    {
+      "id": "msi-b550m-pro-vdh",
+      "category": "MOTHERBOARD",
+      "name": "MSI B550M PRO-VDH",
+      "manufacturer": "MSI",
+      "summary": "AM4 · microATX",
+      "rank": "B",
+      "marketPrice": 9000,
+      "specifications": [
+        {
+          "type": "CHIPSET",
+          "value": "AMD B550"
+        },
+        {
+          "type": "MEMORY_SLOTS",
+          "value": "4"
+        },
+        {
+          "type": "MAX_MEMORY",
+          "value": "128 ГБ"
+        },
+        {
+          "type": "M2_SLOTS",
+          "value": "2 (PCIe 4.0 / 3.0)"
+        },
+        {
+          "type": "SATA_PORTS",
+          "value": "4 × SATA 6 Гбит/с"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SOCKET",
+          "value": "AM4"
+        },
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR4"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "microATX"
+        },
+        {
+          "type": "PCIE_SLOT",
+          "value": "PCIe 4.0 x16 (зависит от CPU)"
+        }
+      ],
+      "sources": [
+        "https://www.msi.com/Motherboard/B550M-PRO-VDH/Specification"
+      ]
+    },
+    {
+      "id": "asus-prime-b450m-a-ii",
+      "category": "MOTHERBOARD",
+      "name": "ASUS PRIME B450M-A II",
+      "manufacturer": "ASUS",
+      "summary": "AM4 · microATX",
+      "rank": "B",
+      "marketPrice": 7500,
+      "specifications": [
+        {
+          "type": "CHIPSET",
+          "value": "AMD B450"
+        },
+        {
+          "type": "MEMORY_SLOTS",
+          "value": "4"
+        },
+        {
+          "type": "MAX_MEMORY",
+          "value": "128 ГБ"
+        },
+        {
+          "type": "M2_SLOTS",
+          "value": "1 (PCIe 3.0 / SATA)"
+        },
+        {
+          "type": "SATA_PORTS",
+          "value": "6 × SATA 6 Гбит/с"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SOCKET",
+          "value": "AM4"
+        },
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR4"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "microATX"
+        },
+        {
+          "type": "PCIE_SLOT",
+          "value": "PCIe 3.0 x16"
+        }
+      ],
+      "sources": [
+        "https://www.asus.com/us/motherboards-components/motherboards/prime/prime-b450m-a-ii/techspec/"
+      ]
+    },
+    {
+      "id": "msi-pro-b760m-a-wifi-ddr4",
+      "category": "MOTHERBOARD",
+      "name": "MSI PRO B760M-A WIFI DDR4",
+      "manufacturer": "MSI",
+      "summary": "LGA1700 · microATX",
+      "rank": "A",
+      "marketPrice": 14500,
+      "specifications": [
+        {
+          "type": "CHIPSET",
+          "value": "Intel B760"
+        },
+        {
+          "type": "MEMORY_SLOTS",
+          "value": "4"
+        },
+        {
+          "type": "MAX_MEMORY",
+          "value": "128 ГБ"
+        },
+        {
+          "type": "M2_SLOTS",
+          "value": "2 (PCIe 4.0)"
+        },
+        {
+          "type": "SATA_PORTS",
+          "value": "4 × SATA 6 Гбит/с"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SOCKET",
+          "value": "LGA1700"
+        },
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR4"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "microATX"
+        },
+        {
+          "type": "PCIE_SLOT",
+          "value": "PCIe 4.0 x16"
+        }
+      ],
+      "sources": [
+        "https://jp.msi.com/Motherboard/PRO-B760M-A-WIFI-DDR4/Specification"
+      ]
+    },
+    {
+      "id": "asus-tuf-gaming-b550-plus",
+      "category": "MOTHERBOARD",
+      "name": "ASUS TUF GAMING B550-PLUS",
+      "manufacturer": "ASUS",
+      "summary": "AM4 · ATX",
+      "rank": "A",
+      "marketPrice": 14000,
+      "specifications": [
+        {
+          "type": "CHIPSET",
+          "value": "AMD B550"
+        },
+        {
+          "type": "MEMORY_SLOTS",
+          "value": "4"
+        },
+        {
+          "type": "MAX_MEMORY",
+          "value": "128 ГБ"
+        },
+        {
+          "type": "M2_SLOTS",
+          "value": "2 (PCIe 4.0 / 3.0, SATA)"
+        },
+        {
+          "type": "SATA_PORTS",
+          "value": "6 × SATA 6 Гбит/с"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SOCKET",
+          "value": "AM4"
+        },
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR4"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "PCIE_SLOT",
+          "value": "PCIe 4.0 x16 (зависит от CPU)"
+        }
+      ],
+      "sources": [
+        "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b550-plus/techspec/"
+      ]
+    },
+    {
+      "id": "msi-mag-b650-tomahawk-wifi",
+      "category": "MOTHERBOARD",
+      "name": "MSI MAG B650 TOMAHAWK WIFI",
+      "manufacturer": "MSI",
+      "summary": "AM5 · ATX",
+      "rank": "S",
+      "marketPrice": 25000,
+      "specifications": [
+        {
+          "type": "CHIPSET",
+          "value": "AMD B650"
+        },
+        {
+          "type": "MEMORY_SLOTS",
+          "value": "4"
+        },
+        {
+          "type": "MAX_MEMORY",
+          "value": "256 ГБ"
+        },
+        {
+          "type": "M2_SLOTS",
+          "value": "3 (PCIe 4.0)"
+        },
+        {
+          "type": "SATA_PORTS",
+          "value": "6 × SATA 6 Гбит/с"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SOCKET",
+          "value": "AM5"
+        },
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR5"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "PCIE_SLOT",
+          "value": "PCIe 4.0 x16"
+        }
+      ],
+      "sources": [
+        "https://www.msi.com/Motherboard/MAG-B650-TOMAHAWK-WIFI/Specification"
+      ]
+    },
+    {
+      "id": "asus-tuf-gaming-z790-plus-wifi",
+      "category": "MOTHERBOARD",
+      "name": "ASUS TUF GAMING Z790-PLUS WIFI",
+      "manufacturer": "ASUS",
+      "summary": "LGA1700 · ATX",
+      "rank": "S",
+      "marketPrice": 30000,
+      "specifications": [
+        {
+          "type": "CHIPSET",
+          "value": "Intel Z790"
+        },
+        {
+          "type": "MEMORY_SLOTS",
+          "value": "4"
+        },
+        {
+          "type": "MAX_MEMORY",
+          "value": "192 ГБ"
+        },
+        {
+          "type": "M2_SLOTS",
+          "value": "4 (PCIe 4.0)"
+        },
+        {
+          "type": "SATA_PORTS",
+          "value": "4 × SATA 6 Гбит/с"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SOCKET",
+          "value": "LGA1700"
+        },
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR5"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "PCIE_SLOT",
+          "value": "PCIe 5.0 x16"
+        }
+      ],
+      "sources": [
+        "https://www.asus.com/us/motherboards-components/motherboards/tuf-gaming/tuf-gaming-z790-plus-wifi/techspec/"
+      ]
+    },
+    {
+      "id": "asus-rog-crosshair-x670e-hero",
+      "category": "MOTHERBOARD",
+      "name": "ASUS ROG CROSSHAIR X670E HERO",
+      "manufacturer": "ASUS",
+      "summary": "AM5 · ATX",
+      "rank": "S_PLUS",
+      "marketPrice": 60000,
+      "specifications": [
+        {
+          "type": "CHIPSET",
+          "value": "AMD X670E"
+        },
+        {
+          "type": "MEMORY_SLOTS",
+          "value": "4"
+        },
+        {
+          "type": "MAX_MEMORY",
+          "value": "192 ГБ"
+        },
+        {
+          "type": "M2_SLOTS",
+          "value": "4 + 1 на плате расширения (PCIe 5.0 / 4.0)"
+        },
+        {
+          "type": "SATA_PORTS",
+          "value": "6 × SATA 6 Гбит/с"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SOCKET",
+          "value": "AM5"
+        },
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR5"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "PCIE_SLOT",
+          "value": "PCIe 5.0 x16"
+        }
+      ],
+      "sources": [
+        "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x670e-hero-model/spec/"
+      ]
+    },
+    {
+      "id": "asus-rog-maximus-z790-hero",
+      "category": "MOTHERBOARD",
+      "name": "ASUS ROG MAXIMUS Z790 HERO",
+      "manufacturer": "ASUS",
+      "summary": "LGA1700 · ATX",
+      "rank": "S_PLUS",
+      "marketPrice": 70000,
+      "specifications": [
+        {
+          "type": "CHIPSET",
+          "value": "Intel Z790"
+        },
+        {
+          "type": "MEMORY_SLOTS",
+          "value": "4"
+        },
+        {
+          "type": "MAX_MEMORY",
+          "value": "192 ГБ"
+        },
+        {
+          "type": "M2_SLOTS",
+          "value": "3 + 2 на ROG Hyper M.2 (PCIe 5.0 / 4.0)"
+        },
+        {
+          "type": "SATA_PORTS",
+          "value": "6 × SATA 6 Гбит/с"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SOCKET",
+          "value": "LGA1700"
+        },
+        {
+          "type": "MEMORY_TYPE",
+          "value": "DDR5"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "PCIE_SLOT",
+          "value": "PCIe 5.0 x16"
+        }
+      ],
+      "sources": [
+        "https://rog.asus.com/motherboards/rog-maximus/rog-maximus-z790-hero-model/spec/"
+      ]
+    },
+    {
+      "id": "kingston-a400-240gb",
+      "category": "STORAGE",
+      "name": "Kingston A400 240 ГБ",
+      "manufacturer": "Kingston",
+      "summary": "SSD · 240 ГБ",
+      "rank": "C",
+      "marketPrice": 1900,
+      "specifications": [
+        {
+          "type": "PART_NUMBER",
+          "value": "SA400S37/240G"
+        },
+        {
+          "type": "STORAGE_TYPE",
+          "value": "SSD"
+        },
+        {
+          "type": "STORAGE_CAPACITY",
+          "value": "240 ГБ"
+        },
+        {
+          "type": "READ_SPEED",
+          "value": "До 500 МБ/с"
+        },
+        {
+          "type": "WRITE_SPEED",
+          "value": "До 350 МБ/с"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "INTERFACE",
+          "value": "SATA 6 Гбит/с"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "2,5″, высота 7 мм"
+        }
+      ],
+      "sources": [
+        "https://www.kingston.com/datasheets/SA400_en.pdf"
+      ]
+    },
+    {
+      "id": "seagate-barracuda-1tb",
+      "category": "STORAGE",
+      "name": "Seagate BarraCuda 1 ТБ",
+      "manufacturer": "Seagate",
+      "summary": "HDD · 1 ТБ",
+      "rank": "C",
+      "marketPrice": 3900,
+      "specifications": [
+        {
+          "type": "PART_NUMBER",
+          "value": "ST1000DM010"
+        },
+        {
+          "type": "STORAGE_TYPE",
+          "value": "HDD"
+        },
+        {
+          "type": "STORAGE_CAPACITY",
+          "value": "1 ТБ"
+        },
+        {
+          "type": "ROTATION_SPEED",
+          "value": "7200 об/мин"
+        },
+        {
+          "type": "CACHE",
+          "value": "64 МБ"
+        },
+        {
+          "type": "TRANSFER_RATE",
+          "value": "До 210 МБ/с"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "INTERFACE",
+          "value": "SATA 6 Гбит/с"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "3,5″"
+        }
+      ],
+      "sources": [
+        "https://www.seagate.com/www-content/datasheets/pdfs/3-5-barracudaDS1900-11-1806US-en_CA.pdf"
+      ]
+    },
+    {
+      "id": "wd-blue-sn570-500gb",
+      "category": "STORAGE",
+      "name": "WD Blue SN570 500 ГБ",
+      "manufacturer": "Western Digital",
+      "summary": "SSD · 500 ГБ",
+      "rank": "B",
+      "marketPrice": 4000,
+      "specifications": [
+        {
+          "type": "PART_NUMBER",
+          "value": "WDS500G3B0C"
+        },
+        {
+          "type": "STORAGE_TYPE",
+          "value": "SSD"
+        },
+        {
+          "type": "STORAGE_CAPACITY",
+          "value": "500 ГБ"
+        },
+        {
+          "type": "READ_SPEED",
+          "value": "До 3500 МБ/с"
+        },
+        {
+          "type": "WRITE_SPEED",
+          "value": "До 2300 МБ/с"
+        },
+        {
+          "type": "ENDURANCE",
+          "value": "300 ТБ (TBW)"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "INTERFACE",
+          "value": "PCIe 3.0 x4, NVMe"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "M.2 2280"
+        }
+      ],
+      "sources": [
+        "https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/western-digital/product/internal-drives/wd-blue-nvme-ssd/product-brief-wd-blue-sn570-nvme-ssd.pdf"
+      ]
+    },
+    {
+      "id": "wd-blue-sn570",
+      "category": "STORAGE",
+      "name": "WD Blue SN570 1 ТБ",
+      "manufacturer": "Western Digital",
+      "summary": "SSD · 1 ТБ",
+      "rank": "B",
+      "marketPrice": 6500,
+      "specifications": [
+        {
+          "type": "PART_NUMBER",
+          "value": "WDS100T3B0C"
+        },
+        {
+          "type": "STORAGE_TYPE",
+          "value": "SSD"
+        },
+        {
+          "type": "STORAGE_CAPACITY",
+          "value": "1 ТБ"
+        },
+        {
+          "type": "READ_SPEED",
+          "value": "До 3500 МБ/с"
+        },
+        {
+          "type": "WRITE_SPEED",
+          "value": "До 3000 МБ/с"
+        },
+        {
+          "type": "ENDURANCE",
+          "value": "600 ТБ (TBW)"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "INTERFACE",
+          "value": "PCIe 3.0 x4, NVMe"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "M.2 2280"
+        }
+      ],
+      "sources": [
+        "https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/western-digital/product/internal-drives/wd-blue-nvme-ssd/product-brief-wd-blue-sn570-nvme-ssd.pdf"
+      ]
+    },
+    {
+      "id": "samsung-970-evo-plus-1tb",
+      "category": "STORAGE",
+      "name": "Samsung 970 EVO Plus 1 ТБ",
+      "manufacturer": "Samsung",
+      "summary": "SSD · 1 ТБ",
+      "rank": "A",
+      "marketPrice": 8500,
+      "specifications": [
+        {
+          "type": "PART_NUMBER",
+          "value": "MZ-V7S1T0"
+        },
+        {
+          "type": "STORAGE_TYPE",
+          "value": "SSD"
+        },
+        {
+          "type": "STORAGE_CAPACITY",
+          "value": "1 ТБ"
+        },
+        {
+          "type": "READ_SPEED",
+          "value": "До 3500 МБ/с"
+        },
+        {
+          "type": "WRITE_SPEED",
+          "value": "До 3300 МБ/с"
+        },
+        {
+          "type": "ENDURANCE",
+          "value": "600 ТБ (TBW)"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "INTERFACE",
+          "value": "PCIe 3.0 x4, NVMe"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "M.2 2280"
+        }
+      ],
+      "sources": [
+        "https://image.semiconductor.samsung.com/resources/data-sheet/Samsung_NVMe_SSD_970_EVO_Plus_Data_Sheet_Rev.3.0.pdf"
+      ]
+    },
+    {
+      "id": "samsung-970-evo-plus-2tb",
+      "category": "STORAGE",
+      "name": "Samsung 970 EVO Plus 2 ТБ",
+      "manufacturer": "Samsung",
+      "summary": "SSD · 2 ТБ",
+      "rank": "A",
+      "marketPrice": 14500,
+      "specifications": [
+        {
+          "type": "PART_NUMBER",
+          "value": "MZ-V7S2T0"
+        },
+        {
+          "type": "STORAGE_TYPE",
+          "value": "SSD"
+        },
+        {
+          "type": "STORAGE_CAPACITY",
+          "value": "2 ТБ"
+        },
+        {
+          "type": "READ_SPEED",
+          "value": "До 3500 МБ/с"
+        },
+        {
+          "type": "WRITE_SPEED",
+          "value": "До 3300 МБ/с"
+        },
+        {
+          "type": "ENDURANCE",
+          "value": "1200 ТБ (TBW)"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "INTERFACE",
+          "value": "PCIe 3.0 x4, NVMe"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "M.2 2280"
+        }
+      ],
+      "sources": [
+        "https://image.semiconductor.samsung.com/resources/data-sheet/Samsung_NVMe_SSD_970_EVO_Plus_Data_Sheet_Rev.3.0.pdf"
+      ]
+    },
+    {
+      "id": "samsung-990-pro-1tb",
+      "category": "STORAGE",
+      "name": "Samsung 990 PRO 1 ТБ",
+      "manufacturer": "Samsung",
+      "summary": "SSD · 1 ТБ",
+      "rank": "S",
+      "marketPrice": 11500,
+      "specifications": [
+        {
+          "type": "PART_NUMBER",
+          "value": "MZ-V9P1T0"
+        },
+        {
+          "type": "STORAGE_TYPE",
+          "value": "SSD"
+        },
+        {
+          "type": "STORAGE_CAPACITY",
+          "value": "1 ТБ"
+        },
+        {
+          "type": "READ_SPEED",
+          "value": "До 7450 МБ/с"
+        },
+        {
+          "type": "WRITE_SPEED",
+          "value": "До 6900 МБ/с"
+        },
+        {
+          "type": "ENDURANCE",
+          "value": "600 ТБ (TBW)"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "INTERFACE",
+          "value": "PCIe 4.0 x4, NVMe"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "M.2 2280"
+        }
+      ],
+      "sources": [
+        "https://download.semiconductor.samsung.com/resources/brochure/990_PRO_Series_Brouchure_Web_Version_1.0_230509.pdf"
+      ]
+    },
+    {
+      "id": "samsung-990-pro-2tb",
+      "category": "STORAGE",
+      "name": "Samsung 990 PRO 2 ТБ",
+      "manufacturer": "Samsung",
+      "summary": "SSD · 2 ТБ",
+      "rank": "S",
+      "marketPrice": 18500,
+      "specifications": [
+        {
+          "type": "PART_NUMBER",
+          "value": "MZ-V9P2T0"
+        },
+        {
+          "type": "STORAGE_TYPE",
+          "value": "SSD"
+        },
+        {
+          "type": "STORAGE_CAPACITY",
+          "value": "2 ТБ"
+        },
+        {
+          "type": "READ_SPEED",
+          "value": "До 7450 МБ/с"
+        },
+        {
+          "type": "WRITE_SPEED",
+          "value": "До 6900 МБ/с"
+        },
+        {
+          "type": "ENDURANCE",
+          "value": "1200 ТБ (TBW)"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "INTERFACE",
+          "value": "PCIe 4.0 x4, NVMe"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "M.2 2280"
+        }
+      ],
+      "sources": [
+        "https://download.semiconductor.samsung.com/resources/brochure/990_PRO_Series_Brouchure_Web_Version_1.0_230509.pdf"
+      ]
+    },
+    {
+      "id": "crucial-t700-1tb",
+      "category": "STORAGE",
+      "name": "Crucial T700 1 ТБ",
+      "manufacturer": "Crucial",
+      "summary": "SSD · 1 ТБ",
+      "rank": "S_PLUS",
+      "marketPrice": 18000,
+      "specifications": [
+        {
+          "type": "PART_NUMBER",
+          "value": "CT1000T700SSD3"
+        },
+        {
+          "type": "STORAGE_TYPE",
+          "value": "SSD"
+        },
+        {
+          "type": "STORAGE_CAPACITY",
+          "value": "1 ТБ"
+        },
+        {
+          "type": "READ_SPEED",
+          "value": "До 11700 МБ/с"
+        },
+        {
+          "type": "WRITE_SPEED",
+          "value": "До 9500 МБ/с"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "INTERFACE",
+          "value": "PCIe 5.0 x4, NVMe"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "M.2 2280"
+        },
+        {
+          "type": "HEATSINK_REQUIREMENT",
+          "value": "Требуется радиатор M.2"
+        }
+      ],
+      "sources": [
+        "https://www.crucial.com/content/dam/crucial/ssd-products/t700/flyers/product/b2c/crucial-t700-b2c-product-flyer-en.pdf"
+      ]
+    },
+    {
+      "id": "crucial-t700-2tb",
+      "category": "STORAGE",
+      "name": "Crucial T700 2 ТБ",
+      "manufacturer": "Crucial",
+      "summary": "SSD · 2 ТБ",
+      "rank": "S_PLUS",
+      "marketPrice": 28000,
+      "specifications": [
+        {
+          "type": "PART_NUMBER",
+          "value": "CT2000T700SSD3"
+        },
+        {
+          "type": "STORAGE_TYPE",
+          "value": "SSD"
+        },
+        {
+          "type": "STORAGE_CAPACITY",
+          "value": "2 ТБ"
+        },
+        {
+          "type": "READ_SPEED",
+          "value": "До 12400 МБ/с"
+        },
+        {
+          "type": "WRITE_SPEED",
+          "value": "До 11800 МБ/с"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "INTERFACE",
+          "value": "PCIe 5.0 x4, NVMe"
+        },
+        {
+          "type": "FORM_FACTOR",
+          "value": "M.2 2280"
+        },
+        {
+          "type": "HEATSINK_REQUIREMENT",
+          "value": "Требуется радиатор M.2"
+        }
+      ],
+      "sources": [
+        "https://www.crucial.com/content/dam/crucial/ssd-products/t700/flyers/product/b2c/crucial-t700-b2c-product-flyer-en.pdf"
+      ]
+    },
+    {
+      "id": "deepcool-pf400",
+      "category": "PSU",
+      "name": "DeepCool PF400",
+      "manufacturer": "DeepCool",
+      "summary": "400 Вт",
+      "rank": "C",
+      "marketPrice": 2300,
+      "specifications": [
+        {
+          "type": "POWER",
+          "value": "400 Вт"
+        },
+        {
+          "type": "EFFICIENCY",
+          "value": "80 PLUS Standard (230 В EU)"
+        },
+        {
+          "type": "MODULAR",
+          "value": "Нет"
+        },
+        {
+          "type": "FAN_SIZE",
+          "value": "120 мм"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "PSU_LENGTH",
+          "value": "140 мм"
+        },
+        {
+          "type": "POWER_CONNECTORS",
+          "value": "PCIe 6+2-pin"
+        }
+      ],
+      "sources": [
+        "https://global.deepcool.com/products/PowerSupplyUnits/powersupplyunits/2021/15142.shtml"
+      ]
+    },
+    {
+      "id": "msi-mag-a550bn",
+      "category": "PSU",
+      "name": "MSI MAG A550BN",
+      "manufacturer": "MSI",
+      "summary": "550 Вт",
+      "rank": "C",
+      "marketPrice": 3800,
+      "specifications": [
+        {
+          "type": "POWER",
+          "value": "550 Вт"
+        },
+        {
+          "type": "EFFICIENCY",
+          "value": "80 PLUS Bronze"
+        },
+        {
+          "type": "MODULAR",
+          "value": "Нет"
+        },
+        {
+          "type": "FAN_SIZE",
+          "value": "120 мм"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "PSU_LENGTH",
+          "value": "140 мм"
+        },
+        {
+          "type": "POWER_CONNECTORS",
+          "value": "PCIe 6+2-pin"
+        }
+      ],
+      "sources": [
+        "https://www.msi.com/Power-Supply/MAG-A550BN/Specification"
+      ]
+    },
+    {
+      "id": "corsair-cx650",
+      "category": "PSU",
+      "name": "Corsair CX650 (CP-9020278)",
+      "manufacturer": "Corsair",
+      "summary": "650 Вт",
+      "rank": "B",
+      "marketPrice": 5400,
+      "specifications": [
+        {
+          "type": "POWER",
+          "value": "650 Вт"
+        },
+        {
+          "type": "EFFICIENCY",
+          "value": "80 PLUS Bronze"
+        },
+        {
+          "type": "MODULAR",
+          "value": "Нет"
+        },
+        {
+          "type": "FAN_SIZE",
+          "value": "120 мм"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "PSU_LENGTH",
+          "value": "125 мм"
+        },
+        {
+          "type": "POWER_CONNECTORS",
+          "value": "PCIe 6+2-pin"
+        }
+      ],
+      "sources": [
+        "https://www.corsair.com/ww/pl/p/psu/cp-9020278-ww/cx-series-cx650-650-watt-80-plus-bronze-atx-power-supply-ww-cp-9020278-ww"
+      ]
+    },
+    {
+      "id": "corsair-cx750",
+      "category": "PSU",
+      "name": "Corsair CX750 (CP-9020279)",
+      "manufacturer": "Corsair",
+      "summary": "750 Вт",
+      "rank": "B",
+      "marketPrice": 6500,
+      "specifications": [
+        {
+          "type": "POWER",
+          "value": "750 Вт"
+        },
+        {
+          "type": "EFFICIENCY",
+          "value": "80 PLUS Bronze"
+        },
+        {
+          "type": "MODULAR",
+          "value": "Нет"
+        },
+        {
+          "type": "FAN_SIZE",
+          "value": "120 мм"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "PSU_LENGTH",
+          "value": "125 мм"
+        },
+        {
+          "type": "POWER_CONNECTORS",
+          "value": "PCIe 6+2-pin"
+        }
+      ],
+      "sources": [
+        "https://www.corsair.com/pl/pl/p/psu/cp-9020279-eu/cx-series-cx750-750-watt-80-plus-bronze-atx-power-supply-eu-cp-9020279-eu"
+      ]
+    },
+    {
+      "id": "corsair-rm750e-2025",
+      "category": "PSU",
+      "name": "Corsair RM750e (2025)",
+      "manufacturer": "Corsair",
+      "summary": "750 Вт",
+      "rank": "A",
+      "marketPrice": 9500,
+      "specifications": [
+        {
+          "type": "POWER",
+          "value": "750 Вт"
+        },
+        {
+          "type": "EFFICIENCY",
+          "value": "Cybenetics Gold"
+        },
+        {
+          "type": "MODULAR",
+          "value": "Полностью"
+        },
+        {
+          "type": "FAN_SIZE",
+          "value": "120 мм"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "PSU_LENGTH",
+          "value": "140 мм"
+        },
+        {
+          "type": "POWER_CONNECTORS",
+          "value": "PCIe 6+2-pin / 12V-2×6"
+        }
+      ],
+      "sources": [
+        "https://www.corsair.com/us/en/explorer/diy-builder/power-supply-units/corsair-rme-series-2025/"
+      ]
+    },
+    {
+      "id": "corsair-rm850e-2025",
+      "category": "PSU",
+      "name": "Corsair RM850e (2025)",
+      "manufacturer": "Corsair",
+      "summary": "850 Вт",
+      "rank": "A",
+      "marketPrice": 11000,
+      "specifications": [
+        {
+          "type": "POWER",
+          "value": "850 Вт"
+        },
+        {
+          "type": "EFFICIENCY",
+          "value": "Cybenetics Gold"
+        },
+        {
+          "type": "MODULAR",
+          "value": "Полностью"
+        },
+        {
+          "type": "FAN_SIZE",
+          "value": "120 мм"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "PSU_LENGTH",
+          "value": "140 мм"
+        },
+        {
+          "type": "POWER_CONNECTORS",
+          "value": "PCIe 6+2-pin / 12V-2×6"
+        }
+      ],
+      "sources": [
+        "https://www.corsair.com/us/en/explorer/diy-builder/power-supply-units/corsair-rme-series-2025/"
+      ]
+    },
+    {
+      "id": "corsair-rm850x-2024",
+      "category": "PSU",
+      "name": "Corsair RM850x (2024)",
+      "manufacturer": "Corsair",
+      "summary": "850 Вт",
+      "rank": "S",
+      "marketPrice": 14500,
+      "specifications": [
+        {
+          "type": "POWER",
+          "value": "850 Вт"
+        },
+        {
+          "type": "EFFICIENCY",
+          "value": "Cybenetics Gold"
+        },
+        {
+          "type": "MODULAR",
+          "value": "Полностью"
+        },
+        {
+          "type": "FAN_SIZE",
+          "value": "140 мм"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "PSU_LENGTH",
+          "value": "160 мм"
+        },
+        {
+          "type": "POWER_CONNECTORS",
+          "value": "PCIe 6+2-pin / 12V-2×6"
+        }
+      ],
+      "sources": [
+        "https://www.corsair.com/newsroom/press-release/corsair-updates-popular-rmx-series-low-noise-power-supplies-with-atx-3-1-compliance-and-native-atx-12v-2x6-connector"
+      ]
+    },
+    {
+      "id": "corsair-rm1000x-2024",
+      "category": "PSU",
+      "name": "Corsair RM1000x (2024)",
+      "manufacturer": "Corsair",
+      "summary": "1000 Вт",
+      "rank": "S",
+      "marketPrice": 17500,
+      "specifications": [
+        {
+          "type": "POWER",
+          "value": "1000 Вт"
+        },
+        {
+          "type": "EFFICIENCY",
+          "value": "Cybenetics Gold"
+        },
+        {
+          "type": "MODULAR",
+          "value": "Полностью"
+        },
+        {
+          "type": "FAN_SIZE",
+          "value": "140 мм"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "PSU_LENGTH",
+          "value": "160 мм"
+        },
+        {
+          "type": "POWER_CONNECTORS",
+          "value": "PCIe 6+2-pin / 12V-2×6"
+        }
+      ],
+      "sources": [
+        "https://www.corsair.com/newsroom/press-release/corsair-updates-popular-rmx-series-low-noise-power-supplies-with-atx-3-1-compliance-and-native-atx-12v-2x6-connector"
+      ]
+    },
+    {
+      "id": "corsair-hx1200i-2025",
+      "category": "PSU",
+      "name": "Corsair HX1200i (2025)",
+      "manufacturer": "Corsair",
+      "summary": "1200 Вт",
+      "rank": "S_PLUS",
+      "marketPrice": 30000,
+      "specifications": [
+        {
+          "type": "POWER",
+          "value": "1200 Вт"
+        },
+        {
+          "type": "EFFICIENCY",
+          "value": "Cybenetics Platinum"
+        },
+        {
+          "type": "MODULAR",
+          "value": "Полностью"
+        },
+        {
+          "type": "FAN_SIZE",
+          "value": "140 мм"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "PSU_LENGTH",
+          "value": "200 мм"
+        },
+        {
+          "type": "POWER_CONNECTORS",
+          "value": "PCIe 6+2-pin / 2 × 12V-2×6"
+        }
+      ],
+      "sources": [
+        "https://www.corsair.com/us/en/explorer/diy-builder/power-supply-units/corsair-hxi-series-2025/",
+        "https://www.corsair.com/newsroom/press-release/corsair-showcases-innovative-hardware-at-ces-2025-with-new-cases-psus-ram-and-more"
+      ]
+    },
+    {
+      "id": "corsair-hx1500i-2025",
+      "category": "PSU",
+      "name": "Corsair HX1500i (2025)",
+      "manufacturer": "Corsair",
+      "summary": "1500 Вт",
+      "rank": "S_PLUS",
+      "marketPrice": 39000,
+      "specifications": [
+        {
+          "type": "POWER",
+          "value": "1500 Вт"
+        },
+        {
+          "type": "EFFICIENCY",
+          "value": "Cybenetics Platinum"
+        },
+        {
+          "type": "MODULAR",
+          "value": "Полностью"
+        },
+        {
+          "type": "FAN_SIZE",
+          "value": "140 мм"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "PSU_LENGTH",
+          "value": "200 мм"
+        },
+        {
+          "type": "POWER_CONNECTORS",
+          "value": "PCIe 6+2-pin / 2 × 12V-2×6"
+        }
+      ],
+      "sources": [
+        "https://www.corsair.com/us/en/explorer/diy-builder/power-supply-units/corsair-hxi-series-2025/",
+        "https://www.corsair.com/newsroom/press-release/corsair-showcases-innovative-hardware-at-ces-2025-with-new-cases-psus-ram-and-more"
+      ]
+    },
+    {
+      "id": "deepcool-matrexx-40",
+      "category": "CASE",
+      "name": "DeepCool MATREXX 40",
+      "manufacturer": "DeepCool",
+      "summary": "Micro-ATX",
+      "rank": "C",
+      "marketPrice": 3500,
+      "specifications": [
+        {
+          "type": "CASE_TYPE",
+          "value": "Micro-ATX"
+        },
+        {
+          "type": "DIMENSIONS",
+          "value": "400 × 215 × 431 мм"
+        },
+        {
+          "type": "EXPANSION_SLOTS",
+          "value": "4"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SUPPORTED_BOARDS",
+          "value": "microATX / Mini-ITX"
+        },
+        {
+          "type": "MAX_GPU_LENGTH",
+          "value": "320 мм"
+        },
+        {
+          "type": "MAX_COOLER_HEIGHT",
+          "value": "165 мм"
+        },
+        {
+          "type": "PSU_FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "FAN_MOUNT_SIZE",
+          "value": "120 / 140 мм"
+        },
+        {
+          "type": "MAX_PSU_LENGTH",
+          "value": "160 мм"
+        },
+        {
+          "type": "RADIATOR_SUPPORT",
+          "value": "Спереди и сверху: до 280 мм"
+        }
+      ],
+      "sources": [
+        "https://global.deepcool.com/products/Cases/fulltowercases/2021/11876.shtml"
+      ]
+    },
+    {
+      "id": "zalman-t6",
+      "category": "CASE",
+      "name": "Zalman T6",
+      "manufacturer": "Zalman",
+      "summary": "Mid-Tower",
+      "rank": "C",
+      "marketPrice": 2900,
+      "specifications": [
+        {
+          "type": "CASE_TYPE",
+          "value": "Mid-Tower"
+        },
+        {
+          "type": "DIMENSIONS",
+          "value": "377 × 200 × 430 мм"
+        },
+        {
+          "type": "EXPANSION_SLOTS",
+          "value": "7"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SUPPORTED_BOARDS",
+          "value": "ATX / microATX / Mini-ITX"
+        },
+        {
+          "type": "MAX_GPU_LENGTH",
+          "value": "280 мм"
+        },
+        {
+          "type": "MAX_COOLER_HEIGHT",
+          "value": "165 мм"
+        },
+        {
+          "type": "PSU_FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "FAN_MOUNT_SIZE",
+          "value": "120 мм"
+        },
+        {
+          "type": "MAX_PSU_LENGTH",
+          "value": "160 мм"
+        }
+      ],
+      "sources": [
+        "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=133"
+      ]
+    },
+    {
+      "id": "deepcool-cc560",
+      "category": "CASE",
+      "name": "DeepCool CC560",
+      "manufacturer": "DeepCool",
+      "summary": "Mid-Tower",
+      "rank": "B",
+      "marketPrice": 5500,
+      "specifications": [
+        {
+          "type": "CASE_TYPE",
+          "value": "Mid-Tower"
+        },
+        {
+          "type": "DIMENSIONS",
+          "value": "416 × 210 × 477 мм"
+        },
+        {
+          "type": "EXPANSION_SLOTS",
+          "value": "7"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SUPPORTED_BOARDS",
+          "value": "ATX / microATX / Mini-ITX"
+        },
+        {
+          "type": "MAX_GPU_LENGTH",
+          "value": "370 мм"
+        },
+        {
+          "type": "MAX_COOLER_HEIGHT",
+          "value": "163 мм"
+        },
+        {
+          "type": "PSU_FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "FAN_MOUNT_SIZE",
+          "value": "120 / 140 мм"
+        },
+        {
+          "type": "MAX_PSU_LENGTH",
+          "value": "170 мм"
+        },
+        {
+          "type": "RADIATOR_SUPPORT",
+          "value": "Спереди: до 360 мм; сверху: до 240 мм"
+        }
+      ],
+      "sources": [
+        "https://ru.deepcool.com/products/Cases/CC560-Mid-Tower-ATX-PC-Case/2021/15236.shtml"
+      ]
+    },
+    {
+      "id": "montech-air-100-lite",
+      "category": "CASE",
+      "name": "Montech AIR 100 LITE",
+      "manufacturer": "Montech",
+      "summary": "Micro-ATX",
+      "rank": "B",
+      "marketPrice": 5000,
+      "specifications": [
+        {
+          "type": "CASE_TYPE",
+          "value": "Micro-ATX"
+        },
+        {
+          "type": "DIMENSIONS",
+          "value": "405 × 210 × 425 мм"
+        },
+        {
+          "type": "EXPANSION_SLOTS",
+          "value": "4"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SUPPORTED_BOARDS",
+          "value": "microATX / Mini-ITX"
+        },
+        {
+          "type": "MAX_GPU_LENGTH",
+          "value": "330 мм"
+        },
+        {
+          "type": "MAX_COOLER_HEIGHT",
+          "value": "161 мм"
+        },
+        {
+          "type": "PSU_FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "FAN_MOUNT_SIZE",
+          "value": "120 / 140 мм"
+        },
+        {
+          "type": "MAX_PSU_LENGTH",
+          "value": "160 мм"
+        },
+        {
+          "type": "RADIATOR_SUPPORT",
+          "value": "Спереди: до 280 мм; сверху: до 240 мм"
+        }
+      ],
+      "sources": [
+        "https://www.montechpc.com/air-100-lite"
+      ]
+    },
+    {
+      "id": "corsair-4000d-airflow",
+      "category": "CASE",
+      "name": "Corsair 4000D AIRFLOW",
+      "manufacturer": "Corsair",
+      "summary": "Mid-Tower",
+      "rank": "A",
+      "marketPrice": 10000,
+      "specifications": [
+        {
+          "type": "CASE_TYPE",
+          "value": "Mid-Tower"
+        },
+        {
+          "type": "DIMENSIONS",
+          "value": "453 × 230 × 466 мм"
+        },
+        {
+          "type": "EXPANSION_SLOTS",
+          "value": "7 + 2 вертикальных"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SUPPORTED_BOARDS",
+          "value": "ATX / microATX / Mini-ITX"
+        },
+        {
+          "type": "MAX_GPU_LENGTH",
+          "value": "360 мм"
+        },
+        {
+          "type": "MAX_COOLER_HEIGHT",
+          "value": "170 мм"
+        },
+        {
+          "type": "PSU_FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "FAN_MOUNT_SIZE",
+          "value": "120 / 140 мм"
+        },
+        {
+          "type": "MAX_PSU_LENGTH",
+          "value": "220 мм"
+        },
+        {
+          "type": "RADIATOR_SUPPORT",
+          "value": "Спереди: до 360 мм; сверху: 240 мм (280 мм с низкой RAM)"
+        }
+      ],
+      "sources": [
+        "https://assets.corsair.com/image/upload/v1684779868/corsairmedia/sys_master/productcontent/WW_4000D_4000D_Airflow_QSG_AB.pdf"
+      ]
+    },
+    {
+      "id": "nzxt-h5-flow-2022",
+      "category": "CASE",
+      "name": "NZXT H5 Flow (2022)",
+      "manufacturer": "NZXT",
+      "summary": "Mid-Tower",
+      "rank": "A",
+      "marketPrice": 9500,
+      "specifications": [
+        {
+          "type": "CASE_TYPE",
+          "value": "Mid-Tower"
+        },
+        {
+          "type": "DIMENSIONS",
+          "value": "446 × 227 × 464 мм"
+        },
+        {
+          "type": "EXPANSION_SLOTS",
+          "value": "7"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SUPPORTED_BOARDS",
+          "value": "ATX / microATX / Mini-ITX"
+        },
+        {
+          "type": "MAX_GPU_LENGTH",
+          "value": "365 мм без передних вентиляторов и радиатора"
+        },
+        {
+          "type": "MAX_COOLER_HEIGHT",
+          "value": "165 мм"
+        },
+        {
+          "type": "PSU_FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "FAN_MOUNT_SIZE",
+          "value": "120 / 140 мм"
+        },
+        {
+          "type": "RADIATOR_SUPPORT",
+          "value": "Спереди: до 280 мм; сверху: до 240 мм"
+        }
+      ],
+      "sources": [
+        "https://support.nzxt.com/hc/en-us/articles/37734705208347-H5-2022-Series-Specs"
+      ]
+    },
+    {
+      "id": "fractal-meshify-2",
+      "category": "CASE",
+      "name": "Fractal Design Meshify 2",
+      "manufacturer": "Fractal Design",
+      "summary": "Mid-Tower",
+      "rank": "S",
+      "marketPrice": 17000,
+      "specifications": [
+        {
+          "type": "CASE_TYPE",
+          "value": "Mid-Tower"
+        },
+        {
+          "type": "DIMENSIONS",
+          "value": "542 × 240 × 474 мм"
+        },
+        {
+          "type": "EXPANSION_SLOTS",
+          "value": "7 + 2 вертикальных"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SUPPORTED_BOARDS",
+          "value": "E-ATX (до 285 мм) / ATX / microATX / Mini-ITX"
+        },
+        {
+          "type": "MAX_GPU_LENGTH",
+          "value": "467 мм с передним вентилятором (открытая компоновка)"
+        },
+        {
+          "type": "MAX_COOLER_HEIGHT",
+          "value": "185 мм"
+        },
+        {
+          "type": "PSU_FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "FAN_MOUNT_SIZE",
+          "value": "120 / 140 мм"
+        },
+        {
+          "type": "MAX_PSU_LENGTH",
+          "value": "250 мм с корзиной HDD"
+        },
+        {
+          "type": "RADIATOR_SUPPORT",
+          "value": "Спереди: до 360 мм; сверху: до 420 мм"
+        }
+      ],
+      "sources": [
+        "https://assets.fractal-design.com/files/uxzbxy2o/production/1b5e72d86317371ecfa754c2f99957b7ae3ce173.pdf"
+      ]
+    },
+    {
+      "id": "lian-li-lancool-iii",
+      "category": "CASE",
+      "name": "Lian Li LANCOOL III",
+      "manufacturer": "Lian Li",
+      "summary": "Mid-Tower",
+      "rank": "S",
+      "marketPrice": 18000,
+      "specifications": [
+        {
+          "type": "CASE_TYPE",
+          "value": "Mid-Tower"
+        },
+        {
+          "type": "DIMENSIONS",
+          "value": "526 × 238 × 523 мм"
+        },
+        {
+          "type": "EXPANSION_SLOTS",
+          "value": "8"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SUPPORTED_BOARDS",
+          "value": "E-ATX (менее 280 мм) / ATX / microATX / Mini-ITX"
+        },
+        {
+          "type": "MAX_GPU_LENGTH",
+          "value": "435 мм"
+        },
+        {
+          "type": "MAX_COOLER_HEIGHT",
+          "value": "187 мм"
+        },
+        {
+          "type": "PSU_FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "FAN_MOUNT_SIZE",
+          "value": "120 / 140 мм"
+        },
+        {
+          "type": "MAX_PSU_LENGTH",
+          "value": "Менее 220 мм"
+        },
+        {
+          "type": "RADIATOR_SUPPORT",
+          "value": "Спереди и сверху: до 420 мм"
+        }
+      ],
+      "sources": [
+        "https://lian-li.com/product/lancool-iii/"
+      ]
+    },
+    {
+      "id": "lian-li-o11-dynamic-evo-xl",
+      "category": "CASE",
+      "name": "Lian Li O11 Dynamic EVO XL",
+      "manufacturer": "Lian Li",
+      "summary": "Full-Tower",
+      "rank": "S_PLUS",
+      "marketPrice": 27000,
+      "specifications": [
+        {
+          "type": "CASE_TYPE",
+          "value": "Full-Tower"
+        },
+        {
+          "type": "DIMENSIONS",
+          "value": "522 × 304 × 531,9 мм"
+        },
+        {
+          "type": "EXPANSION_SLOTS",
+          "value": "8"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SUPPORTED_BOARDS",
+          "value": "E-ATX (менее 280 мм) / ATX / microATX / Mini-ITX"
+        },
+        {
+          "type": "MAX_GPU_LENGTH",
+          "value": "460 мм"
+        },
+        {
+          "type": "MAX_COOLER_HEIGHT",
+          "value": "167 мм"
+        },
+        {
+          "type": "PSU_FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "FAN_MOUNT_SIZE",
+          "value": "120 / 140 мм"
+        },
+        {
+          "type": "MAX_PSU_LENGTH",
+          "value": "Менее 220 мм"
+        },
+        {
+          "type": "RADIATOR_SUPPORT",
+          "value": "Сверху, сбоку и снизу: до 420 мм"
+        }
+      ],
+      "sources": [
+        "https://lian-li.com/pl/product/o11-dynamic-evo-xl/"
+      ]
+    },
+    {
+      "id": "corsair-7000d-airflow",
+      "category": "CASE",
+      "name": "Corsair 7000D AIRFLOW",
+      "manufacturer": "Corsair",
+      "summary": "Full-Tower",
+      "rank": "S_PLUS",
+      "marketPrice": 30000,
+      "specifications": [
+        {
+          "type": "CASE_TYPE",
+          "value": "Full-Tower"
+        },
+        {
+          "type": "DIMENSIONS",
+          "value": "550 × 248 × 600 мм"
+        },
+        {
+          "type": "EXPANSION_SLOTS",
+          "value": "8 + 3 вертикальных"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SUPPORTED_BOARDS",
+          "value": "E-ATX (до 277 мм) / ATX / microATX / Mini-ITX"
+        },
+        {
+          "type": "MAX_GPU_LENGTH",
+          "value": "450 мм"
+        },
+        {
+          "type": "MAX_COOLER_HEIGHT",
+          "value": "190 мм"
+        },
+        {
+          "type": "PSU_FORM_FACTOR",
+          "value": "ATX"
+        },
+        {
+          "type": "FAN_MOUNT_SIZE",
+          "value": "120 / 140 мм"
+        },
+        {
+          "type": "MAX_PSU_LENGTH",
+          "value": "225 мм"
+        },
+        {
+          "type": "RADIATOR_SUPPORT",
+          "value": "До 480 мм (зависит от места установки)"
+        }
+      ],
+      "sources": [
+        "https://www.corsair.com/eu/en/p/pc-cases/CC-9011218-WW/7000d-airflow-full-tower-atx-pc-case-black-cc-9011218-ww"
+      ]
+    },
+    {
+      "id": "arctic-alpine-am4",
+      "category": "COOLER",
+      "name": "ARCTIC Alpine AM4",
+      "manufacturer": "ARCTIC",
+      "summary": "Радиальный воздушный",
+      "rank": "C",
+      "marketPrice": 900,
+      "specifications": [
+        {
+          "type": "COOLER_TYPE",
+          "value": "Радиальный воздушный"
+        },
+        {
+          "type": "FAN_SIZE",
+          "value": "92 мм"
+        },
+        {
+          "type": "FAN_SPEED",
+          "value": "До 2000 об/мин"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SUPPORTED_SOCKETS",
+          "value": "AM4 / AM3(+) / AM2(+) / FM2 / FM1"
+        },
+        {
+          "type": "COOLER_HEIGHT",
+          "value": "69 мм"
+        },
+        {
+          "type": "CONTROL_CONNECTOR",
+          "value": "4-pin PWM"
+        }
+      ],
+      "sources": [
+        "https://www.arctic.de/media/5c/dc/84/1585032731/alpine_am4_spec_sheet_german.pdf"
+      ]
+    },
+    {
+      "id": "arctic-alpine-17-co",
+      "category": "COOLER",
+      "name": "ARCTIC Alpine 17 CO",
+      "manufacturer": "ARCTIC",
+      "summary": "Радиальный воздушный",
+      "rank": "C",
+      "marketPrice": 1100,
+      "specifications": [
+        {
+          "type": "COOLER_TYPE",
+          "value": "Радиальный воздушный"
+        },
+        {
+          "type": "FAN_SIZE",
+          "value": "92 мм"
+        },
+        {
+          "type": "FAN_SPEED",
+          "value": "До 2700 об/мин"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SUPPORTED_SOCKETS",
+          "value": "LGA1851 / LGA1700"
+        },
+        {
+          "type": "COOLER_HEIGHT",
+          "value": "77 мм"
+        },
+        {
+          "type": "CONTROL_CONNECTOR",
+          "value": "4-pin PWM"
+        }
+      ],
+      "sources": [
+        "https://www.arctic.de/en/Alpine-17-CO/ACALP00041A"
+      ]
+    },
+    {
+      "id": "deepcool-ag400",
+      "category": "COOLER",
+      "name": "DeepCool AG400",
+      "manufacturer": "DeepCool",
+      "summary": "Башенный воздушный",
+      "rank": "B",
+      "marketPrice": 2000,
+      "specifications": [
+        {
+          "type": "COOLER_TYPE",
+          "value": "Башенный воздушный"
+        },
+        {
+          "type": "FAN_SIZE",
+          "value": "120 мм"
+        },
+        {
+          "type": "FAN_SPEED",
+          "value": "500–2000 об/мин"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SUPPORTED_SOCKETS",
+          "value": "AM5 / AM4; LGA1851 / 1700 / 1200 / 1151 / 1150 / 1155"
+        },
+        {
+          "type": "COOLER_HEIGHT",
+          "value": "150 мм"
+        },
+        {
+          "type": "CONTROL_CONNECTOR",
+          "value": "4-pin PWM"
+        }
+      ],
+      "sources": [
+        "https://www.deepcool.com/products/Cooling/cpuaircoolers/GAMMAXX-AG400-Single-Tower-CPU-Cooler-1851-1700-AM5/2024/15898.shtml"
+      ]
+    },
+    {
+      "id": "id-cooling-se-214-xt",
+      "category": "COOLER",
+      "name": "ID-COOLING SE-214-XT",
+      "manufacturer": "ID-COOLING",
+      "summary": "Башенный воздушный",
+      "rank": "B",
+      "marketPrice": 1800,
+      "specifications": [
+        {
+          "type": "COOLER_TYPE",
+          "value": "Башенный воздушный"
+        },
+        {
+          "type": "FAN_SIZE",
+          "value": "120 мм"
+        },
+        {
+          "type": "FAN_SPEED",
+          "value": "500–1500 об/мин"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SUPPORTED_SOCKETS",
+          "value": "AM5 / AM4; LGA1851 / 1700 / 1200 / 1151 / 1150 / 1155 / 1156"
+        },
+        {
+          "type": "COOLER_HEIGHT",
+          "value": "150 мм"
+        },
+        {
+          "type": "CONTROL_CONNECTOR",
+          "value": "4-pin PWM"
+        }
+      ],
+      "sources": [
+        "https://www.idcooling.com/product/detail?id=271&name=SE-214-XT"
+      ]
+    },
+    {
+      "id": "deepcool-ak400",
+      "category": "COOLER",
+      "name": "DeepCool AK400",
+      "manufacturer": "DeepCool",
+      "summary": "Башенный воздушный",
+      "rank": "A",
+      "marketPrice": 3200,
+      "specifications": [
+        {
+          "type": "COOLER_TYPE",
+          "value": "Башенный воздушный"
+        },
+        {
+          "type": "FAN_SIZE",
+          "value": "120 мм"
+        },
+        {
+          "type": "FAN_SPEED",
+          "value": "500–1850 об/мин"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SUPPORTED_SOCKETS",
+          "value": "AM5 / AM4; LGA1700 / 1200 / 1151 / 1150 / 1155"
+        },
+        {
+          "type": "COOLER_HEIGHT",
+          "value": "155 мм"
+        },
+        {
+          "type": "CONTROL_CONNECTOR",
+          "value": "4-pin PWM"
+        }
+      ],
+      "sources": [
+        "https://www.deepcool.com/products/Cooling/cpuaircoolers/AK400-Performance-CPU-Cooler/2021/15222.shtml"
+      ]
+    },
+    {
+      "id": "coolermaster-hyper-212-halo-black",
+      "category": "COOLER",
+      "name": "Cooler Master Hyper 212 Halo Black",
+      "manufacturer": "Cooler Master",
+      "summary": "Башенный воздушный",
+      "rank": "A",
+      "marketPrice": 4000,
+      "specifications": [
+        {
+          "type": "COOLER_TYPE",
+          "value": "Башенный воздушный"
+        },
+        {
+          "type": "FAN_SIZE",
+          "value": "120 мм"
+        },
+        {
+          "type": "FAN_SPEED",
+          "value": "650–2050 об/мин"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SUPPORTED_SOCKETS",
+          "value": "AM5 / AM4; LGA1851 / 1700 / 1200 / 1151 / 1150 / 1155 / 1156"
+        },
+        {
+          "type": "COOLER_HEIGHT",
+          "value": "154 мм"
+        },
+        {
+          "type": "CONTROL_CONNECTOR",
+          "value": "4-pin PWM"
+        }
+      ],
+      "sources": [
+        "https://www.coolermaster.com/en-us/products/hyper-212-halo-black.html"
+      ]
+    },
+    {
+      "id": "noctua-nh-d15",
+      "category": "COOLER",
+      "name": "Noctua NH-D15",
+      "manufacturer": "Noctua",
+      "summary": "Двухбашенный воздушный",
+      "rank": "S",
+      "marketPrice": 11500,
+      "specifications": [
+        {
+          "type": "COOLER_TYPE",
+          "value": "Двухбашенный воздушный"
+        },
+        {
+          "type": "FAN_SIZE",
+          "value": "2 × 140 мм"
+        },
+        {
+          "type": "FAN_SPEED",
+          "value": "До 1500 об/мин"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SUPPORTED_SOCKETS",
+          "value": "AM5 / AM4; LGA1851 / 1700 / 1200 / 115x"
+        },
+        {
+          "type": "COOLER_HEIGHT",
+          "value": "165 мм (с RAM до 32 мм)"
+        },
+        {
+          "type": "CONTROL_CONNECTOR",
+          "value": "4-pin PWM"
+        }
+      ],
+      "sources": [
+        "https://cdn.noctua.at/media/noctua_nh_d15_infosheet_en_web.pdf"
+      ]
+    },
+    {
+      "id": "bequiet-dark-rock-pro-5",
+      "category": "COOLER",
+      "name": "be quiet! Dark Rock Pro 5",
+      "manufacturer": "be quiet!",
+      "summary": "Двухбашенный воздушный",
+      "rank": "S",
+      "marketPrice": 10000,
+      "specifications": [
+        {
+          "type": "COOLER_TYPE",
+          "value": "Двухбашенный воздушный"
+        },
+        {
+          "type": "FAN_SIZE",
+          "value": "120 + 135 мм"
+        },
+        {
+          "type": "FAN_SPEED",
+          "value": "До 2000 / 1700 об/мин (Performance)"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SUPPORTED_SOCKETS",
+          "value": "AM5 / AM4; LGA1851 / 1700 / 1200 / 1150 / 1151 / 1155"
+        },
+        {
+          "type": "COOLER_HEIGHT",
+          "value": "168 мм"
+        },
+        {
+          "type": "CONTROL_CONNECTOR",
+          "value": "4-pin PWM"
+        }
+      ],
+      "sources": [
+        "https://www.bequiet.com/en-eur/products/dark-rock-pro-5"
+      ]
+    },
+    {
+      "id": "arctic-liquid-freezer-iii-360",
+      "category": "COOLER",
+      "name": "ARCTIC Liquid Freezer III 360",
+      "manufacturer": "ARCTIC",
+      "summary": "СЖО · 360 мм",
+      "rank": "S_PLUS",
+      "marketPrice": 14000,
+      "specifications": [
+        {
+          "type": "COOLER_TYPE",
+          "value": "СЖО (AIO)"
+        },
+        {
+          "type": "RADIATOR_SIZE",
+          "value": "360 мм"
+        },
+        {
+          "type": "RADIATOR_DIMENSIONS",
+          "value": "398 × 120 × 38 мм"
+        },
+        {
+          "type": "FAN_SIZE",
+          "value": "3 × 120 мм"
+        },
+        {
+          "type": "FAN_SPEED",
+          "value": "200–1800 об/мин"
+        },
+        {
+          "type": "PUMP_SPEED",
+          "value": "800–2800 об/мин"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SUPPORTED_SOCKETS",
+          "value": "AM5 / AM4; LGA1851 / LGA1700"
+        },
+        {
+          "type": "CONTROL_CONNECTOR",
+          "value": "4-pin PWM (All-in-One)"
+        },
+        {
+          "type": "RADIATOR_REQUIREMENT",
+          "value": "Крепление 360 мм; радиатор 38 мм + вентиляторы 25 мм"
+        }
+      ],
+      "sources": [
+        "https://www.arctic.de/en/Liquid-Freezer-III-360/ACFRE00136A"
+      ]
+    },
+    {
+      "id": "corsair-h150i-elite-capellix-xt",
+      "category": "COOLER",
+      "name": "Corsair iCUE H150i ELITE CAPELLIX XT",
+      "manufacturer": "Corsair",
+      "summary": "СЖО · 360 мм",
+      "rank": "S_PLUS",
+      "marketPrice": 22000,
+      "specifications": [
+        {
+          "type": "COOLER_TYPE",
+          "value": "СЖО (AIO)"
+        },
+        {
+          "type": "RADIATOR_SIZE",
+          "value": "360 мм"
+        },
+        {
+          "type": "RADIATOR_DIMENSIONS",
+          "value": "397 × 120 × 27 мм"
+        },
+        {
+          "type": "FAN_SIZE",
+          "value": "3 × 120 мм"
+        },
+        {
+          "type": "FAN_SPEED",
+          "value": "550–2100 об/мин"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "SUPPORTED_SOCKETS",
+          "value": "AM5 / AM4 / sTR4 / sTR5; LGA1851 / 1700 / 1200 / 1150 / 1151 / 1156 / 2011 / 2066"
+        },
+        {
+          "type": "CONTROL_CONNECTOR",
+          "value": "COMMANDER CORE (в комплекте); SATA / USB 2.0"
+        },
+        {
+          "type": "RADIATOR_REQUIREMENT",
+          "value": "Крепление 360 мм; радиатор 27 мм + вентиляторы 25 мм"
+        }
+      ],
+      "sources": [
+        "https://www.corsair.com/us/en/p/cpu-coolers/cw-9060070-ww/icue-h150i-elite-capellix-xt-liquid-cpu-cooler"
+      ]
+    },
+    {
+      "id": "arctic-p12-pwm",
+      "category": "FAN",
+      "name": "ARCTIC P12 PWM",
+      "manufacturer": "ARCTIC",
+      "summary": "120 мм · PWM",
+      "rank": "C",
+      "marketPrice": 600,
+      "specifications": [
+        {
+          "type": "DIMENSIONS",
+          "value": "120 × 120 × 25 мм"
+        },
+        {
+          "type": "FAN_SPEED",
+          "value": "До 1800 об/мин"
+        },
+        {
+          "type": "FAN_AIRFLOW",
+          "value": "56,3 CFM"
+        },
+        {
+          "type": "FAN_PRESSURE",
+          "value": "2,20 мм H₂O"
+        },
+        {
+          "type": "NOISE_LEVEL",
+          "value": "0,3 Sone"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "FAN_MOUNT_SIZE",
+          "value": "120 мм"
+        },
+        {
+          "type": "CONTROL_CONNECTOR",
+          "value": "4-pin PWM"
+        },
+        {
+          "type": "VOLTAGE",
+          "value": "12 В"
+        }
+      ],
+      "sources": [
+        "https://www.arctic.de/media/8c/5d/bd/1693305992/Spec_Sheet_P12_PWM_EN.pdf"
+      ]
+    },
+    {
+      "id": "arctic-p14-pwm",
+      "category": "FAN",
+      "name": "ARCTIC P14 PWM",
+      "manufacturer": "ARCTIC",
+      "summary": "140 мм · PWM",
+      "rank": "C",
+      "marketPrice": 750,
+      "specifications": [
+        {
+          "type": "DIMENSIONS",
+          "value": "140 × 140 × 27 мм"
+        },
+        {
+          "type": "FAN_SPEED",
+          "value": "До 1700 об/мин"
+        },
+        {
+          "type": "FAN_AIRFLOW",
+          "value": "72,8 CFM"
+        },
+        {
+          "type": "FAN_PRESSURE",
+          "value": "2,40 мм H₂O"
+        },
+        {
+          "type": "NOISE_LEVEL",
+          "value": "0,3 Sone"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "FAN_MOUNT_SIZE",
+          "value": "140 мм"
+        },
+        {
+          "type": "CONTROL_CONNECTOR",
+          "value": "4-pin PWM"
+        },
+        {
+          "type": "VOLTAGE",
+          "value": "12 В"
+        }
+      ],
+      "sources": [
+        "https://www.arctic.de/en/P14-PWM/P14PWM"
+      ]
+    },
+    {
+      "id": "bequiet-pure-wings-3-120-pwm",
+      "category": "FAN",
+      "name": "be quiet! Pure Wings 3 120mm PWM",
+      "manufacturer": "be quiet!",
+      "summary": "120 мм · PWM",
+      "rank": "B",
+      "marketPrice": 1100,
+      "specifications": [
+        {
+          "type": "DIMENSIONS",
+          "value": "120 × 120 × 25 мм"
+        },
+        {
+          "type": "FAN_SPEED",
+          "value": "До 1600 об/мин"
+        },
+        {
+          "type": "FAN_AIRFLOW",
+          "value": "49,9 CFM"
+        },
+        {
+          "type": "FAN_PRESSURE",
+          "value": "1,45 мм H₂O"
+        },
+        {
+          "type": "NOISE_LEVEL",
+          "value": "25,5 дБ(A)"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "FAN_MOUNT_SIZE",
+          "value": "120 мм"
+        },
+        {
+          "type": "CONTROL_CONNECTOR",
+          "value": "4-pin PWM"
+        },
+        {
+          "type": "VOLTAGE",
+          "value": "12 В"
+        }
+      ],
+      "sources": [
+        "https://www.bequiet.com/en-eur/products/pure-wings-3-120mm-pwm"
+      ]
+    },
+    {
+      "id": "bequiet-pure-wings-3-140-pwm",
+      "category": "FAN",
+      "name": "be quiet! Pure Wings 3 140mm PWM",
+      "manufacturer": "be quiet!",
+      "summary": "140 мм · PWM",
+      "rank": "B",
+      "marketPrice": 1300,
+      "specifications": [
+        {
+          "type": "DIMENSIONS",
+          "value": "140 × 140 × 25 мм"
+        },
+        {
+          "type": "FAN_SPEED",
+          "value": "До 1200 об/мин"
+        },
+        {
+          "type": "FAN_AIRFLOW",
+          "value": "57,4 CFM"
+        },
+        {
+          "type": "FAN_PRESSURE",
+          "value": "0,96 мм H₂O"
+        },
+        {
+          "type": "NOISE_LEVEL",
+          "value": "21,9 дБ(A)"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "FAN_MOUNT_SIZE",
+          "value": "140 мм"
+        },
+        {
+          "type": "CONTROL_CONNECTOR",
+          "value": "4-pin PWM"
+        },
+        {
+          "type": "VOLTAGE",
+          "value": "12 В"
+        }
+      ],
+      "sources": [
+        "https://www.bequiet.com/en-row/products/pure-wings-3-140mm-pwm"
+      ]
+    },
+    {
+      "id": "noctua-nf-p12-redux-1700-pwm",
+      "category": "FAN",
+      "name": "Noctua NF-P12 redux-1700 PWM",
+      "manufacturer": "Noctua",
+      "summary": "120 мм · PWM",
+      "rank": "A",
+      "marketPrice": 1800,
+      "specifications": [
+        {
+          "type": "DIMENSIONS",
+          "value": "120 × 120 × 25 мм"
+        },
+        {
+          "type": "FAN_SPEED",
+          "value": "До 1700 об/мин"
+        },
+        {
+          "type": "FAN_AIRFLOW",
+          "value": "120,2 м³/ч"
+        },
+        {
+          "type": "FAN_PRESSURE",
+          "value": "2,83 мм H₂O"
+        },
+        {
+          "type": "NOISE_LEVEL",
+          "value": "25,1 дБ(A)"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "FAN_MOUNT_SIZE",
+          "value": "120 мм"
+        },
+        {
+          "type": "CONTROL_CONNECTOR",
+          "value": "4-pin PWM"
+        },
+        {
+          "type": "VOLTAGE",
+          "value": "12 В"
+        }
+      ],
+      "sources": [
+        "https://cdn.noctua.at/media/noctua_nf_p12_redux_1700_pwm_infosheet_en_web.pdf"
+      ]
+    },
+    {
+      "id": "noctua-nf-p14s-redux-1500-pwm",
+      "category": "FAN",
+      "name": "Noctua NF-P14s redux-1500 PWM",
+      "manufacturer": "Noctua",
+      "summary": "140 мм · PWM",
+      "rank": "A",
+      "marketPrice": 2000,
+      "specifications": [
+        {
+          "type": "DIMENSIONS",
+          "value": "140 × 140 × 25 мм"
+        },
+        {
+          "type": "FAN_SPEED",
+          "value": "До 1500 об/мин"
+        },
+        {
+          "type": "FAN_AIRFLOW",
+          "value": "133,7 м³/ч"
+        },
+        {
+          "type": "FAN_PRESSURE",
+          "value": "1,91 мм H₂O"
+        },
+        {
+          "type": "NOISE_LEVEL",
+          "value": "25,8 дБ(A)"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "FAN_MOUNT_SIZE",
+          "value": "140 мм"
+        },
+        {
+          "type": "CONTROL_CONNECTOR",
+          "value": "4-pin PWM"
+        },
+        {
+          "type": "VOLTAGE",
+          "value": "12 В"
+        }
+      ],
+      "sources": [
+        "https://www.noctua.at/en/products/nf-p14s-redux-1500-pwm/specifications"
+      ]
+    },
+    {
+      "id": "noctua-nf-a12x25-pwm",
+      "category": "FAN",
+      "name": "Noctua NF-A12x25 PWM",
+      "manufacturer": "Noctua",
+      "summary": "120 мм · PWM",
+      "rank": "S",
+      "marketPrice": 3200,
+      "specifications": [
+        {
+          "type": "DIMENSIONS",
+          "value": "120 × 120 × 25 мм"
+        },
+        {
+          "type": "FAN_SPEED",
+          "value": "До 2000 об/мин"
+        },
+        {
+          "type": "FAN_AIRFLOW",
+          "value": "102,1 м³/ч"
+        },
+        {
+          "type": "FAN_PRESSURE",
+          "value": "2,34 мм H₂O"
+        },
+        {
+          "type": "NOISE_LEVEL",
+          "value": "22,6 дБ(A)"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "FAN_MOUNT_SIZE",
+          "value": "120 мм"
+        },
+        {
+          "type": "CONTROL_CONNECTOR",
+          "value": "4-pin PWM"
+        },
+        {
+          "type": "VOLTAGE",
+          "value": "12 В"
+        }
+      ],
+      "sources": [
+        "https://cdn.noctua.at/media/noctua_nf_a12x25_pwm_infosheet_en_web.pdf"
+      ]
+    },
+    {
+      "id": "noctua-nf-a14-pwm",
+      "category": "FAN",
+      "name": "Noctua NF-A14 PWM",
+      "manufacturer": "Noctua",
+      "summary": "140 мм · PWM",
+      "rank": "S",
+      "marketPrice": 3000,
+      "specifications": [
+        {
+          "type": "DIMENSIONS",
+          "value": "140 × 140 × 25 мм"
+        },
+        {
+          "type": "FAN_SPEED",
+          "value": "До 1500 об/мин"
+        },
+        {
+          "type": "FAN_AIRFLOW",
+          "value": "140,2 м³/ч"
+        },
+        {
+          "type": "FAN_PRESSURE",
+          "value": "2,08 мм H₂O"
+        },
+        {
+          "type": "NOISE_LEVEL",
+          "value": "24,6 дБ(A)"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "FAN_MOUNT_SIZE",
+          "value": "140 мм"
+        },
+        {
+          "type": "CONTROL_CONNECTOR",
+          "value": "4-pin PWM"
+        },
+        {
+          "type": "VOLTAGE",
+          "value": "12 В"
+        }
+      ],
+      "sources": [
+        "https://www.noctua.at/en/products/nf-a14-pwm/specifications"
+      ]
+    },
+    {
+      "id": "noctua-nf-a12x25-g2-pwm",
+      "category": "FAN",
+      "name": "Noctua NF-A12x25 G2 PWM",
+      "manufacturer": "Noctua",
+      "summary": "120 мм · PWM",
+      "rank": "S_PLUS",
+      "marketPrice": 4300,
+      "specifications": [
+        {
+          "type": "DIMENSIONS",
+          "value": "120 × 120 × 25 мм"
+        },
+        {
+          "type": "FAN_SPEED",
+          "value": "До 1800 об/мин"
+        },
+        {
+          "type": "FAN_AIRFLOW",
+          "value": "107,3 м³/ч"
+        },
+        {
+          "type": "FAN_PRESSURE",
+          "value": "3,14 мм H₂O"
+        },
+        {
+          "type": "NOISE_LEVEL",
+          "value": "22,5 дБ(A)"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "FAN_MOUNT_SIZE",
+          "value": "120 мм"
+        },
+        {
+          "type": "CONTROL_CONNECTOR",
+          "value": "4-pin PWM"
+        },
+        {
+          "type": "VOLTAGE",
+          "value": "12 В"
+        }
+      ],
+      "sources": [
+        "https://cdn.noctua.at/media/noctua_nf_a12x25_g2_pwm_infosheet_en_web.pdf"
+      ]
+    },
+    {
+      "id": "noctua-nf-a14x25-g2-pwm",
+      "category": "FAN",
+      "name": "Noctua NF-A14x25 G2 PWM",
+      "manufacturer": "Noctua",
+      "summary": "140 мм · PWM",
+      "rank": "S_PLUS",
+      "marketPrice": 4500,
+      "specifications": [
+        {
+          "type": "DIMENSIONS",
+          "value": "140 × 140 × 25 мм"
+        },
+        {
+          "type": "FAN_SPEED",
+          "value": "До 1500 об/мин"
+        },
+        {
+          "type": "FAN_AIRFLOW",
+          "value": "155,6 м³/ч"
+        },
+        {
+          "type": "FAN_PRESSURE",
+          "value": "2,56 мм H₂O"
+        },
+        {
+          "type": "NOISE_LEVEL",
+          "value": "24,8 дБ(A)"
+        }
+      ],
+      "compatibility": [
+        {
+          "type": "FAN_MOUNT_SIZE",
+          "value": "140 мм"
+        },
+        {
+          "type": "CONTROL_CONNECTOR",
+          "value": "4-pin PWM"
+        },
+        {
+          "type": "VOLTAGE",
+          "value": "12 В"
+        }
+      ],
+      "sources": [
+        "https://www.noctua.at/en/products/nf-a14x25-g2-pwm/specifications"
+      ]
+    }
+  ]
+}

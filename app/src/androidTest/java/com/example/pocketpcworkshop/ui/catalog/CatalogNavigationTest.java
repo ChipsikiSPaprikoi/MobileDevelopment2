@@ -1,53 +1,69 @@
 package com.example.pocketpcworkshop.ui.catalog;
 
 import android.view.View;
+import android.widget.LinearLayout;
+import android.widget.TextView;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.test.core.app.ActivityScenario;
 import androidx.test.espresso.UiController;
 import androidx.test.espresso.ViewAction;
 import androidx.test.ext.junit.runners.AndroidJUnit4;
 import com.example.pocketpcworkshop.R;
+import com.example.pocketpcworkshop.app.PocketPcApplication;
+import com.example.pocketpcworkshop.domain.model.Component;
+import com.example.pocketpcworkshop.domain.model.ComponentAttribute;
+import com.example.pocketpcworkshop.domain.model.ComponentCategory;
+import com.example.pocketpcworkshop.domain.repository.CatalogRepository;
 import com.example.pocketpcworkshop.ui.main.MainActivity;
 import org.hamcrest.Matcher;
 import org.junit.Test;
 import org.junit.runner.RunWith;
+import java.util.List;
+import java.util.concurrent.atomic.AtomicReference;
 import static androidx.test.espresso.Espresso.*;
 import static androidx.test.espresso.action.ViewActions.click;
 import static androidx.test.espresso.assertion.ViewAssertions.matches;
 import static androidx.test.espresso.matcher.ViewMatchers.*;
 import static org.hamcrest.Matchers.allOf;
+import static org.junit.Assert.*;
 
 @RunWith(AndroidJUnit4.class)
 public class CatalogNavigationTest {
-    private static final String[] CATEGORIES = {
-            "Процессоры", "Видеокарты", "Оперативная память", "Материнские платы",
-            "Накопители SSD/HDD", "Блоки питания", "Корпуса", "Охлаждение процессора", "Корпусные вентиляторы"
-    };
-    private static final String[][] COMPONENTS = {
-            {"AMD Ryzen 5 5600", "AMD Ryzen 5 5500", "Intel Core i5-12400F"},
-            {"GeForce RTX 3060"}, {"Kingston Fury Beast"}, {"MSI B550M PRO-VDH"}, {"WD Blue SN570"},
-            {"Corsair CX650"}, {"DeepCool MATREXX 40"}, {"DeepCool AG400"}, {"Arctic P12 PWM"}
-    };
-
-    @Test public void allNineCategoriesAndAllElevenCardsOpenTheSelectedComponent() {
+    @Test public void allNineCategoriesAndAllNinetyCardsShowTheSelectedData() {
         try (ActivityScenario<MainActivity> scenario = ActivityScenario.launch(MainActivity.class)) {
+            AtomicReference<CatalogRepository> reference = new AtomicReference<>();
+            scenario.onActivity(activity -> reference.set(((PocketPcApplication) activity.getApplication())
+                    .getContainer().getCatalogRepository()));
+            CatalogRepository repository = reference.get();
             onView(withId(R.id.open_catalog)).perform(click());
-            for (int category = 0; category < CATEGORIES.length; category++) {
-                onView(withId(R.id.catalog_rows)).perform(scrollToPosition(category));
-                onView(withText(CATEGORIES[category])).perform(click());
-                onView(withId(R.id.screen_title)).check(matches(withText(CATEGORIES[category])));
-                for (int component = 0; component < COMPONENTS[category].length; component++) {
-                    onView(withId(R.id.catalog_rows)).perform(scrollToPosition(component));
-                    onView(withText(COMPONENTS[category][component])).perform(click());
-                    onView(withId(R.id.component_name)).check(matches(withText(COMPONENTS[category][component])));
-                    onView(withId(R.id.screen_title)).check(matches(withText("Комплектующее")));
-                    if (category != 0) onView(withId(R.id.component_price)).check(matches(withText("—")));
+            int opened = 0;
+            for (int index = 0; index < repository.getCategories().size(); index++) {
+                ComponentCategory category = repository.getCategories().get(index);
+                onView(withId(R.id.catalog_rows)).perform(scrollToPosition(index));
+                onView(withText(CatalogResources.categoryName(category))).perform(click());
+                onView(withId(R.id.screen_title)).check(matches(withText(CatalogResources.categoryName(category))));
+                List<Component> components = repository.getComponents(category);
+                for (int position = 0; position < components.size(); position++) {
+                    Component component = components.get(position);
+                    onView(withId(R.id.catalog_rows)).perform(scrollToPosition(position));
+                    onView(withText(component.getName())).perform(click());
+                    onView(withId(R.id.component_name)).check(matches(withText(component.getName())));
+                    onView(withId(R.id.component_rank)).check(matches(withText(component.getRank().getLabel())));
+                    onView(withId(R.id.component_price)).check((view, error) -> {
+                        if (error != null) throw error;
+                        assertEquals(CatalogResources.price(view.getContext(), component.getMarketPrice()),
+                                ((TextView) view).getText().toString());
+                    });
+                    checkAttributes(R.id.specifications_rows, component.getSpecifications());
+                    checkAttributes(R.id.compatibility_rows, component.getCompatibility());
+                    opened++;
                     pressBack();
-                    onView(withId(R.id.screen_title)).check(matches(withText(CATEGORIES[category])));
+                    onView(withId(R.id.screen_title)).check(matches(withText(CatalogResources.categoryName(category))));
                 }
                 pressBack();
                 onView(withId(R.id.screen_title)).check(matches(withText("Каталог")));
             }
+            assertEquals(90, opened);
             pressBack();
             onView(withId(R.id.open_catalog)).check(matches(isDisplayed()));
         }
@@ -57,10 +73,11 @@ public class CatalogNavigationTest {
         try (ActivityScenario<MainActivity> scenario = ActivityScenario.launch(MainActivity.class)) {
             onView(withId(R.id.open_catalog)).perform(click());
             onView(withText("Процессоры")).perform(click());
+            onView(withId(R.id.catalog_rows)).perform(scrollToPosition(3));
             onView(withText("Intel Core i5-12400F")).perform(click());
             scenario.recreate();
             onView(withId(R.id.component_name)).check(matches(withText("Intel Core i5-12400F")));
-            onView(withText("LGA1700")).check(matches(isDisplayed()));
+            onView(withText("LGA1700")).check(matches(withEffectiveVisibility(Visibility.VISIBLE)));
             pressBack();
             onView(withId(R.id.screen_title)).check(matches(withText("Процессоры")));
             pressBack();
@@ -68,7 +85,7 @@ public class CatalogNavigationTest {
         }
     }
 
-    @Test public void authSwitchingAndReturnToWelcomeStillWorkAfterReorganization() {
+    @Test public void authSwitchingAndReturnToWelcomeStillWork() {
         try (ActivityScenario<MainActivity> scenario = ActivityScenario.launch(MainActivity.class)) {
             onView(withId(R.id.open_login)).perform(click());
             onView(withId(R.id.screen_title)).check(matches(withText("Вход")));
@@ -81,15 +98,31 @@ public class CatalogNavigationTest {
         }
     }
 
+    private static void checkAttributes(int containerId, List<ComponentAttribute> attributes) {
+        onView(withId(containerId)).check((view, error) -> {
+            if (error != null) throw error;
+            LinearLayout rows = (LinearLayout) view;
+            assertEquals(attributes.size(), rows.getChildCount());
+            for (int i = 0; i < attributes.size(); i++) {
+                View row = rows.getChildAt(i);
+                TextView name = row.findViewById(R.id.attribute_name);
+                TextView value = row.findViewById(R.id.attribute_value);
+                assertEquals(view.getContext().getString(CatalogResources.attributeName(attributes.get(i).getType())),
+                        name.getText().toString());
+                assertEquals(attributes.get(i).getValue(), value.getText().toString());
+            }
+        });
+    }
+
     private static ViewAction scrollToPosition(int position) {
         return new ViewAction() {
             @Override public Matcher<View> getConstraints() {
                 return allOf(isDisplayed(), isAssignableFrom(RecyclerView.class));
             }
             @Override public String getDescription() { return "Scroll catalog to item " + position; }
-            @Override public void perform(UiController uiController, View view) {
+            @Override public void perform(UiController controller, View view) {
                 ((RecyclerView) view).scrollToPosition(position);
-                uiController.loopMainThreadUntilIdle();
+                controller.loopMainThreadUntilIdle();
             }
         };
     }

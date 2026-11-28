@@ -29,6 +29,9 @@ android {
     buildFeatures {
         viewBinding = true
     }
+    sourceSets {
+        getByName("test").resources.srcDir("src/main/assets")
+    }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
@@ -43,6 +46,7 @@ dependencies {
     implementation(libs.recyclerview)
     implementation(libs.lifecycle.viewmodel)
     testImplementation(libs.junit)
+    testImplementation(libs.json)
     androidTestImplementation(libs.espresso.core)
     androidTestImplementation(libs.ext.junit)
 }

@@ -1,0 +1,8 @@
+<resources>
+    <style name="WorkshopNavigationLabel" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textSize">10sp</item><item name="android:fontFamily">sans</item>
+    </style>
+    <style name="WorkshopNavigationLabelActive" parent="WorkshopNavigationLabel">
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

@@ -25,6 +25,7 @@ import java.util.concurrent.atomic.AtomicReference;
 import java.util.concurrent.atomic.AtomicInteger;
 import static androidx.test.espresso.Espresso.*;
 import static androidx.test.espresso.action.ViewActions.click;
+import static androidx.test.espresso.action.ViewActions.scrollTo;
 import static androidx.test.espresso.action.ViewActions.swipeUp;
 import static androidx.test.espresso.assertion.ViewAssertions.matches;
 import static androidx.test.espresso.matcher.ViewMatchers.*;
@@ -93,11 +94,11 @@ public class CatalogNavigationTest {
         try (ActivityScenario<MainActivity> scenario = ActivityScenario.launch(MainActivity.class)) {
             onView(withId(R.id.open_login)).perform(click());
             onView(withId(R.id.screen_title)).check(matches(withText("Вход")));
-            onView(withId(R.id.switch_auth)).perform(click());
+            onView(withId(R.id.switch_auth)).perform(scrollTo(), click());
             onView(withId(R.id.screen_title)).check(matches(withText("Регистрация")));
             scenario.recreate();
             onView(withId(R.id.screen_title)).check(matches(withText("Регистрация")));
-            onView(withId(R.id.navigate_back)).perform(click());
+            onView(withId(R.id.navigate_back)).perform(scrollTo(), click());
             onView(withId(R.id.open_catalog)).check(matches(isDisplayed()));
         }
     }
@@ -108,11 +109,11 @@ public class CatalogNavigationTest {
             onView(withId(R.id.screen_title)).check(matches(withText("Регистрация")));
             scenario.recreate();
             onView(withId(R.id.screen_title)).check(matches(withText("Регистрация")));
-            onView(withId(R.id.switch_auth)).perform(click());
+            onView(withId(R.id.switch_auth)).perform(scrollTo(), click());
             scenario.recreate();
             onView(withId(R.id.screen_title)).check(matches(withText("Вход")));
             onView(withId(R.id.repeat_password_group)).check(matches(withEffectiveVisibility(Visibility.GONE)));
-            onView(withId(R.id.navigate_back)).perform(click());
+            onView(withId(R.id.navigate_back)).perform(scrollTo(), click());
             onView(withId(R.id.open_catalog)).check(matches(isDisplayed()));
         }
     }

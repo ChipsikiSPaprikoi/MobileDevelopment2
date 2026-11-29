@@ -17,7 +17,7 @@ public final class NavigationComponentNavigator implements Navigator {
     }
 
     @Override public void openCatalog() {
-        controller.navigate(R.id.action_welcome_to_categories);
+        controller.navigate(R.id.action_global_catalog);
     }
 
     @Override public void openCategory(ComponentCategory category) {
@@ -37,6 +37,16 @@ public final class NavigationComponentNavigator implements Navigator {
         arguments.putBoolean(NavigationArguments.REGISTER, register);
         controller.navigate(R.id.action_welcome_to_auth, arguments);
     }
+
+    @Override public void openPlayer() { controller.navigate(R.id.action_global_player); }
+
+    @Override public void openProfile() {
+        if (controller.getCurrentDestination() != null && controller.getCurrentDestination().getId() != R.id.profile_fragment) {
+            controller.navigate(R.id.action_global_profile);
+        }
+    }
+
+    @Override public void requireSignIn() { controller.navigate(R.id.action_global_sign_in); }
 
     @Override public void goBack() { backDispatcher.onBackPressed(); }
 }

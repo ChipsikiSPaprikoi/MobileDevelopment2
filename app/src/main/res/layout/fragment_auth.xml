@@ -1,4 +1,5 @@
 <androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/auth_scroll"
     android:layout_width="match_parent" android:layout_height="match_parent"
     android:fillViewport="true" android:scrollbars="none">
     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
@@ -13,11 +14,18 @@
             android:layout_marginTop="20dp" />
         <TextView android:id="@+id/auth_description" style="@style/WorkshopBody"
             android:layout_marginTop="12dp" />
-        <TextView style="@style/WorkshopLabel" android:layout_marginTop="42dp"
-            android:text="@string/username" />
-        <EditText android:id="@+id/username_input" style="@style/WorkshopInput"
-            android:hint="@string/username_hint" android:inputType="text|textNoSuggestions"
-            android:imeOptions="actionNext" android:autofillHints="username" android:saveEnabled="true" />
+        <LinearLayout android:id="@+id/username_group" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView style="@style/WorkshopLabel" android:layout_marginTop="42dp" android:text="@string/username" />
+            <EditText android:id="@+id/username_input" style="@style/WorkshopInput" android:hint="@string/username_hint"
+                android:inputType="text|textNoSuggestions" android:imeOptions="actionNext" android:autofillHints="username"
+                android:maxLength="64" android:saveEnabled="true" />
+        </LinearLayout>
+        <TextView android:id="@+id/email_label" style="@style/WorkshopLabel" android:layout_marginTop="16dp"
+            android:text="@string/email" />
+        <EditText android:id="@+id/email_input" style="@style/WorkshopInput" android:hint="@string/email_hint"
+            android:inputType="textEmailAddress" android:imeOptions="actionNext" android:autofillHints="emailAddress"
+            android:saveEnabled="true" />
         <TextView style="@style/WorkshopLabel" android:layout_marginTop="16dp"
             android:text="@string/password" />
         <EditText android:id="@+id/password_input" style="@style/WorkshopInput"
@@ -31,6 +39,11 @@
                 android:hint="@string/repeat_password_hint" android:inputType="textPassword"
                 android:imeOptions="actionDone" android:autofillHints="newPassword" />
         </LinearLayout>
+        <TextView android:id="@+id/auth_error" style="@style/WorkshopBody" android:layout_marginTop="16dp"
+            android:textColor="@color/workshop_error" android:accessibilityLiveRegion="polite" android:visibility="gone" />
+        <ProgressBar android:id="@+id/auth_progress" android:layout_width="24dp" android:layout_height="24dp"
+            android:layout_gravity="center_horizontal" android:layout_marginTop="16dp" android:visibility="gone"
+            android:indeterminateTint="@color/workshop_accent" android:contentDescription="@string/auth_loading" />
         <com.google.android.material.button.MaterialButton android:id="@+id/submit_auth"
             style="@style/WorkshopButton" android:layout_marginTop="42dp" />
         <com.google.android.material.button.MaterialButton android:id="@+id/switch_auth"

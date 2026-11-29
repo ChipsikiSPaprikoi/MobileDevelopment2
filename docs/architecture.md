@@ -4,8 +4,8 @@
 
 Проект разделён на три Gradle-модуля:
 
-- `domain` — обычная Java-библиотека: неизменяемые модели, контракт CatalogRepository и сценарии чтения каталога. Не зависит от Android, data или app.
-- `data` — Android-библиотека: чтение и проверка JSON из assets, неизменяемый LocalCatalogRepository. Зависит только от domain и платформы Android.
+- `domain` — обычная Java-библиотека: неизменяемые модели, контракты CatalogRepository/AuthRepository и сценарии каталога/авторизации. Не зависит от Android, Firebase, data или app.
+- `data` — Android-библиотека: локальный каталог и Firebase-реализация AuthRepository. Преобразует FirebaseUser и исключения SDK в собственные модели domain.
 - `app` — интерфейс, ViewModel, навигация и создание зависимостей в AppContainer. Зависит от domain и data; классы экранов и ViewModel не используют реализации репозиториев.
 
 Поток чтения данных: Fragment → ViewModel → UseCase → CatalogRepository.
@@ -26,7 +26,16 @@ MainActivity содержит NavHostFragment. Экраны обращаются
 Начальный экран, существующие переходы и поведение кнопок возврата сохранены.
 Категория и ID детали передаются аргументами графа и восстанавливаются со стеком навигации.
 Режим формы входа/регистрации хранится в AuthViewModel через SavedStateHandle и LiveData;
-начальное значение берётся из аргумента register. Реальной авторизации пока нет.
+начальное значение берётся из аргумента register. Состояние запроса и ошибки также доступны через LiveData.
+Пароли не сохраняются в ViewModel или SavedStateHandle. Регистрация принимает логин и email,
+вход выполняется по email. Логин сохраняется в Firebase displayName.
+
+SessionViewModel имеет область Activity и наблюдает состояние Firebase-сессии через UseCase.
+После входа открывается PlayerShellFragment с отдельным player_navigation.xml и пятью пустыми вкладками.
+NavigationUI связывает нижнюю панель с дочерним NavController. Панель игрока открывает ProfileFragment.
+Каталог из профиля использует те же фрагменты, что гостевой каталог. Выход очищает сессию и всю закрытую
+историю переходов; отсутствие сессии также блокирует прямой переход в профиль или игровые разделы.
+MainActivity обрабатывает системные отступы; BottomNavigationView повторно их не добавляет.
 
 View Binding освобождается в onDestroyView. Списки и атрибуты моделей неизменяемы.
 CatalogResources содержит Android-подписи, изображения и форматирование; domain не зависит от R.
@@ -36,7 +45,10 @@ CatalogResources содержит Android-подписи, изображения
 Карточки и строки характеристик строятся из данных. Для нового типа характеристики нужно добавить
 AttributeType и его подпись в CatalogResources/strings.xml. Источники описаны в [catalog-data.md](catalog-data.md).
 
-Вход, регистрация, внешнее API, база игрового прогресса и игровые операции не подключены.
+Firebase SDK и код входа/регистрации подготовлены; Firebase-проект пользователь подключает отдельно.
+Без google-services.json остаются доступны гостевые экраны, а форма сообщает о недоступности авторизации.
+Инструкция и границы этапа: [firebase-preparation.md](firebase-preparation.md).
+Внешнее JSON API, база игрового прогресса и игровые операции не подключены.
 Синхронные методы текущих UseCase читают уже загруженный снимок в памяти.
 При подключении сети/БД потребуется фоновая работа, наблюдаемые состояния загрузки/ошибки,
 отдельные DTO/Entity и преобразование в domain-модели. Отображаемые строки характеристик
@@ -44,9 +56,11 @@ AttributeType и его подпись в CatalogResources/strings.xml. Исто
 
 Проверки:
 
-- `gradlew.bat :data:testDebugUnitTest :app:testDebugUnitTest :app:lintDebug :data:lintDebug`
+- `gradlew.bat :domain:test :data:testDebugUnitTest :app:testDebugUnitTest :app:lintDebug :data:lintDebug`
 - `gradlew.bat :app:connectedDebugAndroidTest`
 
 Тесты данных находятся в data и читают тот же JSON через test resources.
 `org.json` подключён только для JVM-тестов data; приложение использует реализацию Android.
 Тесты app проверяют состояния ViewModel, карточки всех 90 деталей, навигацию и восстановление экранов.
+Тестовая авторизация использует domain/testFixtures и отдельное Application/runner из androidTest.
+FakeAuthRepository не попадает в обычный APK; Firebase-подключение не подменяется в приложении.

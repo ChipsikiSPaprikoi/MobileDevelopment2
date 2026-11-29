@@ -13,6 +13,8 @@ lifecycle = "2.10.0"
 navigation = "2.10.2"
 archCore = "2.2.0"
 json = "20260814"
+firebaseBom = "35.2.0"
+googleServices = "4.6.0"
 
 [libraries]
 junit = { group = "junit", name = "junit", version.ref = "junit" }
@@ -31,7 +33,12 @@ navigation-fragment = { group = "androidx.navigation", name = "navigation-fragme
 arch-core-testing = { group = "androidx.arch.core", name = "core-testing", version.ref = "archCore" }
 json = { group = "org.json", name = "json", version.ref = "json" }
 
+firebase-bom = { group = "com.google.firebase", name = "firebase-bom", version.ref = "firebaseBom" }
+firebase-auth = { group = "com.google.firebase", name = "firebase-auth" }
+navigation-ui = { group = "androidx.navigation", name = "navigation-ui", version.ref = "navigation" }
+
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
 android-library = { id = "com.android.library", version.ref = "agp" }
 
+google-services = { id = "com.google.gms.google-services", version.ref = "googleServices" }

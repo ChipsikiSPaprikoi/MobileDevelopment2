@@ -6,7 +6,6 @@
 
     <fragment android:id="@+id/welcome_fragment"
         android:name="com.example.pocketpcworkshop.ui.welcome.WelcomeFragment">
-        <action android:id="@+id/action_welcome_to_categories" app:destination="@id/categories_fragment" />
         <action android:id="@+id/action_welcome_to_auth" app:destination="@id/auth_fragment" />
     </fragment>
 
@@ -30,4 +29,15 @@
         android:name="com.example.pocketpcworkshop.ui.catalog.ComponentDetailFragment">
         <argument android:name="component_id" app:argType="string" />
     </fragment>
+    <fragment android:id="@+id/player_shell_fragment"
+        android:name="com.example.pocketpcworkshop.ui.player.PlayerShellFragment" />
+    <fragment android:id="@+id/profile_fragment"
+        android:name="com.example.pocketpcworkshop.ui.profile.ProfileFragment" />
+
+    <action android:id="@+id/action_global_catalog" app:destination="@id/categories_fragment" />
+    <action android:id="@+id/action_global_profile" app:destination="@id/profile_fragment" />
+    <action android:id="@+id/action_global_player" app:destination="@id/player_shell_fragment"
+        app:popUpTo="@id/app_navigation" app:popUpToInclusive="true" app:launchSingleTop="true" />
+    <action android:id="@+id/action_global_sign_in" app:destination="@id/auth_fragment"
+        app:popUpTo="@id/app_navigation" app:popUpToInclusive="true" app:launchSingleTop="true" />
 </navigation>

@@ -1,0 +1,15 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <androidx.fragment.app.FragmentContainerView android:id="@+id/player_section_container"
+        android:name="androidx.navigation.fragment.NavHostFragment" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" app:defaultNavHost="true"
+        app:navGraph="@navigation/player_navigation" />
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/workshop_divider" />
+    <com.google.android.material.bottomnavigation.BottomNavigationView android:id="@+id/player_navigation_bar"
+        android:layout_width="match_parent" android:layout_height="68dp" android:background="@color/workshop_surface"
+        android:elevation="0dp" app:backgroundTint="@color/workshop_surface"
+        app:menu="@menu/player_navigation" app:labelVisibilityMode="labeled" app:itemIconSize="20dp"
+        app:itemIconTint="@color/player_navigation_tint" app:itemTextColor="@color/player_navigation_tint"
+        app:itemTextAppearanceActive="@style/WorkshopNavigationLabelActive" app:itemTextAppearanceInactive="@style/WorkshopNavigationLabel"
+        app:itemHorizontalTranslationEnabled="false" />
+</LinearLayout>

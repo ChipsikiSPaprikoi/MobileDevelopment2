@@ -21,6 +21,8 @@ android {
 
 dependencies {
     implementation(project(":domain"))
+    implementation(platform(libs.firebase.bom))
+    implementation(libs.firebase.auth)
     testImplementation(libs.junit)
     testImplementation(libs.json)
 }

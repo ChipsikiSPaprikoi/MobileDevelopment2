@@ -7,8 +7,10 @@ public class PocketPcApplication extends Application {
 
     @Override public void onCreate() {
         super.onCreate();
-        container = new AppContainer(getAssets());
+        container = createContainer();
     }
+
+    protected AppContainer createContainer() { return new AppContainer(this); }
 
     public AppContainer getContainer() { return container; }
 }

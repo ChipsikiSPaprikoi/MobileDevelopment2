@@ -7,5 +7,8 @@ public interface Navigator {
     void openCategory(ComponentCategory category);
     void openComponent(String componentId);
     void openAuth(boolean register);
+    void openPlayer();
+    void openProfile();
+    void requireSignIn();
     void goBack();
 }

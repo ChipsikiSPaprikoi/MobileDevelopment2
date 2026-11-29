@@ -11,28 +11,31 @@ import com.example.pocketpcworkshop.databinding.ItemComponentAttributeBinding;
 import com.example.pocketpcworkshop.domain.model.Component;
 import com.example.pocketpcworkshop.domain.model.ComponentAttribute;
 import com.example.pocketpcworkshop.domain.model.ComponentCategory;
+import com.example.pocketpcworkshop.ui.navigation.NavigationArguments;
 import java.util.List;
 
 public class ComponentDetailFragment extends BaseCatalogFragment {
-    private static final String ARG_COMPONENT_ID = "component_id";
     private FragmentComponentDetailBinding binding;
+    private Component renderedComponent;
+    private boolean componentRendered;
     public ComponentDetailFragment() { super(R.layout.fragment_component_detail); }
-
-    public static ComponentDetailFragment create(String componentId) {
-        ComponentDetailFragment fragment = new ComponentDetailFragment();
-        Bundle args = new Bundle();
-        args.putString(ARG_COMPONENT_ID, componentId);
-        fragment.setArguments(args);
-        return fragment;
-    }
 
     @Override public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         binding = FragmentComponentDetailBinding.bind(view);
         bindHeader(binding.screenHeader, R.string.component);
-        Component component = model.findComponent(requireArguments().getString(ARG_COMPONENT_ID));
+        model.loadComponent(requireArguments().getString(NavigationArguments.COMPONENT_ID));
+        // Build rows before Android restores the NestedScrollView's saved position.
+        renderComponent(model.getComponent().getValue());
+        model.getComponent().observe(getViewLifecycleOwner(), this::renderComponent);
+    }
+
+    private void renderComponent(@Nullable Component component) {
+        if (componentRendered && renderedComponent == component) return;
+        renderedComponent = component;
+        componentRendered = true;
+        binding.componentContent.setVisibility(component == null ? View.GONE : View.VISIBLE);
+        binding.componentNotFound.setVisibility(component == null ? View.VISIBLE : View.GONE);
         if (component == null) {
-            binding.componentContent.setVisibility(View.GONE);
-            binding.componentNotFound.setVisibility(View.VISIBLE);
             return;
         }
         binding.componentName.setText(component.getName());
@@ -52,6 +55,7 @@ public class ComponentDetailFragment extends BaseCatalogFragment {
     }
 
     private void bindAttributes(LinearLayout parent, List<ComponentAttribute> attributes) {
+        parent.removeAllViews();
         for (ComponentAttribute attribute : attributes) {
             ItemComponentAttributeBinding row = ItemComponentAttributeBinding.inflate(getLayoutInflater(), parent, false);
             row.attributeName.setText(CatalogResources.attributeName(attribute.getType()));
@@ -61,6 +65,8 @@ public class ComponentDetailFragment extends BaseCatalogFragment {
     }
 
     @Override public void onDestroyView() {
+        renderedComponent = null;
+        componentRendered = false;
         binding = null;
         super.onDestroyView();
     }

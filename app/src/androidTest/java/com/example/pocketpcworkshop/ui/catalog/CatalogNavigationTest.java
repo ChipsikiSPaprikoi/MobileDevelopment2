@@ -3,6 +3,8 @@ package com.example.pocketpcworkshop.ui.catalog;
 import android.view.View;
 import android.widget.LinearLayout;
 import android.widget.TextView;
+import androidx.core.widget.NestedScrollView;
+import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.test.core.app.ActivityScenario;
 import androidx.test.espresso.UiController;
@@ -20,8 +22,10 @@ import org.junit.Test;
 import org.junit.runner.RunWith;
 import java.util.List;
 import java.util.concurrent.atomic.AtomicReference;
+import java.util.concurrent.atomic.AtomicInteger;
 import static androidx.test.espresso.Espresso.*;
 import static androidx.test.espresso.action.ViewActions.click;
+import static androidx.test.espresso.action.ViewActions.swipeUp;
 import static androidx.test.espresso.assertion.ViewAssertions.matches;
 import static androidx.test.espresso.matcher.ViewMatchers.*;
 import static org.hamcrest.Matchers.allOf;
@@ -95,6 +99,58 @@ public class CatalogNavigationTest {
             onView(withId(R.id.screen_title)).check(matches(withText("Регистрация")));
             onView(withId(R.id.navigate_back)).perform(click());
             onView(withId(R.id.open_catalog)).check(matches(isDisplayed()));
+        }
+    }
+
+    @Test public void registrationEntryAndSwitchedLoginSurviveRecreation() {
+        try (ActivityScenario<MainActivity> scenario = ActivityScenario.launch(MainActivity.class)) {
+            onView(withId(R.id.open_registration)).perform(click());
+            onView(withId(R.id.screen_title)).check(matches(withText("Регистрация")));
+            scenario.recreate();
+            onView(withId(R.id.screen_title)).check(matches(withText("Регистрация")));
+            onView(withId(R.id.switch_auth)).perform(click());
+            scenario.recreate();
+            onView(withId(R.id.screen_title)).check(matches(withText("Вход")));
+            onView(withId(R.id.repeat_password_group)).check(matches(withEffectiveVisibility(Visibility.GONE)));
+            onView(withId(R.id.navigate_back)).perform(click());
+            onView(withId(R.id.open_catalog)).check(matches(isDisplayed()));
+        }
+    }
+
+    @Test public void listPositionAndLongCardScrollSurviveRecreationAndReturn() {
+        try (ActivityScenario<MainActivity> scenario = ActivityScenario.launch(MainActivity.class)) {
+            onView(withId(R.id.open_catalog)).perform(click());
+            onView(withId(R.id.catalog_rows)).perform(scrollToPosition(7));
+            onView(withText("Охлаждение процессора")).perform(click());
+            onView(withId(R.id.catalog_rows)).perform(scrollToPosition(9));
+            AtomicInteger firstPosition = new AtomicInteger();
+            onView(withId(R.id.catalog_rows)).check((view, error) -> {
+                if (error != null) throw error;
+                firstPosition.set(((LinearLayoutManager) ((RecyclerView) view).getLayoutManager()).findFirstVisibleItemPosition());
+            });
+            onView(withText("Corsair iCUE H150i ELITE CAPELLIX XT")).perform(click());
+            onView(isAssignableFrom(NestedScrollView.class)).perform(swipeUp());
+            AtomicInteger scroll = new AtomicInteger();
+            onView(isAssignableFrom(NestedScrollView.class)).check((view, error) -> {
+                if (error != null) throw error;
+                scroll.set(view.getScrollY());
+                assertTrue("Long card should be scrolled", scroll.get() > 0);
+            });
+            scenario.recreate();
+            onView(isAssignableFrom(NestedScrollView.class)).check((view, error) -> {
+                if (error != null) throw error;
+                assertEquals(scroll.get(), view.getScrollY());
+            });
+            pressBack();
+            onView(withId(R.id.catalog_rows)).check((view, error) -> {
+                if (error != null) throw error;
+                assertEquals(firstPosition.get(), ((LinearLayoutManager) ((RecyclerView) view).getLayoutManager()).findFirstVisibleItemPosition());
+            });
+            scenario.recreate();
+            onView(withId(R.id.catalog_rows)).check((view, error) -> {
+                if (error != null) throw error;
+                assertEquals(firstPosition.get(), ((LinearLayoutManager) ((RecyclerView) view).getLayoutManager()).findFirstVisibleItemPosition());
+            });
         }
     }
 

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/app_navigation"
+    app:startDestination="@id/welcome_fragment">
+
+    <fragment android:id="@+id/welcome_fragment"
+        android:name="com.example.pocketpcworkshop.ui.welcome.WelcomeFragment">
+        <action android:id="@+id/action_welcome_to_categories" app:destination="@id/categories_fragment" />
+        <action android:id="@+id/action_welcome_to_auth" app:destination="@id/auth_fragment" />
+    </fragment>
+
+    <fragment android:id="@+id/auth_fragment"
+        android:name="com.example.pocketpcworkshop.ui.auth.AuthFragment">
+        <argument android:name="register" app:argType="boolean" android:defaultValue="false" />
+    </fragment>
+
+    <fragment android:id="@+id/categories_fragment"
+        android:name="com.example.pocketpcworkshop.ui.catalog.CategoryListFragment">
+        <action android:id="@+id/action_categories_to_components" app:destination="@id/components_fragment" />
+    </fragment>
+
+    <fragment android:id="@+id/components_fragment"
+        android:name="com.example.pocketpcworkshop.ui.catalog.ComponentListFragment">
+        <argument android:name="category" app:argType="string" />
+        <action android:id="@+id/action_components_to_detail" app:destination="@id/component_detail_fragment" />
+    </fragment>
+
+    <fragment android:id="@+id/component_detail_fragment"
+        android:name="com.example.pocketpcworkshop.ui.catalog.ComponentDetailFragment">
+        <argument android:name="component_id" app:argType="string" />
+    </fragment>
+</navigation>

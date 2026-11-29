@@ -6,12 +6,12 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
+import androidx.navigation.fragment.NavHostFragment;
 import com.example.pocketpcworkshop.R;
 import com.example.pocketpcworkshop.databinding.ActivityMainBinding;
-import com.example.pocketpcworkshop.ui.navigation.FragmentNavigator;
+import com.example.pocketpcworkshop.ui.navigation.NavigationComponentNavigator;
 import com.example.pocketpcworkshop.ui.navigation.NavigationHost;
 import com.example.pocketpcworkshop.ui.navigation.Navigator;
-import com.example.pocketpcworkshop.ui.welcome.WelcomeFragment;
 
 public class MainActivity extends AppCompatActivity implements NavigationHost {
     private Navigator navigator;
@@ -29,11 +29,8 @@ public class MainActivity extends AppCompatActivity implements NavigationHost {
             view.setPadding(bars.left, bars.top, bars.right, Math.max(bars.bottom, keyboard.bottom));
             return insets;
         });
-        navigator = new FragmentNavigator(getSupportFragmentManager(), getOnBackPressedDispatcher());
-        if (savedInstanceState == null) {
-            getSupportFragmentManager().beginTransaction().setReorderingAllowed(true)
-                    .replace(R.id.screen_container, new WelcomeFragment()).commit();
-        }
+        NavHostFragment host = (NavHostFragment) getSupportFragmentManager().findFragmentById(R.id.screen_container);
+        navigator = new NavigationComponentNavigator(host.getNavController(), getOnBackPressedDispatcher());
     }
 
     @Override public Navigator getNavigator() { return navigator; }

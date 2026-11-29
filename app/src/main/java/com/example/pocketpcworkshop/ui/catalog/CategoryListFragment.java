@@ -17,7 +17,9 @@ public class CategoryListFragment extends BaseCatalogFragment {
         binding = FragmentCategoriesBinding.bind(view);
         bindHeader(binding.screenHeader, R.string.catalog);
         binding.catalogRows.setLayoutManager(new LinearLayoutManager(requireContext()));
-        binding.catalogRows.setAdapter(new CategoryAdapter(model.getCategories(), category -> navigator().openCategory(category)));
+        model.getCategories().observe(getViewLifecycleOwner(), categories -> binding.catalogRows.setAdapter(
+                new CategoryAdapter(categories, category -> navigator().openCategory(category))));
+        model.loadCategories();
     }
 
     @Override public void onDestroyView() {

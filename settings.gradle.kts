@@ -23,4 +23,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "PocketPCWorkshop"
-include(":app")
+include(":app", ":domain", ":data")

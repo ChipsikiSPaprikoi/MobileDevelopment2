@@ -2,6 +2,8 @@ package com.example.pocketpcworkshop.ui.game;
 
 import androidx.annotation.NonNull;
 import androidx.lifecycle.*;
+import androidx.lifecycle.viewmodel.CreationExtras;
+import com.example.pocketpcworkshop.domain.usecase.assembly.*;
 import com.example.pocketpcworkshop.domain.usecase.auth.ObserveSessionUseCase;
 import com.example.pocketpcworkshop.domain.usecase.game.*;
 import java.util.concurrent.Executor;
@@ -11,12 +13,15 @@ public final class PlayerGameViewModelFactory implements ViewModelProvider.Facto
     private final BuyComponentUseCase buy;
     private final GenerateMarketOfferUseCase generate;
     private final Executor main;
+    private final SaveBuildUseCase save;
+    private final CheckBuildUseCase check;
     public PlayerGameViewModelFactory(ObserveSessionUseCase observe, LoadPlayerUseCase load,
-            BuyComponentUseCase buy, GenerateMarketOfferUseCase generate, Executor main) {
+            BuyComponentUseCase buy, GenerateMarketOfferUseCase generate, SaveBuildUseCase save, CheckBuildUseCase check, Executor main) {
+        this.save = save; this.check = check;
         this.observe = observe; this.load = load; this.buy = buy; this.generate = generate; this.main = main;
     }
-    @NonNull @Override public <T extends ViewModel> T create(@NonNull Class<T> modelClass) {
-        if (modelClass == PlayerGameViewModel.class) return modelClass.cast(new PlayerGameViewModel(observe, load, buy, generate, main));
+    @NonNull @Override public <T extends ViewModel> T create(@NonNull Class<T> modelClass, @NonNull CreationExtras extras) {
+        if (modelClass == PlayerGameViewModel.class) return modelClass.cast(new PlayerGameViewModel(observe, load, buy, generate, save, check, main, SavedStateHandleSupport.createSavedStateHandle(extras)));
         throw new IllegalArgumentException("Unsupported ViewModel: " + modelClass.getName());
     }
 }

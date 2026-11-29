@@ -35,7 +35,7 @@ public final class CatalogJsonReader {
                 throw new IllegalArgumentException("Expected a single catalog JSON object");
             }
             JSONObject catalog = (JSONObject) root;
-            if (integer(catalog, "schemaVersion") != 1) {
+            if (integer(catalog, "schemaVersion") != 2) {
                 throw new IllegalArgumentException("Unsupported catalog schema version");
             }
             JSONArray entries = catalog.getJSONArray("components");
@@ -57,7 +57,8 @@ public final class CatalogJsonReader {
                             text(entry, "name"), text(entry, "manufacturer"), text(entry, "summary"),
                             Rank.valueOf(text(entry, "rank")), price,
                             attributes(entry.getJSONArray("specifications")),
-                            attributes(entry.getJSONArray("compatibility"))));
+                            attributes(entry.getJSONArray("compatibility")),
+                            new HardwareJsonReader().read(entry.getJSONObject("hardware"), ComponentCategory.valueOf(text(entry, "category")))));
                 } catch (JSONException | IllegalArgumentException e) {
                     throw new IOException("Invalid catalog component " + id + ": " + e.getMessage(), e);
                 }

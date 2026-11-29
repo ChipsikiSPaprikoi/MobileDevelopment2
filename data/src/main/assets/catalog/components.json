@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "components": [
     {
       "id": "amd-ryzen-3-4100",
@@ -35,7 +35,22 @@
       ],
       "sources": [
         "https://www.amd.com/en/newsroom/press-releases/2022-3-15-amd-launches-the-ultimate-gaming-processor-brings.html"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "CPU_BASE_W": 65.0,
+          "CPU_PEAK_W": 88
+        },
+        "features": {
+          "SOCKETS": [
+            "AM4"
+          ],
+          "MEMORY_TYPES": [
+            "DDR4"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "amd-ryzen-5-5500",
@@ -71,7 +86,22 @@
       ],
       "sources": [
         "https://www.amd.com/en/newsroom/press-releases/2022-3-15-amd-launches-the-ultimate-gaming-processor-brings.html"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "CPU_BASE_W": 65.0,
+          "CPU_PEAK_W": 88
+        },
+        "features": {
+          "SOCKETS": [
+            "AM4"
+          ],
+          "MEMORY_TYPES": [
+            "DDR4"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "amd-ryzen-5-5600",
@@ -107,7 +137,22 @@
       ],
       "sources": [
         "https://www.amd.com/en/newsroom/press-releases/2022-3-15-amd-launches-the-ultimate-gaming-processor-brings.html"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "CPU_BASE_W": 65.0,
+          "CPU_PEAK_W": 88
+        },
+        "features": {
+          "SOCKETS": [
+            "AM4"
+          ],
+          "MEMORY_TYPES": [
+            "DDR4"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "intel-core-i5-12400f",
@@ -147,7 +192,23 @@
       ],
       "sources": [
         "https://www.intel.com/content/www/us/en/products/sku/134587/intel-core-i512400f-processor-18m-cache-up-to-4-40-ghz/specifications.html"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "CPU_BASE_W": 65.0,
+          "CPU_PEAK_W": 117.0
+        },
+        "features": {
+          "SOCKETS": [
+            "LGA1700"
+          ],
+          "MEMORY_TYPES": [
+            "DDR4",
+            "DDR5"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "amd-ryzen-7-5700x",
@@ -183,7 +244,22 @@
       ],
       "sources": [
         "https://www.amd.com/en/newsroom/press-releases/2022-3-15-amd-launches-the-ultimate-gaming-processor-brings.html"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "CPU_BASE_W": 65.0,
+          "CPU_PEAK_W": 88
+        },
+        "features": {
+          "SOCKETS": [
+            "AM4"
+          ],
+          "MEMORY_TYPES": [
+            "DDR4"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "intel-core-i5-13400f",
@@ -223,7 +299,23 @@
       ],
       "sources": [
         "https://www.intel.com/content/www/us/en/products/sku/230501/intel-core-i513400f-processor-20m-cache-up-to-4-60-ghz/specifications.html"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "CPU_BASE_W": 65.0,
+          "CPU_PEAK_W": 148.0
+        },
+        "features": {
+          "SOCKETS": [
+            "LGA1700"
+          ],
+          "MEMORY_TYPES": [
+            "DDR4",
+            "DDR5"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "amd-ryzen-7-7800x3d",
@@ -259,7 +351,22 @@
       ],
       "sources": [
         "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7800x3d.html"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "CPU_BASE_W": 120.0,
+          "CPU_PEAK_W": 162
+        },
+        "features": {
+          "SOCKETS": [
+            "AM5"
+          ],
+          "MEMORY_TYPES": [
+            "DDR5"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "intel-core-i7-14700k",
@@ -299,7 +406,23 @@
       ],
       "sources": [
         "https://www.intel.com/content/www/us/en/products/sku/236783/intel-core-i7-processor-14700k-33m-cache-up-to-5-60-ghz/specifications.html"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "CPU_BASE_W": 125.0,
+          "CPU_PEAK_W": 253.0
+        },
+        "features": {
+          "SOCKETS": [
+            "LGA1700"
+          ],
+          "MEMORY_TYPES": [
+            "DDR4",
+            "DDR5"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "amd-ryzen-9-7950x3d",
@@ -335,7 +458,22 @@
       ],
       "sources": [
         "https://shop-us-en.amd.com/amd-ryzen-9-7950x3d-processor/"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "CPU_BASE_W": 120.0,
+          "CPU_PEAK_W": 162
+        },
+        "features": {
+          "SOCKETS": [
+            "AM5"
+          ],
+          "MEMORY_TYPES": [
+            "DDR5"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "intel-core-i9-14900k",
@@ -375,7 +513,23 @@
       ],
       "sources": [
         "https://www.intel.com/content/www/us/en/products/sku/236773/intel-core-i9-processor-14900k-36m-cache-up-to-6-00-ghz/specifications.html"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "CPU_BASE_W": 125.0,
+          "CPU_PEAK_W": 253.0
+        },
+        "features": {
+          "SOCKETS": [
+            "LGA1700"
+          ],
+          "MEMORY_TYPES": [
+            "DDR4",
+            "DDR5"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "msi-gtx-1650-d6-ventus-xs-ocv1",
@@ -423,7 +577,20 @@
       ],
       "sources": [
         "https://us.msi.com/Graphics-Card/GeForce-GTX-1650-D6-VENTUS-XS-OCV1/Specification"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "GPU_W": 75.0,
+          "GPU_RECOMMENDED_PSU_W": 300.0,
+          "GPU_LENGTH_MM": 179.0,
+          "GPU_THICKNESS_MM": 42.0,
+          "GPU_6_PIN": 1.0,
+          "GPU_8_PIN": 0,
+          "GPU_ADAPTER_8_PIN_CABLES": 0
+        },
+        "features": {},
+        "radiatorMounts": []
+      }
     },
     {
       "id": "sapphire-pulse-rx-6400",
@@ -471,7 +638,20 @@
       ],
       "sources": [
         "https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-6400-4g-gddr6"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "GPU_W": 55.0,
+          "GPU_RECOMMENDED_PSU_W": 350.0,
+          "GPU_LENGTH_MM": 170.0,
+          "GPU_THICKNESS_MM": 17.2,
+          "GPU_6_PIN": 0,
+          "GPU_8_PIN": 0,
+          "GPU_ADAPTER_8_PIN_CABLES": 0
+        },
+        "features": {},
+        "radiatorMounts": []
+      }
     },
     {
       "id": "msi-geforce-rtx-3060",
@@ -519,7 +699,20 @@
       ],
       "sources": [
         "https://us.msi.com/Graphics-Card/GeForce-RTX-3060-VENTUS-2X-12G-OC/Specification"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "GPU_W": 170.0,
+          "GPU_RECOMMENDED_PSU_W": 550.0,
+          "GPU_LENGTH_MM": 235.0,
+          "GPU_THICKNESS_MM": 42.0,
+          "GPU_6_PIN": 0,
+          "GPU_8_PIN": 1.0,
+          "GPU_ADAPTER_8_PIN_CABLES": 0
+        },
+        "features": {},
+        "radiatorMounts": []
+      }
     },
     {
       "id": "sapphire-pulse-rx-6600",
@@ -567,7 +760,20 @@
       ],
       "sources": [
         "https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-6600-8g-gddr6"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "GPU_W": 140.0,
+          "GPU_RECOMMENDED_PSU_W": 500.0,
+          "GPU_LENGTH_MM": 193.0,
+          "GPU_THICKNESS_MM": 40.05,
+          "GPU_6_PIN": 0,
+          "GPU_8_PIN": 1.0,
+          "GPU_ADAPTER_8_PIN_CABLES": 0
+        },
+        "features": {},
+        "radiatorMounts": []
+      }
     },
     {
       "id": "msi-rtx-4060-ventus-2x-black-8g-oc",
@@ -615,7 +821,20 @@
       ],
       "sources": [
         "https://storage-asset.msi.com/datasheet/vga/us/GeForce-RTX-4060-VENTUS-2X-BLACK-8G-OC.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "GPU_W": 120.0,
+          "GPU_RECOMMENDED_PSU_W": 550.0,
+          "GPU_LENGTH_MM": 199.0,
+          "GPU_THICKNESS_MM": 41.0,
+          "GPU_6_PIN": 0,
+          "GPU_8_PIN": 1.0,
+          "GPU_ADAPTER_8_PIN_CABLES": 0
+        },
+        "features": {},
+        "radiatorMounts": []
+      }
     },
     {
       "id": "sapphire-pulse-rx-7600",
@@ -663,7 +882,20 @@
       ],
       "sources": [
         "https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-7600-8g-gddr6"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "GPU_W": 185.0,
+          "GPU_RECOMMENDED_PSU_W": 550.0,
+          "GPU_LENGTH_MM": 240.0,
+          "GPU_THICKNESS_MM": 44.07,
+          "GPU_6_PIN": 0,
+          "GPU_8_PIN": 1.0,
+          "GPU_ADAPTER_8_PIN_CABLES": 0
+        },
+        "features": {},
+        "radiatorMounts": []
+      }
     },
     {
       "id": "msi-rtx-4070-super-ventus-2x-oc",
@@ -711,7 +943,20 @@
       ],
       "sources": [
         "https://www.msi.com/Graphics-Card/GeForce-RTX-4070-SUPER-12G-VENTUS-2X-OC/Specification"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "GPU_W": 220.0,
+          "GPU_RECOMMENDED_PSU_W": 650.0,
+          "GPU_LENGTH_MM": 242.0,
+          "GPU_THICKNESS_MM": 43.0,
+          "GPU_6_PIN": 0,
+          "GPU_8_PIN": 0,
+          "GPU_ADAPTER_8_PIN_CABLES": 2
+        },
+        "features": {},
+        "radiatorMounts": []
+      }
     },
     {
       "id": "sapphire-pulse-rx-7800-xt",
@@ -759,7 +1004,20 @@
       ],
       "sources": [
         "https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-7800-xt-16g-gddr6"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "GPU_W": 266.0,
+          "GPU_RECOMMENDED_PSU_W": 700.0,
+          "GPU_LENGTH_MM": 280.0,
+          "GPU_THICKNESS_MM": 52.57,
+          "GPU_6_PIN": 0,
+          "GPU_8_PIN": 2.0,
+          "GPU_ADAPTER_8_PIN_CABLES": 0
+        },
+        "features": {},
+        "radiatorMounts": []
+      }
     },
     {
       "id": "msi-rtx-4090-ventus-3x-24g-oc",
@@ -806,8 +1064,22 @@
         }
       ],
       "sources": [
-        "https://de.msi.com/Graphics-Card/GeForce-RTX-4090-VENTUS-3X-24G-OC/Specification"
-      ]
+        "https://de.msi.com/Graphics-Card/GeForce-RTX-4090-VENTUS-3X-24G-OC/Specification",
+        "https://www.nvidia.com/content/geforce-gtx/GeForce_RTX_4090_QSG_Rev1.pdf"
+      ],
+      "hardware": {
+        "metrics": {
+          "GPU_W": 450.0,
+          "GPU_RECOMMENDED_PSU_W": 850.0,
+          "GPU_LENGTH_MM": 322.0,
+          "GPU_THICKNESS_MM": 62.0,
+          "GPU_6_PIN": 0,
+          "GPU_8_PIN": 0,
+          "GPU_ADAPTER_8_PIN_CABLES": 3
+        },
+        "features": {},
+        "radiatorMounts": []
+      }
     },
     {
       "id": "sapphire-pulse-rx-7900-xtx",
@@ -855,7 +1127,20 @@
       ],
       "sources": [
         "https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-7900-xtx-24g-gddr6"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "GPU_W": 370.0,
+          "GPU_RECOMMENDED_PSU_W": 800.0,
+          "GPU_LENGTH_MM": 313.0,
+          "GPU_THICKNESS_MM": 52.67,
+          "GPU_6_PIN": 0,
+          "GPU_8_PIN": 3.0,
+          "GPU_ADAPTER_8_PIN_CABLES": 0
+        },
+        "features": {},
+        "radiatorMounts": []
+      }
     },
     {
       "id": "kingston-valueram-4gb-2666",
@@ -903,7 +1188,23 @@
       ],
       "sources": [
         "https://www.kingston.com/datasheets/KVR26N19S6_4.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "RAM_GB": 4.0,
+          "RAM_MODULES": 1.0,
+          "RAM_HEIGHT_MM": 31.25
+        },
+        "features": {
+          "MEMORY_TYPES": [
+            "DDR4"
+          ],
+          "FORM_FACTORS": [
+            "DIMM"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "kingston-valueram-8gb-3200",
@@ -951,7 +1252,23 @@
       ],
       "sources": [
         "https://www.kingston.com/datasheets/KVR32N22S6_8.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "RAM_GB": 8.0,
+          "RAM_MODULES": 1.0,
+          "RAM_HEIGHT_MM": 31.25
+        },
+        "features": {
+          "MEMORY_TYPES": [
+            "DDR4"
+          ],
+          "FORM_FACTORS": [
+            "DIMM"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "kingston-fury-beast",
@@ -999,7 +1316,23 @@
       ],
       "sources": [
         "https://www.kingston.com/datasheets/KF432C16BBK2_16.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "RAM_GB": 16.0,
+          "RAM_MODULES": 2.0,
+          "RAM_HEIGHT_MM": 34.1
+        },
+        "features": {
+          "MEMORY_TYPES": [
+            "DDR4"
+          ],
+          "FORM_FACTORS": [
+            "DIMM"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "kingston-fury-beast-16gb-single-3200",
@@ -1047,7 +1380,23 @@
       ],
       "sources": [
         "https://www.kingston.com/datasheets/KF432C16BB_16.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "RAM_GB": 16.0,
+          "RAM_MODULES": 1.0,
+          "RAM_HEIGHT_MM": 34.1
+        },
+        "features": {
+          "MEMORY_TYPES": [
+            "DDR4"
+          ],
+          "FORM_FACTORS": [
+            "DIMM"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "kingston-fury-beast-32gb-3600",
@@ -1095,7 +1444,23 @@
       ],
       "sources": [
         "https://www.kingston.com/datasheets/KF436C18BBK2_32.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "RAM_GB": 32.0,
+          "RAM_MODULES": 2.0,
+          "RAM_HEIGHT_MM": 34.1
+        },
+        "features": {
+          "MEMORY_TYPES": [
+            "DDR4"
+          ],
+          "FORM_FACTORS": [
+            "DIMM"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "kingston-fury-beast-64gb-3600",
@@ -1143,7 +1508,23 @@
       ],
       "sources": [
         "https://www.kingston.com/datasheets/KF436C18BBK2_64.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "RAM_GB": 64.0,
+          "RAM_MODULES": 2.0,
+          "RAM_HEIGHT_MM": 34.1
+        },
+        "features": {
+          "MEMORY_TYPES": [
+            "DDR4"
+          ],
+          "FORM_FACTORS": [
+            "DIMM"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "kingston-fury-beast-32gb-6000",
@@ -1191,7 +1572,23 @@
       ],
       "sources": [
         "https://www.kingston.com/datasheets/KF560C36BBEK2-32.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "RAM_GB": 32.0,
+          "RAM_MODULES": 2.0,
+          "RAM_HEIGHT_MM": 34.9
+        },
+        "features": {
+          "MEMORY_TYPES": [
+            "DDR5"
+          ],
+          "FORM_FACTORS": [
+            "DIMM"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "kingston-fury-beast-64gb-6000",
@@ -1239,7 +1636,23 @@
       ],
       "sources": [
         "https://www.kingston.com/datasheets/KF560C36BBEK2-64.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "RAM_GB": 64.0,
+          "RAM_MODULES": 2.0,
+          "RAM_HEIGHT_MM": 34.9
+        },
+        "features": {
+          "MEMORY_TYPES": [
+            "DDR5"
+          ],
+          "FORM_FACTORS": [
+            "DIMM"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "kingston-fury-beast-32gb-6400",
@@ -1287,7 +1700,23 @@
       ],
       "sources": [
         "https://www.kingston.com/datasheets/KF564C32BBEK2-32.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "RAM_GB": 32.0,
+          "RAM_MODULES": 2.0,
+          "RAM_HEIGHT_MM": 34.9
+        },
+        "features": {
+          "MEMORY_TYPES": [
+            "DDR5"
+          ],
+          "FORM_FACTORS": [
+            "DIMM"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "kingston-fury-beast-64gb-6400",
@@ -1335,7 +1764,23 @@
       ],
       "sources": [
         "https://www.kingston.com/datasheets/KF564C32BBEK2-64.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "RAM_GB": 64.0,
+          "RAM_MODULES": 2.0,
+          "RAM_HEIGHT_MM": 34.9
+        },
+        "features": {
+          "MEMORY_TYPES": [
+            "DDR5"
+          ],
+          "FORM_FACTORS": [
+            "DIMM"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "msi-a320m-a-pro",
@@ -1387,7 +1832,39 @@
       ],
       "sources": [
         "https://www.msi.com/Motherboard/A320M-A-PRO/Specification"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "MEMORY_SLOTS": 2.0,
+          "MAX_MEMORY_GB": 64.0,
+          "PCIE_X16_SLOTS": 1,
+          "M2_NVME_SLOTS": 0.0,
+          "M2_HEATSINKS": 0,
+          "SATA_PORTS": 4.0,
+          "USB2_HEADERS": 1
+        },
+        "features": {
+          "SOCKETS": [
+            "AM4"
+          ],
+          "MEMORY_TYPES": [
+            "DDR4"
+          ],
+          "FORM_FACTORS": [
+            "MICRO_ATX"
+          ],
+          "SUPPORTED_CPU_IDS": [
+            "amd-ryzen-3-4100",
+            "amd-ryzen-5-5500",
+            "amd-ryzen-5-5600",
+            "amd-ryzen-7-5700x"
+          ],
+          "MEMORY_FORM_FACTORS": [
+            "DIMM"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "msi-pro-h610m-g-ddr4",
@@ -1439,7 +1916,39 @@
       ],
       "sources": [
         "https://www.msi.com/Motherboard/PRO-H610M-G-DDR4/Specification"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "MEMORY_SLOTS": 2.0,
+          "MAX_MEMORY_GB": 64.0,
+          "PCIE_X16_SLOTS": 1,
+          "M2_NVME_SLOTS": 1.0,
+          "M2_HEATSINKS": 0,
+          "SATA_PORTS": 4.0,
+          "USB2_HEADERS": 1
+        },
+        "features": {
+          "SOCKETS": [
+            "LGA1700"
+          ],
+          "MEMORY_TYPES": [
+            "DDR4"
+          ],
+          "FORM_FACTORS": [
+            "MICRO_ATX"
+          ],
+          "SUPPORTED_CPU_IDS": [
+            "intel-core-i5-12400f",
+            "intel-core-i5-13400f",
+            "intel-core-i7-14700k",
+            "intel-core-i9-14900k"
+          ],
+          "MEMORY_FORM_FACTORS": [
+            "DIMM"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "msi-b550m-pro-vdh",
@@ -1491,7 +2000,39 @@
       ],
       "sources": [
         "https://www.msi.com/Motherboard/B550M-PRO-VDH/Specification"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "MEMORY_SLOTS": 4.0,
+          "MAX_MEMORY_GB": 128.0,
+          "PCIE_X16_SLOTS": 1,
+          "M2_NVME_SLOTS": 2.0,
+          "M2_HEATSINKS": 1,
+          "SATA_PORTS": 4.0,
+          "USB2_HEADERS": 1
+        },
+        "features": {
+          "SOCKETS": [
+            "AM4"
+          ],
+          "MEMORY_TYPES": [
+            "DDR4"
+          ],
+          "FORM_FACTORS": [
+            "MICRO_ATX"
+          ],
+          "SUPPORTED_CPU_IDS": [
+            "amd-ryzen-3-4100",
+            "amd-ryzen-5-5500",
+            "amd-ryzen-5-5600",
+            "amd-ryzen-7-5700x"
+          ],
+          "MEMORY_FORM_FACTORS": [
+            "DIMM"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "asus-prime-b450m-a-ii",
@@ -1543,7 +2084,39 @@
       ],
       "sources": [
         "https://www.asus.com/us/motherboards-components/motherboards/prime/prime-b450m-a-ii/techspec/"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "MEMORY_SLOTS": 4.0,
+          "MAX_MEMORY_GB": 128.0,
+          "PCIE_X16_SLOTS": 1,
+          "M2_NVME_SLOTS": 1.0,
+          "M2_HEATSINKS": 0,
+          "SATA_PORTS": 6.0,
+          "USB2_HEADERS": 1
+        },
+        "features": {
+          "SOCKETS": [
+            "AM4"
+          ],
+          "MEMORY_TYPES": [
+            "DDR4"
+          ],
+          "FORM_FACTORS": [
+            "MICRO_ATX"
+          ],
+          "SUPPORTED_CPU_IDS": [
+            "amd-ryzen-3-4100",
+            "amd-ryzen-5-5500",
+            "amd-ryzen-5-5600",
+            "amd-ryzen-7-5700x"
+          ],
+          "MEMORY_FORM_FACTORS": [
+            "DIMM"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "msi-pro-b760m-a-wifi-ddr4",
@@ -1595,7 +2168,39 @@
       ],
       "sources": [
         "https://jp.msi.com/Motherboard/PRO-B760M-A-WIFI-DDR4/Specification"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "MEMORY_SLOTS": 4.0,
+          "MAX_MEMORY_GB": 128.0,
+          "PCIE_X16_SLOTS": 1,
+          "M2_NVME_SLOTS": 2.0,
+          "M2_HEATSINKS": 1,
+          "SATA_PORTS": 4.0,
+          "USB2_HEADERS": 1
+        },
+        "features": {
+          "SOCKETS": [
+            "LGA1700"
+          ],
+          "MEMORY_TYPES": [
+            "DDR4"
+          ],
+          "FORM_FACTORS": [
+            "MICRO_ATX"
+          ],
+          "SUPPORTED_CPU_IDS": [
+            "intel-core-i5-12400f",
+            "intel-core-i5-13400f",
+            "intel-core-i7-14700k",
+            "intel-core-i9-14900k"
+          ],
+          "MEMORY_FORM_FACTORS": [
+            "DIMM"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "asus-tuf-gaming-b550-plus",
@@ -1647,7 +2252,39 @@
       ],
       "sources": [
         "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b550-plus/techspec/"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "MEMORY_SLOTS": 4.0,
+          "MAX_MEMORY_GB": 128.0,
+          "PCIE_X16_SLOTS": 1,
+          "M2_NVME_SLOTS": 2.0,
+          "M2_HEATSINKS": 1,
+          "SATA_PORTS": 6.0,
+          "USB2_HEADERS": 1
+        },
+        "features": {
+          "SOCKETS": [
+            "AM4"
+          ],
+          "MEMORY_TYPES": [
+            "DDR4"
+          ],
+          "FORM_FACTORS": [
+            "ATX"
+          ],
+          "SUPPORTED_CPU_IDS": [
+            "amd-ryzen-3-4100",
+            "amd-ryzen-5-5500",
+            "amd-ryzen-5-5600",
+            "amd-ryzen-7-5700x"
+          ],
+          "MEMORY_FORM_FACTORS": [
+            "DIMM"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "msi-mag-b650-tomahawk-wifi",
@@ -1699,7 +2336,37 @@
       ],
       "sources": [
         "https://www.msi.com/Motherboard/MAG-B650-TOMAHAWK-WIFI/Specification"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "MEMORY_SLOTS": 4.0,
+          "MAX_MEMORY_GB": 256.0,
+          "PCIE_X16_SLOTS": 1,
+          "M2_NVME_SLOTS": 3.0,
+          "M2_HEATSINKS": 1,
+          "SATA_PORTS": 6.0,
+          "USB2_HEADERS": 1
+        },
+        "features": {
+          "SOCKETS": [
+            "AM5"
+          ],
+          "MEMORY_TYPES": [
+            "DDR5"
+          ],
+          "FORM_FACTORS": [
+            "ATX"
+          ],
+          "SUPPORTED_CPU_IDS": [
+            "amd-ryzen-7-7800x3d",
+            "amd-ryzen-9-7950x3d"
+          ],
+          "MEMORY_FORM_FACTORS": [
+            "DIMM"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "asus-tuf-gaming-z790-plus-wifi",
@@ -1751,7 +2418,39 @@
       ],
       "sources": [
         "https://www.asus.com/us/motherboards-components/motherboards/tuf-gaming/tuf-gaming-z790-plus-wifi/techspec/"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "MEMORY_SLOTS": 4.0,
+          "MAX_MEMORY_GB": 192.0,
+          "PCIE_X16_SLOTS": 1,
+          "M2_NVME_SLOTS": 4.0,
+          "M2_HEATSINKS": 1,
+          "SATA_PORTS": 4.0,
+          "USB2_HEADERS": 1
+        },
+        "features": {
+          "SOCKETS": [
+            "LGA1700"
+          ],
+          "MEMORY_TYPES": [
+            "DDR5"
+          ],
+          "FORM_FACTORS": [
+            "ATX"
+          ],
+          "SUPPORTED_CPU_IDS": [
+            "intel-core-i5-12400f",
+            "intel-core-i5-13400f",
+            "intel-core-i7-14700k",
+            "intel-core-i9-14900k"
+          ],
+          "MEMORY_FORM_FACTORS": [
+            "DIMM"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "asus-rog-crosshair-x670e-hero",
@@ -1803,7 +2502,37 @@
       ],
       "sources": [
         "https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x670e-hero-model/spec/"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "MEMORY_SLOTS": 4.0,
+          "MAX_MEMORY_GB": 192.0,
+          "PCIE_X16_SLOTS": 1,
+          "M2_NVME_SLOTS": 4.0,
+          "M2_HEATSINKS": 1,
+          "SATA_PORTS": 6.0,
+          "USB2_HEADERS": 1
+        },
+        "features": {
+          "SOCKETS": [
+            "AM5"
+          ],
+          "MEMORY_TYPES": [
+            "DDR5"
+          ],
+          "FORM_FACTORS": [
+            "ATX"
+          ],
+          "SUPPORTED_CPU_IDS": [
+            "amd-ryzen-7-7800x3d",
+            "amd-ryzen-9-7950x3d"
+          ],
+          "MEMORY_FORM_FACTORS": [
+            "DIMM"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "asus-rog-maximus-z790-hero",
@@ -1855,7 +2584,39 @@
       ],
       "sources": [
         "https://rog.asus.com/motherboards/rog-maximus/rog-maximus-z790-hero-model/spec/"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "MEMORY_SLOTS": 4.0,
+          "MAX_MEMORY_GB": 192.0,
+          "PCIE_X16_SLOTS": 1,
+          "M2_NVME_SLOTS": 3.0,
+          "M2_HEATSINKS": 1,
+          "SATA_PORTS": 6.0,
+          "USB2_HEADERS": 1
+        },
+        "features": {
+          "SOCKETS": [
+            "LGA1700"
+          ],
+          "MEMORY_TYPES": [
+            "DDR5"
+          ],
+          "FORM_FACTORS": [
+            "ATX"
+          ],
+          "SUPPORTED_CPU_IDS": [
+            "intel-core-i5-12400f",
+            "intel-core-i5-13400f",
+            "intel-core-i7-14700k",
+            "intel-core-i9-14900k"
+          ],
+          "MEMORY_FORM_FACTORS": [
+            "DIMM"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "kingston-a400-240gb",
@@ -1899,7 +2660,21 @@
       ],
       "sources": [
         "https://www.kingston.com/datasheets/SA400_en.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "NEEDS_M2_HEATSINK": 0
+        },
+        "features": {
+          "STORAGE_INTERFACES": [
+            "SATA"
+          ],
+          "FORM_FACTORS": [
+            "2.5"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "seagate-barracuda-1tb",
@@ -1947,7 +2722,21 @@
       ],
       "sources": [
         "https://www.seagate.com/www-content/datasheets/pdfs/3-5-barracudaDS1900-11-1806US-en_CA.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "NEEDS_M2_HEATSINK": 0
+        },
+        "features": {
+          "STORAGE_INTERFACES": [
+            "SATA"
+          ],
+          "FORM_FACTORS": [
+            "3.5"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "wd-blue-sn570-500gb",
@@ -1995,7 +2784,21 @@
       ],
       "sources": [
         "https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/western-digital/product/internal-drives/wd-blue-nvme-ssd/product-brief-wd-blue-sn570-nvme-ssd.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "NEEDS_M2_HEATSINK": 0
+        },
+        "features": {
+          "STORAGE_INTERFACES": [
+            "NVME"
+          ],
+          "FORM_FACTORS": [
+            "M2_2280"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "wd-blue-sn570",
@@ -2043,7 +2846,21 @@
       ],
       "sources": [
         "https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/western-digital/product/internal-drives/wd-blue-nvme-ssd/product-brief-wd-blue-sn570-nvme-ssd.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "NEEDS_M2_HEATSINK": 0
+        },
+        "features": {
+          "STORAGE_INTERFACES": [
+            "NVME"
+          ],
+          "FORM_FACTORS": [
+            "M2_2280"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "samsung-970-evo-plus-1tb",
@@ -2091,7 +2908,21 @@
       ],
       "sources": [
         "https://image.semiconductor.samsung.com/resources/data-sheet/Samsung_NVMe_SSD_970_EVO_Plus_Data_Sheet_Rev.3.0.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "NEEDS_M2_HEATSINK": 0
+        },
+        "features": {
+          "STORAGE_INTERFACES": [
+            "NVME"
+          ],
+          "FORM_FACTORS": [
+            "M2_2280"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "samsung-970-evo-plus-2tb",
@@ -2139,7 +2970,21 @@
       ],
       "sources": [
         "https://image.semiconductor.samsung.com/resources/data-sheet/Samsung_NVMe_SSD_970_EVO_Plus_Data_Sheet_Rev.3.0.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "NEEDS_M2_HEATSINK": 0
+        },
+        "features": {
+          "STORAGE_INTERFACES": [
+            "NVME"
+          ],
+          "FORM_FACTORS": [
+            "M2_2280"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "samsung-990-pro-1tb",
@@ -2187,7 +3032,21 @@
       ],
       "sources": [
         "https://download.semiconductor.samsung.com/resources/brochure/990_PRO_Series_Brouchure_Web_Version_1.0_230509.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "NEEDS_M2_HEATSINK": 0
+        },
+        "features": {
+          "STORAGE_INTERFACES": [
+            "NVME"
+          ],
+          "FORM_FACTORS": [
+            "M2_2280"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "samsung-990-pro-2tb",
@@ -2235,7 +3094,21 @@
       ],
       "sources": [
         "https://download.semiconductor.samsung.com/resources/brochure/990_PRO_Series_Brouchure_Web_Version_1.0_230509.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "NEEDS_M2_HEATSINK": 0
+        },
+        "features": {
+          "STORAGE_INTERFACES": [
+            "NVME"
+          ],
+          "FORM_FACTORS": [
+            "M2_2280"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "crucial-t700-1tb",
@@ -2283,7 +3156,21 @@
       ],
       "sources": [
         "https://www.crucial.com/content/dam/crucial/ssd-products/t700/flyers/product/b2c/crucial-t700-b2c-product-flyer-en.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "NEEDS_M2_HEATSINK": 1
+        },
+        "features": {
+          "STORAGE_INTERFACES": [
+            "NVME"
+          ],
+          "FORM_FACTORS": [
+            "M2_2280"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "crucial-t700-2tb",
@@ -2331,7 +3218,21 @@
       ],
       "sources": [
         "https://www.crucial.com/content/dam/crucial/ssd-products/t700/flyers/product/b2c/crucial-t700-b2c-product-flyer-en.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "NEEDS_M2_HEATSINK": 1
+        },
+        "features": {
+          "STORAGE_INTERFACES": [
+            "NVME"
+          ],
+          "FORM_FACTORS": [
+            "M2_2280"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "deepcool-pf400",
@@ -2375,7 +3276,23 @@
       ],
       "sources": [
         "https://global.deepcool.com/products/PowerSupplyUnits/powersupplyunits/2021/15142.shtml"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "PSU_W": 400.0,
+          "PSU_LENGTH_MM": 140.0,
+          "PCIE_8_PIN_CONNECTORS": 2,
+          "PCIE_8_PIN_CABLES": 1,
+          "NATIVE_16_PIN_CABLES": 0,
+          "SATA_POWER_CONNECTORS": 6
+        },
+        "features": {
+          "FORM_FACTORS": [
+            "ATX"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "msi-mag-a550bn",
@@ -2419,7 +3336,23 @@
       ],
       "sources": [
         "https://www.msi.com/Power-Supply/MAG-A550BN/Specification"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "PSU_W": 550.0,
+          "PSU_LENGTH_MM": 140.0,
+          "PCIE_8_PIN_CONNECTORS": 2,
+          "PCIE_8_PIN_CABLES": 1,
+          "NATIVE_16_PIN_CABLES": 0,
+          "SATA_POWER_CONNECTORS": 5
+        },
+        "features": {
+          "FORM_FACTORS": [
+            "ATX"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "corsair-cx650",
@@ -2463,7 +3396,23 @@
       ],
       "sources": [
         "https://www.corsair.com/ww/pl/p/psu/cp-9020278-ww/cx-series-cx650-650-watt-80-plus-bronze-atx-power-supply-ww-cp-9020278-ww"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "PSU_W": 650.0,
+          "PSU_LENGTH_MM": 125.0,
+          "PCIE_8_PIN_CONNECTORS": 2,
+          "PCIE_8_PIN_CABLES": 1,
+          "NATIVE_16_PIN_CABLES": 0,
+          "SATA_POWER_CONNECTORS": 3
+        },
+        "features": {
+          "FORM_FACTORS": [
+            "ATX"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "corsair-cx750",
@@ -2507,7 +3456,23 @@
       ],
       "sources": [
         "https://www.corsair.com/pl/pl/p/psu/cp-9020279-eu/cx-series-cx750-750-watt-80-plus-bronze-atx-power-supply-eu-cp-9020279-eu"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "PSU_W": 750.0,
+          "PSU_LENGTH_MM": 125.0,
+          "PCIE_8_PIN_CONNECTORS": 3,
+          "PCIE_8_PIN_CABLES": 2,
+          "NATIVE_16_PIN_CABLES": 0,
+          "SATA_POWER_CONNECTORS": 3
+        },
+        "features": {
+          "FORM_FACTORS": [
+            "ATX"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "corsair-rm750e-2025",
@@ -2551,7 +3516,23 @@
       ],
       "sources": [
         "https://www.corsair.com/us/en/explorer/diy-builder/power-supply-units/corsair-rme-series-2025/"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "PSU_W": 750.0,
+          "PSU_LENGTH_MM": 140.0,
+          "PCIE_8_PIN_CONNECTORS": 4,
+          "PCIE_8_PIN_CABLES": 3,
+          "NATIVE_16_PIN_CABLES": 1,
+          "SATA_POWER_CONNECTORS": 6
+        },
+        "features": {
+          "FORM_FACTORS": [
+            "ATX"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "corsair-rm850e-2025",
@@ -2595,7 +3576,23 @@
       ],
       "sources": [
         "https://www.corsair.com/us/en/explorer/diy-builder/power-supply-units/corsair-rme-series-2025/"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "PSU_W": 850.0,
+          "PSU_LENGTH_MM": 140.0,
+          "PCIE_8_PIN_CONNECTORS": 4,
+          "PCIE_8_PIN_CABLES": 3,
+          "NATIVE_16_PIN_CABLES": 1,
+          "SATA_POWER_CONNECTORS": 6
+        },
+        "features": {
+          "FORM_FACTORS": [
+            "ATX"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "corsair-rm850x-2024",
@@ -2639,7 +3636,23 @@
       ],
       "sources": [
         "https://www.corsair.com/newsroom/press-release/corsair-updates-popular-rmx-series-low-noise-power-supplies-with-atx-3-1-compliance-and-native-atx-12v-2x6-connector"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "PSU_W": 850.0,
+          "PSU_LENGTH_MM": 160.0,
+          "PCIE_8_PIN_CONNECTORS": 3,
+          "PCIE_8_PIN_CABLES": 3,
+          "NATIVE_16_PIN_CABLES": 1,
+          "SATA_POWER_CONNECTORS": 8
+        },
+        "features": {
+          "FORM_FACTORS": [
+            "ATX"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "corsair-rm1000x-2024",
@@ -2683,7 +3696,23 @@
       ],
       "sources": [
         "https://www.corsair.com/newsroom/press-release/corsair-updates-popular-rmx-series-low-noise-power-supplies-with-atx-3-1-compliance-and-native-atx-12v-2x6-connector"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "PSU_W": 1000.0,
+          "PSU_LENGTH_MM": 160.0,
+          "PCIE_8_PIN_CONNECTORS": 4,
+          "PCIE_8_PIN_CABLES": 4,
+          "NATIVE_16_PIN_CABLES": 1,
+          "SATA_POWER_CONNECTORS": 12
+        },
+        "features": {
+          "FORM_FACTORS": [
+            "ATX"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "corsair-hx1200i-2025",
@@ -2728,7 +3757,23 @@
       "sources": [
         "https://www.corsair.com/us/en/explorer/diy-builder/power-supply-units/corsair-hxi-series-2025/",
         "https://www.corsair.com/newsroom/press-release/corsair-showcases-innovative-hardware-at-ces-2025-with-new-cases-psus-ram-and-more"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "PSU_W": 1200.0,
+          "PSU_LENGTH_MM": 200.0,
+          "PCIE_8_PIN_CONNECTORS": 5,
+          "PCIE_8_PIN_CABLES": 5,
+          "NATIVE_16_PIN_CABLES": 2,
+          "SATA_POWER_CONNECTORS": 8
+        },
+        "features": {
+          "FORM_FACTORS": [
+            "ATX"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "corsair-hx1500i-2025",
@@ -2773,7 +3818,23 @@
       "sources": [
         "https://www.corsair.com/us/en/explorer/diy-builder/power-supply-units/corsair-hxi-series-2025/",
         "https://www.corsair.com/newsroom/press-release/corsair-showcases-innovative-hardware-at-ces-2025-with-new-cases-psus-ram-and-more"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "PSU_W": 1500.0,
+          "PSU_LENGTH_MM": 200.0,
+          "PCIE_8_PIN_CONNECTORS": 5,
+          "PCIE_8_PIN_CABLES": 5,
+          "NATIVE_16_PIN_CABLES": 2,
+          "SATA_POWER_CONNECTORS": 8
+        },
+        "features": {
+          "FORM_FACTORS": [
+            "ATX"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "deepcool-matrexx-40",
@@ -2829,7 +3890,31 @@
       ],
       "sources": [
         "https://global.deepcool.com/products/Cases/fulltowercases/2021/11876.shtml"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "MAX_GPU_LENGTH_MM": 320.0,
+          "MAX_COOLER_HEIGHT_MM": 165.0,
+          "MAX_PSU_LENGTH_MM": 160,
+          "CASE_SLOTS": 4.0,
+          "DRIVE_25_BAYS": 2,
+          "DRIVE_35_BAYS": 2
+        },
+        "features": {
+          "SUPPORTED_BOARD_FORMS": [
+            "MICRO_ATX",
+            "MINI_ITX"
+          ],
+          "PSU_FORMS": [
+            "ATX"
+          ],
+          "FAN_SIZES": [
+            "120",
+            "140"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "zalman-t6",
@@ -2881,7 +3966,31 @@
       ],
       "sources": [
         "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=133"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "MAX_GPU_LENGTH_MM": 280.0,
+          "MAX_COOLER_HEIGHT_MM": 165.0,
+          "MAX_PSU_LENGTH_MM": 160,
+          "CASE_SLOTS": 7.0,
+          "DRIVE_25_BAYS": 2,
+          "DRIVE_35_BAYS": 2
+        },
+        "features": {
+          "SUPPORTED_BOARD_FORMS": [
+            "MICRO_ATX",
+            "MINI_ITX",
+            "ATX"
+          ],
+          "PSU_FORMS": [
+            "ATX"
+          ],
+          "FAN_SIZES": [
+            "120"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "deepcool-cc560",
@@ -2937,7 +4046,40 @@
       ],
       "sources": [
         "https://ru.deepcool.com/products/Cases/CC560-Mid-Tower-ATX-PC-Case/2021/15236.shtml"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "MAX_GPU_LENGTH_MM": 370.0,
+          "MAX_COOLER_HEIGHT_MM": 163.0,
+          "MAX_PSU_LENGTH_MM": 170,
+          "CASE_SLOTS": 7.0,
+          "DRIVE_25_BAYS": 2,
+          "DRIVE_35_BAYS": 2
+        },
+        "features": {
+          "SUPPORTED_BOARD_FORMS": [
+            "MICRO_ATX",
+            "MINI_ITX",
+            "ATX"
+          ],
+          "PSU_FORMS": [
+            "ATX"
+          ],
+          "FAN_SIZES": [
+            "120",
+            "140"
+          ]
+        },
+        "radiatorMounts": [
+          {
+            "position": "FRONT",
+            "maxLength": 360,
+            "maxStack": 63,
+            "gpuClearance": 370,
+            "ramClearance": 100
+          }
+        ]
+      }
     },
     {
       "id": "montech-air-100-lite",
@@ -2993,7 +4135,31 @@
       ],
       "sources": [
         "https://www.montechpc.com/air-100-lite"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "MAX_GPU_LENGTH_MM": 330.0,
+          "MAX_COOLER_HEIGHT_MM": 161.0,
+          "MAX_PSU_LENGTH_MM": 160,
+          "CASE_SLOTS": 4.0,
+          "DRIVE_25_BAYS": 2,
+          "DRIVE_35_BAYS": 2
+        },
+        "features": {
+          "SUPPORTED_BOARD_FORMS": [
+            "MICRO_ATX",
+            "MINI_ITX"
+          ],
+          "PSU_FORMS": [
+            "ATX"
+          ],
+          "FAN_SIZES": [
+            "120",
+            "140"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "corsair-4000d-airflow",
@@ -3049,7 +4215,40 @@
       ],
       "sources": [
         "https://assets.corsair.com/image/upload/v1684779868/corsairmedia/sys_master/productcontent/WW_4000D_4000D_Airflow_QSG_AB.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "MAX_GPU_LENGTH_MM": 360.0,
+          "MAX_COOLER_HEIGHT_MM": 170.0,
+          "MAX_PSU_LENGTH_MM": 220,
+          "CASE_SLOTS": 7.0,
+          "DRIVE_25_BAYS": 2,
+          "DRIVE_35_BAYS": 2
+        },
+        "features": {
+          "SUPPORTED_BOARD_FORMS": [
+            "MICRO_ATX",
+            "MINI_ITX",
+            "ATX"
+          ],
+          "PSU_FORMS": [
+            "ATX"
+          ],
+          "FAN_SIZES": [
+            "120",
+            "140"
+          ]
+        },
+        "radiatorMounts": [
+          {
+            "position": "FRONT",
+            "maxLength": 360,
+            "maxStack": 63,
+            "gpuClearance": 360,
+            "ramClearance": 100
+          }
+        ]
+      }
     },
     {
       "id": "nzxt-h5-flow-2022",
@@ -3101,7 +4300,32 @@
       ],
       "sources": [
         "https://support.nzxt.com/hc/en-us/articles/37734705208347-H5-2022-Series-Specs"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "MAX_GPU_LENGTH_MM": 365.0,
+          "MAX_COOLER_HEIGHT_MM": 165.0,
+          "MAX_PSU_LENGTH_MM": 200,
+          "CASE_SLOTS": 7.0,
+          "DRIVE_25_BAYS": 2,
+          "DRIVE_35_BAYS": 1
+        },
+        "features": {
+          "SUPPORTED_BOARD_FORMS": [
+            "MICRO_ATX",
+            "MINI_ITX",
+            "ATX"
+          ],
+          "PSU_FORMS": [
+            "ATX"
+          ],
+          "FAN_SIZES": [
+            "120",
+            "140"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "fractal-meshify-2",
@@ -3157,7 +4381,40 @@
       ],
       "sources": [
         "https://assets.fractal-design.com/files/uxzbxy2o/production/1b5e72d86317371ecfa754c2f99957b7ae3ce173.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "MAX_GPU_LENGTH_MM": 467.0,
+          "MAX_COOLER_HEIGHT_MM": 185.0,
+          "MAX_PSU_LENGTH_MM": 250,
+          "CASE_SLOTS": 7.0,
+          "DRIVE_25_BAYS": 2,
+          "DRIVE_35_BAYS": 6
+        },
+        "features": {
+          "SUPPORTED_BOARD_FORMS": [
+            "MICRO_ATX",
+            "MINI_ITX",
+            "ATX"
+          ],
+          "PSU_FORMS": [
+            "ATX"
+          ],
+          "FAN_SIZES": [
+            "120",
+            "140"
+          ]
+        },
+        "radiatorMounts": [
+          {
+            "position": "FRONT",
+            "maxLength": 360,
+            "maxStack": 65,
+            "gpuClearance": 467,
+            "ramClearance": 100
+          }
+        ]
+      }
     },
     {
       "id": "lian-li-lancool-iii",
@@ -3213,7 +4470,47 @@
       ],
       "sources": [
         "https://lian-li.com/product/lancool-iii/"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "MAX_GPU_LENGTH_MM": 435.0,
+          "MAX_COOLER_HEIGHT_MM": 187.0,
+          "MAX_PSU_LENGTH_MM": 219.9,
+          "CASE_SLOTS": 8.0,
+          "DRIVE_25_BAYS": 8,
+          "DRIVE_35_BAYS": 4
+        },
+        "features": {
+          "SUPPORTED_BOARD_FORMS": [
+            "MICRO_ATX",
+            "MINI_ITX",
+            "ATX"
+          ],
+          "PSU_FORMS": [
+            "ATX"
+          ],
+          "FAN_SIZES": [
+            "120",
+            "140"
+          ]
+        },
+        "radiatorMounts": [
+          {
+            "position": "TOP",
+            "maxLength": 420,
+            "maxStack": 75,
+            "gpuClearance": 435,
+            "ramClearance": 44
+          },
+          {
+            "position": "FRONT",
+            "maxLength": 420,
+            "maxStack": 65,
+            "gpuClearance": 435,
+            "ramClearance": 100
+          }
+        ]
+      }
     },
     {
       "id": "lian-li-o11-dynamic-evo-xl",
@@ -3269,7 +4566,47 @@
       ],
       "sources": [
         "https://lian-li.com/pl/product/o11-dynamic-evo-xl/"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "MAX_GPU_LENGTH_MM": 460.0,
+          "MAX_COOLER_HEIGHT_MM": 167.0,
+          "MAX_PSU_LENGTH_MM": 219.9,
+          "CASE_SLOTS": 8.0,
+          "DRIVE_25_BAYS": 3,
+          "DRIVE_35_BAYS": 4
+        },
+        "features": {
+          "SUPPORTED_BOARD_FORMS": [
+            "MICRO_ATX",
+            "MINI_ITX",
+            "ATX"
+          ],
+          "PSU_FORMS": [
+            "ATX"
+          ],
+          "FAN_SIZES": [
+            "120",
+            "140"
+          ]
+        },
+        "radiatorMounts": [
+          {
+            "position": "TOP",
+            "maxLength": 420,
+            "maxStack": 65,
+            "gpuClearance": 460,
+            "ramClearance": 100
+          },
+          {
+            "position": "SIDE",
+            "maxLength": 420,
+            "maxStack": 65,
+            "gpuClearance": 460,
+            "ramClearance": 100
+          }
+        ]
+      }
     },
     {
       "id": "corsair-7000d-airflow",
@@ -3325,7 +4662,47 @@
       ],
       "sources": [
         "https://www.corsair.com/eu/en/p/pc-cases/CC-9011218-WW/7000d-airflow-full-tower-atx-pc-case-black-cc-9011218-ww"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "MAX_GPU_LENGTH_MM": 450.0,
+          "MAX_COOLER_HEIGHT_MM": 190.0,
+          "MAX_PSU_LENGTH_MM": 225,
+          "CASE_SLOTS": 8.0,
+          "DRIVE_25_BAYS": 4,
+          "DRIVE_35_BAYS": 6
+        },
+        "features": {
+          "SUPPORTED_BOARD_FORMS": [
+            "MICRO_ATX",
+            "MINI_ITX",
+            "ATX"
+          ],
+          "PSU_FORMS": [
+            "ATX"
+          ],
+          "FAN_SIZES": [
+            "120",
+            "140"
+          ]
+        },
+        "radiatorMounts": [
+          {
+            "position": "TOP",
+            "maxLength": 420,
+            "maxStack": 65,
+            "gpuClearance": 450,
+            "ramClearance": 100
+          },
+          {
+            "position": "FRONT",
+            "maxLength": 480,
+            "maxStack": 65,
+            "gpuClearance": 450,
+            "ramClearance": 100
+          }
+        ]
+      }
     },
     {
       "id": "arctic-alpine-am4",
@@ -3365,7 +4742,25 @@
       ],
       "sources": [
         "https://www.arctic.de/media/5c/dc/84/1585032731/alpine_am4_spec_sheet_german.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "COOLER_HEIGHT_MM": 69.0,
+          "RAM_CLEARANCE_MM": 100,
+          "FAN_RAISE_ALLOWED": 0,
+          "NEEDS_USB2": 0,
+          "NEEDS_SATA_POWER": 0
+        },
+        "features": {
+          "SOCKETS": [
+            "AM4"
+          ],
+          "COOLER_KIND": [
+            "AIR"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "arctic-alpine-17-co",
@@ -3405,7 +4800,26 @@
       ],
       "sources": [
         "https://www.arctic.de/en/Alpine-17-CO/ACALP00041A"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "COOLER_HEIGHT_MM": 77.0,
+          "RAM_CLEARANCE_MM": 100,
+          "FAN_RAISE_ALLOWED": 0,
+          "NEEDS_USB2": 0,
+          "NEEDS_SATA_POWER": 0
+        },
+        "features": {
+          "SOCKETS": [
+            "LGA1851",
+            "LGA1700"
+          ],
+          "COOLER_KIND": [
+            "AIR"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "deepcool-ag400",
@@ -3445,7 +4859,28 @@
       ],
       "sources": [
         "https://www.deepcool.com/products/Cooling/cpuaircoolers/GAMMAXX-AG400-Single-Tower-CPU-Cooler-1851-1700-AM5/2024/15898.shtml"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "COOLER_HEIGHT_MM": 150.0,
+          "RAM_CLEARANCE_MM": 100,
+          "FAN_RAISE_ALLOWED": 0,
+          "NEEDS_USB2": 0,
+          "NEEDS_SATA_POWER": 0
+        },
+        "features": {
+          "SOCKETS": [
+            "AM5",
+            "AM4",
+            "LGA1851",
+            "LGA1700"
+          ],
+          "COOLER_KIND": [
+            "AIR"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "id-cooling-se-214-xt",
@@ -3485,7 +4920,28 @@
       ],
       "sources": [
         "https://www.idcooling.com/product/detail?id=271&name=SE-214-XT"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "COOLER_HEIGHT_MM": 150.0,
+          "RAM_CLEARANCE_MM": 100,
+          "FAN_RAISE_ALLOWED": 0,
+          "NEEDS_USB2": 0,
+          "NEEDS_SATA_POWER": 0
+        },
+        "features": {
+          "SOCKETS": [
+            "AM5",
+            "AM4",
+            "LGA1851",
+            "LGA1700"
+          ],
+          "COOLER_KIND": [
+            "AIR"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "deepcool-ak400",
@@ -3525,7 +4981,27 @@
       ],
       "sources": [
         "https://www.deepcool.com/products/Cooling/cpuaircoolers/AK400-Performance-CPU-Cooler/2021/15222.shtml"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "COOLER_HEIGHT_MM": 155.0,
+          "RAM_CLEARANCE_MM": 100,
+          "FAN_RAISE_ALLOWED": 0,
+          "NEEDS_USB2": 0,
+          "NEEDS_SATA_POWER": 0
+        },
+        "features": {
+          "SOCKETS": [
+            "AM5",
+            "AM4",
+            "LGA1700"
+          ],
+          "COOLER_KIND": [
+            "AIR"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "coolermaster-hyper-212-halo-black",
@@ -3565,7 +5041,28 @@
       ],
       "sources": [
         "https://www.coolermaster.com/en-us/products/hyper-212-halo-black.html"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "COOLER_HEIGHT_MM": 154.0,
+          "RAM_CLEARANCE_MM": 100,
+          "FAN_RAISE_ALLOWED": 0,
+          "NEEDS_USB2": 0,
+          "NEEDS_SATA_POWER": 0
+        },
+        "features": {
+          "SOCKETS": [
+            "AM5",
+            "AM4",
+            "LGA1851",
+            "LGA1700"
+          ],
+          "COOLER_KIND": [
+            "AIR"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "noctua-nh-d15",
@@ -3596,7 +5093,7 @@
         },
         {
           "type": "COOLER_HEIGHT",
-          "value": "165 мм (с RAM до 32 мм)"
+          "value": "168 мм (с RAM до 32 мм)"
         },
         {
           "type": "CONTROL_CONNECTOR",
@@ -3604,8 +5101,30 @@
         }
       ],
       "sources": [
-        "https://cdn.noctua.at/media/noctua_nh_d15_infosheet_en_web.pdf"
-      ]
+        "https://cdn.noctua.at/media/noctua_nh_d15_infosheet_en_web.pdf",
+        "https://www.noctua.at/en/products/nh-d15/specifications"
+      ],
+      "hardware": {
+        "metrics": {
+          "COOLER_HEIGHT_MM": 168,
+          "RAM_CLEARANCE_MM": 32,
+          "FAN_RAISE_ALLOWED": 1,
+          "NEEDS_USB2": 0,
+          "NEEDS_SATA_POWER": 0
+        },
+        "features": {
+          "SOCKETS": [
+            "AM5",
+            "AM4",
+            "LGA1851",
+            "LGA1700"
+          ],
+          "COOLER_KIND": [
+            "AIR"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "bequiet-dark-rock-pro-5",
@@ -3645,7 +5164,28 @@
       ],
       "sources": [
         "https://www.bequiet.com/en-eur/products/dark-rock-pro-5"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "COOLER_HEIGHT_MM": 168.0,
+          "RAM_CLEARANCE_MM": 45,
+          "FAN_RAISE_ALLOWED": 0,
+          "NEEDS_USB2": 0,
+          "NEEDS_SATA_POWER": 0
+        },
+        "features": {
+          "SOCKETS": [
+            "AM5",
+            "AM4",
+            "LGA1851",
+            "LGA1700"
+          ],
+          "COOLER_KIND": [
+            "AIR"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "arctic-liquid-freezer-iii-360",
@@ -3697,7 +5237,31 @@
       ],
       "sources": [
         "https://www.arctic.de/en/Liquid-Freezer-III-360/ACFRE00136A"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "COOLER_HEIGHT_MM": 0.0,
+          "RAM_CLEARANCE_MM": 100,
+          "FAN_RAISE_ALLOWED": 0,
+          "NEEDS_USB2": 0,
+          "NEEDS_SATA_POWER": 0,
+          "RADIATOR_LENGTH_MM": 360,
+          "RADIATOR_THICKNESS_MM": 38.0,
+          "FAN_THICKNESS_MM": 25
+        },
+        "features": {
+          "SOCKETS": [
+            "AM5",
+            "AM4",
+            "LGA1851",
+            "LGA1700"
+          ],
+          "COOLER_KIND": [
+            "AIO"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "corsair-h150i-elite-capellix-xt",
@@ -3745,7 +5309,31 @@
       ],
       "sources": [
         "https://www.corsair.com/us/en/p/cpu-coolers/cw-9060070-ww/icue-h150i-elite-capellix-xt-liquid-cpu-cooler"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "COOLER_HEIGHT_MM": 0.0,
+          "RAM_CLEARANCE_MM": 100,
+          "FAN_RAISE_ALLOWED": 0,
+          "NEEDS_USB2": 1,
+          "NEEDS_SATA_POWER": 1,
+          "RADIATOR_LENGTH_MM": 360,
+          "RADIATOR_THICKNESS_MM": 27.0,
+          "FAN_THICKNESS_MM": 25
+        },
+        "features": {
+          "SOCKETS": [
+            "AM5",
+            "AM4",
+            "LGA1851",
+            "LGA1700"
+          ],
+          "COOLER_KIND": [
+            "AIO"
+          ]
+        },
+        "radiatorMounts": []
+      }
     },
     {
       "id": "arctic-p12-pwm",
@@ -3793,7 +5381,14 @@
       ],
       "sources": [
         "https://www.arctic.de/media/8c/5d/bd/1693305992/Spec_Sheet_P12_PWM_EN.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "FAN_SIZE_MM": 120.0
+        },
+        "features": {},
+        "radiatorMounts": []
+      }
     },
     {
       "id": "arctic-p14-pwm",
@@ -3841,7 +5436,14 @@
       ],
       "sources": [
         "https://www.arctic.de/en/P14-PWM/P14PWM"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "FAN_SIZE_MM": 140.0
+        },
+        "features": {},
+        "radiatorMounts": []
+      }
     },
     {
       "id": "bequiet-pure-wings-3-120-pwm",
@@ -3889,7 +5491,14 @@
       ],
       "sources": [
         "https://www.bequiet.com/en-eur/products/pure-wings-3-120mm-pwm"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "FAN_SIZE_MM": 120.0
+        },
+        "features": {},
+        "radiatorMounts": []
+      }
     },
     {
       "id": "bequiet-pure-wings-3-140-pwm",
@@ -3937,7 +5546,14 @@
       ],
       "sources": [
         "https://www.bequiet.com/en-row/products/pure-wings-3-140mm-pwm"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "FAN_SIZE_MM": 140.0
+        },
+        "features": {},
+        "radiatorMounts": []
+      }
     },
     {
       "id": "noctua-nf-p12-redux-1700-pwm",
@@ -3985,7 +5601,14 @@
       ],
       "sources": [
         "https://cdn.noctua.at/media/noctua_nf_p12_redux_1700_pwm_infosheet_en_web.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "FAN_SIZE_MM": 120.0
+        },
+        "features": {},
+        "radiatorMounts": []
+      }
     },
     {
       "id": "noctua-nf-p14s-redux-1500-pwm",
@@ -4033,7 +5656,14 @@
       ],
       "sources": [
         "https://www.noctua.at/en/products/nf-p14s-redux-1500-pwm/specifications"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "FAN_SIZE_MM": 140.0
+        },
+        "features": {},
+        "radiatorMounts": []
+      }
     },
     {
       "id": "noctua-nf-a12x25-pwm",
@@ -4081,7 +5711,14 @@
       ],
       "sources": [
         "https://cdn.noctua.at/media/noctua_nf_a12x25_pwm_infosheet_en_web.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "FAN_SIZE_MM": 120.0
+        },
+        "features": {},
+        "radiatorMounts": []
+      }
     },
     {
       "id": "noctua-nf-a14-pwm",
@@ -4129,7 +5766,14 @@
       ],
       "sources": [
         "https://www.noctua.at/en/products/nf-a14-pwm/specifications"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "FAN_SIZE_MM": 140.0
+        },
+        "features": {},
+        "radiatorMounts": []
+      }
     },
     {
       "id": "noctua-nf-a12x25-g2-pwm",
@@ -4177,7 +5821,14 @@
       ],
       "sources": [
         "https://cdn.noctua.at/media/noctua_nf_a12x25_g2_pwm_infosheet_en_web.pdf"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "FAN_SIZE_MM": 120.0
+        },
+        "features": {},
+        "radiatorMounts": []
+      }
     },
     {
       "id": "noctua-nf-a14x25-g2-pwm",
@@ -4225,7 +5876,14 @@
       ],
       "sources": [
         "https://www.noctua.at/en/products/nf-a14x25-g2-pwm/specifications"
-      ]
+      ],
+      "hardware": {
+        "metrics": {
+          "FAN_SIZE_MM": 140.0
+        },
+        "features": {},
+        "radiatorMounts": []
+      }
     }
   ]
 }

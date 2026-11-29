@@ -16,8 +16,11 @@ public class CatalogJsonReaderTest {
                 .put("rank", "C").put("marketPrice", 100)
                 .put("specifications", new JSONArray().put(attribute))
                 .put("compatibility", new JSONArray().put(attribute))
-                .put("sources", new JSONArray().put("https://example.com/specifications"));
-        return new JSONObject().put("schemaVersion", 1).put("components", new JSONArray().put(component));
+                .put("sources", new JSONArray().put("https://example.com/specifications"))
+                .put("hardware", new JSONObject().put("metrics", new JSONObject().put("CPU_BASE_W", 65).put("CPU_PEAK_W", 88))
+                        .put("features", new JSONObject().put("SOCKETS", new JSONArray().put("AM4")).put("MEMORY_TYPES", new JSONArray().put("DDR4")))
+                        .put("radiatorMounts", new JSONArray()));
+        return new JSONObject().put("schemaVersion", 2).put("components", new JSONArray().put(component));
     }
 
     private void rejects(JSONObject document) {
@@ -25,7 +28,7 @@ public class CatalogJsonReaderTest {
     }
 
     @Test public void rejectsUnsupportedSchemaAndEmptyCatalog() throws Exception {
-        rejects(catalog().put("schemaVersion", 2));
+        rejects(catalog().put("schemaVersion", 3));
         rejects(catalog().put("components", new JSONArray()));
     }
 

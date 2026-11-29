@@ -32,6 +32,7 @@ public class MarketplaceUseCasesTest {
         final int[] calls = {0};
         GameRepository game = new GameRepository() {
             public void load(String id, GameCallback callback) { calls[0]++; }
+            public void saveBuild(com.example.pocketpcworkshop.domain.assembly.BuildToSave build, GameCallback callback) { throw new UnsupportedOperationException("Not used in marketplace tests"); }
             public void purchase(MarketOffer offer, GameCallback callback) { calls[0]++; }
         };
         List<GameError> errors = new ArrayList<>();

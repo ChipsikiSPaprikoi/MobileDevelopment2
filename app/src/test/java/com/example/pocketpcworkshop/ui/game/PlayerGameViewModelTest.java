@@ -17,7 +17,9 @@ public class PlayerGameViewModelTest {
     private final PendingGame game = new PendingGame();
     private PlayerGameViewModel model() {
         return new PlayerGameViewModel(new ObserveSessionUseCase(auth), new LoadPlayerUseCase(auth, game),
-                new BuyComponentUseCase(auth, game), new GenerateMarketOfferUseCase(auth, new GameTestCatalog(), new Random(4)), Runnable::run);
+                new BuyComponentUseCase(auth, game), new GenerateMarketOfferUseCase(auth, new GameTestCatalog(), new Random(4)),
+                new com.example.pocketpcworkshop.domain.usecase.assembly.SaveBuildUseCase(auth, game, new com.example.pocketpcworkshop.domain.usecase.assembly.CheckBuildUseCase()),
+                new com.example.pocketpcworkshop.domain.usecase.assembly.CheckBuildUseCase(), Runnable::run, new androidx.lifecycle.SavedStateHandle());
     }
     @Test public void delayedPreviousAccountLoadAndPurchaseNeverReplaceCurrentAccount() {
         auth.setUser(user("a"));
@@ -72,6 +74,7 @@ public class PlayerGameViewModelTest {
     private static class PendingGame implements GameRepository {
         final List<GameCallback> loads = new ArrayList<>(), buys = new ArrayList<>();
         public void load(String uid, GameCallback callback) { loads.add(callback); }
-        public void purchase(MarketOffer offer, GameCallback callback) { buys.add(callback); }
+        public void saveBuild(com.example.pocketpcworkshop.domain.assembly.BuildToSave build, GameCallback callback) { throw new UnsupportedOperationException("Not used in marketplace tests"); }
+            public void purchase(MarketOffer offer, GameCallback callback) { buys.add(callback); }
     }
 }

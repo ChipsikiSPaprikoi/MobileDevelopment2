@@ -1,0 +1,6 @@
+package com.example.pocketpcworkshop.domain.hardware;
+
+public enum Feature {
+    SOCKETS, MEMORY_TYPES, MEMORY_FORM_FACTORS, FORM_FACTORS, SUPPORTED_BOARD_FORMS, PSU_FORMS,
+    SUPPORTED_CPU_IDS, STORAGE_INTERFACES, FAN_SIZES, COOLER_KIND
+}

@@ -46,6 +46,15 @@ public final class NavigationComponentNavigator implements Navigator {
         }
     }
 
+    @Override public void openComponentPicker(ComponentCategory category) {
+        Bundle arguments = new Bundle(); arguments.putString(NavigationArguments.CATEGORY, category.name());
+        controller.navigate(R.id.action_global_component_picker, arguments);
+    }
+    @Override public void openBuild(String id) {
+        Bundle arguments = new Bundle(); arguments.putString("build_id", id);
+        controller.navigate(R.id.action_global_build_detail, arguments);
+    }
+
     @Override public void requireSignIn() { controller.navigate(R.id.action_global_sign_in); }
 
     @Override public void goBack() { backDispatcher.onBackPressed(); }

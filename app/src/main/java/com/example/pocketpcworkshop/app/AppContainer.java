@@ -22,6 +22,7 @@ import com.example.pocketpcworkshop.data.game.RoomGameRepository;
 import com.example.pocketpcworkshop.domain.repository.GameRepository;
 import com.example.pocketpcworkshop.domain.usecase.game.*;
 import com.example.pocketpcworkshop.ui.game.PlayerGameViewModelFactory;
+import com.example.pocketpcworkshop.domain.usecase.assembly.*;
 
 /** Application-level composition root; UI code does not construct data sources. */
 public final class AppContainer {
@@ -54,9 +55,10 @@ public final class AppContainer {
         getCategoryComponents = new GetCategoryComponentsUseCase(catalogRepository);
         getComponent = new GetComponentUseCase(catalogRepository);
         GameRepository game = storage.create(catalogRepository);
+        CheckBuildUseCase checkBuild = new CheckBuildUseCase();
         gameFactory = new PlayerGameViewModelFactory(new ObserveSessionUseCase(authRepository),
                 new LoadPlayerUseCase(authRepository, game), new BuyComponentUseCase(authRepository, game),
-                new GenerateMarketOfferUseCase(authRepository, catalogRepository, random), ContextCompat.getMainExecutor(context));
+                new GenerateMarketOfferUseCase(authRepository, catalogRepository, random), new SaveBuildUseCase(authRepository, game, checkBuild), checkBuild, ContextCompat.getMainExecutor(context));
         registerUser = new RegisterUserUseCase(authRepository);
         signIn = new SignInUseCase(authRepository);
         sessionFactory = new SessionViewModelFactory(new GetCurrentUserUseCase(authRepository),

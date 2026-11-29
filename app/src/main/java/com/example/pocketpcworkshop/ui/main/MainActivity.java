@@ -62,7 +62,7 @@ public class MainActivity extends AppCompatActivity implements NavigationHost {
 
     private void renderPlayerHeader(AuthUser user) {
         int destination = controller.getCurrentDestination() == null ? 0 : controller.getCurrentDestination().getId();
-        boolean visible = user != null && (destination == R.id.player_shell_fragment || destination == R.id.profile_fragment);
+        boolean visible = user != null && (destination == R.id.player_shell_fragment || destination == R.id.profile_fragment || destination == R.id.component_picker_fragment || destination == R.id.build_detail_fragment);
         binding.playerHeaderContainer.setVisibility(visible ? View.VISIBLE : View.GONE);
         if (user == null) return;
         PlayerGameState state = game == null ? null : game.getState().getValue();
@@ -76,7 +76,7 @@ public class MainActivity extends AppCompatActivity implements NavigationHost {
     }
 
     private boolean hasPlayerBackStack() {
-        for (int id : new int[]{R.id.player_shell_fragment, R.id.profile_fragment}) {
+        for (int id : new int[]{R.id.player_shell_fragment, R.id.profile_fragment, R.id.component_picker_fragment, R.id.build_detail_fragment}) {
             try { controller.getBackStackEntry(id); return true; }
             catch (IllegalArgumentException absent) { /* Guest-only back stack. */ }
         }

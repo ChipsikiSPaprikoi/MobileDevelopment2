@@ -22,5 +22,6 @@ public class TestPocketPcApplication extends PocketPcApplication {
             return new RoomGameRepository(gameDatabase, catalog, tracked);
         }, new Random() { @Override public int nextInt(int bound) { return Math.floorMod(offerIndex, bound); } });
     }
+    public PlayerDatabase getGameDatabase() { return gameDatabase; }
     public FakeAuthRepository getAuth() { return auth; }
 }

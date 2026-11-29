@@ -1,0 +1,3 @@
+<resources><item type="id" name="slot_cpu"/><item type="id" name="slot_gpu"/><item type="id" name="slot_ram"/>
+    <item type="id" name="slot_board"/><item type="id" name="slot_storage"/><item type="id" name="slot_psu"/>
+    <item type="id" name="slot_case"/><item type="id" name="slot_cooler"/><item type="id" name="slot_fan"/></resources>

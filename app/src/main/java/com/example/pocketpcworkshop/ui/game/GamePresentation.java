@@ -12,6 +12,8 @@ public final class GamePresentation {
             case NOT_ENOUGH_COINS: return R.string.game_not_enough_coins;
             case SIGN_IN_REQUIRED: return R.string.game_sign_in_required;
             case EMPTY_CATALOG: return R.string.game_empty_catalog;
+            case COMPONENT_UNAVAILABLE: return R.string.assembly_component_unavailable;
+            case INCOMPATIBLE_BUILD: return R.string.assembly_incompatible;
             default: return R.string.game_storage_error;
         }
     }

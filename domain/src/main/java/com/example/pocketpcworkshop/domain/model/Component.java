@@ -1,5 +1,6 @@
 package com.example.pocketpcworkshop.domain.model;
 
+import com.example.pocketpcworkshop.domain.hardware.HardwareProfile;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
@@ -7,6 +8,7 @@ import java.util.Objects;
 
 /** Immutable catalog entry. Unknown prices are absent, never treated as zero. */
 public final class Component {
+    private final HardwareProfile hardware;
     private final String id;
     private final ComponentCategory category;
     private final String name;
@@ -20,6 +22,13 @@ public final class Component {
     public Component(String id, ComponentCategory category, String name, String manufacturer,
                      String summary, Rank rank, Long marketPrice,
                      List<ComponentAttribute> specifications, List<ComponentAttribute> compatibility) {
+        this(id, category, name, manufacturer, summary, rank, marketPrice, specifications, compatibility, HardwareProfile.UNKNOWN);
+    }
+
+    public Component(String id, ComponentCategory category, String name, String manufacturer,
+                     String summary, Rank rank, Long marketPrice, List<ComponentAttribute> specifications,
+                     List<ComponentAttribute> compatibility, HardwareProfile hardware) {
+        this.hardware = Objects.requireNonNull(hardware);
         this.id = Objects.requireNonNull(id);
         this.category = Objects.requireNonNull(category);
         this.name = Objects.requireNonNull(name);
@@ -31,6 +40,7 @@ public final class Component {
         this.compatibility = Collections.unmodifiableList(new ArrayList<>(compatibility));
     }
 
+    public HardwareProfile getHardware() { return hardware; }
     public String getId() { return id; }
     public ComponentCategory getCategory() { return category; }
     public String getName() { return name; }

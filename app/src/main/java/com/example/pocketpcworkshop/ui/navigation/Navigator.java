@@ -9,6 +9,8 @@ public interface Navigator {
     void openAuth(boolean register);
     void openPlayer();
     void openProfile();
+    void openComponentPicker(ComponentCategory category);
+    void openBuild(String id);
     void requireSignIn();
     void goBack();
 }

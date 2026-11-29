@@ -1,0 +1,51 @@
+<resources>
+    <string name="slot_cpu">Процессор</string><string name="slot_gpu">Видеокарта</string>
+    <string name="slot_ram">Оперативная память</string><string name="slot_board">Материнская плата</string>
+    <string name="slot_storage">Накопитель</string><string name="slot_psu">Блок питания</string>
+    <string name="slot_case">Корпус</string><string name="slot_cooler">Охлаждение процессора</string><string name="slot_fan">Корпусные вентиляторы</string>
+    <string name="pick_cpu">Выбрать процессор</string><string name="pick_gpu">Выбрать видеокарту</string>
+    <string name="pick_ram">Выбрать память</string><string name="pick_board">Выбрать плату</string>
+    <string name="pick_storage">Выбрать накопитель</string><string name="pick_psu">Выбрать блок питания</string>
+    <string name="pick_case">Выбрать корпус</string><string name="pick_cooler">Выбрать охлаждение</string><string name="pick_fan">Выбрать вентилятор</string>
+    <string name="replace_cpu">Заменить процессор</string><string name="replace_gpu">Заменить видеокарту</string>
+    <string name="replace_ram">Заменить память</string><string name="replace_board">Заменить плату</string>
+    <string name="replace_storage">Заменить накопитель</string><string name="replace_psu">Заменить блок питания</string>
+    <string name="replace_case">Заменить корпус</string><string name="replace_cooler">Заменить охлаждение</string><string name="replace_fan">Заменить вентилятор</string>
+    <string name="assembly_parts">Комплектующие</string><string name="assembly_count">%1$d / 9</string>
+    <string name="assembly_choose_inventory">Выбрать из инвентаря</string><string name="assembly_slot_description">%1$s: %2$s</string>
+    <string name="assembly_hint">Совместимость проверится перед завершением.</string>
+    <string name="assembly_finish">Завершить сборку</string><string name="assembly_save">Сохранить сборку</string>
+    <string name="assembly_saving">Сохранение…</string>
+    <string name="assembly_compatible">Совместимость подтверждена</string><string name="assembly_final_rank">Итоговый ранг сборки — %1$s</string>
+    <string name="assembly_incompatible">Комплектующие несовместимы</string>
+    <string name="assembly_component_unavailable">Выбранная деталь больше недоступна в инвентаре. Выберите другую.</string>
+    <string name="picker_caption">Из моих комплектующих</string><string name="picker_empty">В инвентаре пока нет свободных деталей этого типа.</string>
+    <string name="builds_empty">У вас пока нет готовых сборок.</string><string name="build_number">Сборка № %1$s</string>
+    <string name="build_subtitle">%1$s · %2$d ГБ RAM</string><string name="build_detail_title">Сборка ПК</string>
+    <string name="build_final_rank">Итоговый ранг</string><string name="build_missing">Сборка недоступна в этом аккаунте.</string>
+    <string name="build_label_cpu">CPU</string><string name="build_label_gpu">GPU</string><string name="build_label_ram">RAM</string>
+    <string name="build_label_board">Плата</string><string name="build_label_psu">PSU</string>
+    <string name="build_label_cooler">Кулер</string><string name="build_label_fan">Вентиляторы</string>
+    <string name="issue_socket_title">Несовместимые сокеты</string><string name="issue_memory_title">Несовместимая память</string>
+    <string name="issue_power_title">Не подходит блок питания</string><string name="issue_cooler_title">Не подходит охлаждение</string>
+    <string name="issue_cpu_socket">Процессор %1$s · материнская плата %2$s.</string>
+    <string name="issue_cpu_support">Процессор отсутствует в списке поддержки выбранной материнской платы.</string>
+    <string name="issue_memory_type">Память %1$s · материнская плата %2$s. Тип памяти должен поддерживаться также процессором.</string>
+    <string name="issue_memory_form">Формат модулей памяти не подходит к разъёмам материнской платы.</string>
+    <string name="issue_memory_capacity">Выбрано %1$s ГБ памяти, плата поддерживает до %2$s ГБ.</string>
+    <string name="issue_memory_modules">В комплекте %1$s модулей памяти, на плате %2$s слотов.</string>
+    <string name="issue_psu_power">Мощность БП — %1$s Вт. Для этой конфигурации требуется от %2$s Вт с запасом.</string>
+    <string name="issue_gpu_power">Не хватает разъёмов питания видеокарты или отдельных кабелей PCIe для её комплектного переходника.</string>
+    <string name="issue_cooler_socket">Охлаждение не поддерживает сокет процессора %1$s.</string>
+    <string name="issue_case_board">Корпус не подходит для платы формата %1$s.</string>
+    <string name="issue_case_gpu">Видеокарта не помещается в корпус по длине или толщине. Длина — %1$s мм, предел корпуса — %2$s мм.</string>
+    <string name="issue_case_cooler">Охлаждение не помещается с выбранной памятью и корпусом: требуется %1$s мм, доступно %2$s мм.</string>
+    <string name="issue_case_psu">Блок питания не подходит по формату или длине: %1$s мм при пределе %2$s мм.</string>
+    <string name="issue_storage_port">На материнской плате нет подходящего подключения %1$s для накопителя.</string>
+    <string name="issue_storage_bay">В корпусе нет отсека %1$s″ для накопителя.</string>
+    <string name="issue_storage_heatsink">Этому SSD нужен радиатор M.2. На выбранной плате комплектного радиатора нет.</string>
+    <string name="issue_fan">В корпусе нет крепления для вентилятора %1$s мм.</string>
+    <string name="issue_radiator">Для СЖО %1$s мм нет подходящего места с учётом толщины радиатора, вентиляторов, видеокарты и памяти.</string>
+    <string name="issue_cooler_connection">Не хватает подключения %1$s для системы охлаждения.</string>
+    <string name="issue_missing_data">Недостаточно технических данных для подтверждения совместимости.</string>
+</resources>

@@ -14,7 +14,8 @@ public class SaveBuildUseCaseTest {
         FakeAuthRepository auth=new FakeAuthRepository();
         final int[] writes={0};
         GameRepository repository=new GameRepository() {
-            public void load(String uid,GameCallback callback) { fail(); }
+            public void sellBuild(com.example.pocketpcworkshop.domain.orders.SaleCommand command,GameCallback callback) { throw new UnsupportedOperationException("Sale is outside this test"); }
+        public void load(String uid,GameCallback callback) { fail(); }
             public void purchase(MarketOffer offer,GameCallback callback) { fail(); }
             public void saveBuild(BuildToSave build,GameCallback callback) { writes[0]++; }
         };

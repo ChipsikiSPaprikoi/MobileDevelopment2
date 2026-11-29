@@ -6,5 +6,6 @@ import androidx.room.*;
 public class PlayerEntity {
     @PrimaryKey @NonNull public String ownerId;
     public long balance;
+    @ColumnInfo(defaultValue="0") public long experience;
     public PlayerEntity(@NonNull String ownerId, long balance) { this.ownerId = ownerId; this.balance = balance; }
 }

@@ -18,7 +18,8 @@
             <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="22dp">
                 <TextView android:id="@+id/build_detail_rank" style="@style/WorkshopText" android:layout_width="34dp" android:layout_height="26dp" android:gravity="center"
                     android:textSize="12sp" android:textStyle="bold" android:textColor="@color/workshop_accent" android:background="@drawable/background_rank" />
-                <TextView style="@style/WorkshopBody" android:text="@string/build_final_rank" android:layout_marginStart="10dp" />
+                <TextView style="@style/WorkshopBody" android:text="@string/build_final_rank" android:layout_marginStart="10dp" android:layout_width="0dp" android:layout_weight="1" />
+                <TextView android:id="@+id/build_detail_value" style="@style/WorkshopText" android:layout_width="wrap_content" android:textSize="13sp" android:textStyle="bold" />
             </LinearLayout>
             <TextView style="@style/WorkshopSection" android:text="@string/assembly_parts" android:layout_marginTop="28dp" />
             <LinearLayout android:id="@+id/build_detail_rows" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />

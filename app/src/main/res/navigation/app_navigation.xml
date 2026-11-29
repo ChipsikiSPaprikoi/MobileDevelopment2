@@ -49,4 +49,20 @@
         app:popUpTo="@id/app_navigation" app:popUpToInclusive="true" app:launchSingleTop="true" />
     <action android:id="@+id/action_global_sign_in" app:destination="@id/auth_fragment"
         app:popUpTo="@id/app_navigation" app:popUpToInclusive="true" app:launchSingleTop="true" />
+    <fragment android:id="@+id/order_detail_fragment" android:name="com.example.pocketpcworkshop.ui.orders.OrderDetailFragment">
+        <argument android:name="order_id" app:argType="string" />
+    </fragment>
+    <action android:id="@+id/action_global_order_detail" app:destination="@id/order_detail_fragment" />
+    <fragment android:id="@+id/build_picker_fragment" android:name="com.example.pocketpcworkshop.ui.orders.BuildPickerFragment">
+        <argument android:name="order_id" app:argType="string" />
+    </fragment>
+    <action android:id="@+id/action_global_build_picker" app:destination="@id/build_picker_fragment" />
+    <fragment android:id="@+id/order_assembly_fragment" android:name="com.example.pocketpcworkshop.ui.assembly.AssemblyFragment">
+        <argument android:name="order_id" app:argType="string" />
+    </fragment>
+    <action android:id="@+id/action_global_order_assembly" app:destination="@id/order_assembly_fragment" />
+    <fragment android:id="@+id/sale_result_fragment" android:name="com.example.pocketpcworkshop.ui.orders.SaleResultFragment">
+        <argument android:name="order_id" app:argType="string" />
+    </fragment>
+    <action android:id="@+id/action_global_sale_result" app:destination="@id/sale_result_fragment" />
 </navigation>

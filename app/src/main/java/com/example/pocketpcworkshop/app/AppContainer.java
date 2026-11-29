@@ -58,7 +58,9 @@ public final class AppContainer {
         CheckBuildUseCase checkBuild = new CheckBuildUseCase();
         gameFactory = new PlayerGameViewModelFactory(new ObserveSessionUseCase(authRepository),
                 new LoadPlayerUseCase(authRepository, game), new BuyComponentUseCase(authRepository, game),
-                new GenerateMarketOfferUseCase(authRepository, catalogRepository, random), new SaveBuildUseCase(authRepository, game, checkBuild), checkBuild, ContextCompat.getMainExecutor(context));
+                new GenerateMarketOfferUseCase(authRepository, catalogRepository, random), new SaveBuildUseCase(authRepository, game, checkBuild), checkBuild,
+                new com.example.pocketpcworkshop.domain.usecase.orders.SellBuildUseCase(authRepository,game,
+                        new com.example.pocketpcworkshop.domain.usecase.orders.CheckOrderUseCase()), ContextCompat.getMainExecutor(context));
         registerUser = new RegisterUserUseCase(authRepository);
         signIn = new SignInUseCase(authRepository);
         sessionFactory = new SessionViewModelFactory(new GetCurrentUserUseCase(authRepository),

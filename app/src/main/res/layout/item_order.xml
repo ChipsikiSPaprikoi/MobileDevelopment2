@@ -1,0 +1,7 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="104dp" android:layout_marginBottom="12dp" android:padding="14dp" android:orientation="vertical" android:background="@drawable/background_catalog_row" android:focusable="true" android:clickable="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:id="@+id/order_title" style="@style/WorkshopText" android:layout_width="0dp" android:layout_weight="1" android:textStyle="bold" android:textSize="16sp" />
+        <TextView android:id="@+id/order_indicator" style="@style/WorkshopText" android:layout_width="wrap_content" android:textColor="@color/workshop_accent" android:textStyle="bold" />
+    </LinearLayout>
+    <TextView android:id="@+id/order_subtitle" style="@style/WorkshopBody" android:textSize="12sp" android:layout_marginTop="8dp" />
+</LinearLayout>

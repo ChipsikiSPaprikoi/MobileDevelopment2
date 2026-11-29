@@ -17,7 +17,7 @@ public class MarketplaceUseCasesTest {
         Set<String> ids = new HashSet<>();
         boolean cheaper = false, dearer = false;
         for (int i = 0; i < 500; i++) {
-            MarketOffer offer = useCase.execute("a", previous);
+            MarketOffer offer = useCase.execute("a", previous,com.example.pocketpcworkshop.domain.model.Rank.C);
             long market = offer.getComponent().getMarketPrice();
             assertTrue(offer.getPrice() >= market * 0.9 && offer.getPrice() <= market * 1.1);
             assertNotEquals(market, offer.getPrice());
@@ -31,7 +31,8 @@ public class MarketplaceUseCasesTest {
     @Test public void signedOutAndReplacedSessionsCannotGenerateLoadOrBuyForOldOwner() {
         final int[] calls = {0};
         GameRepository game = new GameRepository() {
-            public void load(String id, GameCallback callback) { calls[0]++; }
+            public void sellBuild(com.example.pocketpcworkshop.domain.orders.SaleCommand command,GameCallback callback) { throw new UnsupportedOperationException("Sale is outside this test"); }
+        public void load(String id, GameCallback callback) { calls[0]++; }
             public void saveBuild(com.example.pocketpcworkshop.domain.assembly.BuildToSave build, GameCallback callback) { throw new UnsupportedOperationException("Not used in marketplace tests"); }
             public void purchase(MarketOffer offer, GameCallback callback) { calls[0]++; }
         };
@@ -45,7 +46,7 @@ public class MarketplaceUseCasesTest {
         auth.setUser(new AuthUser("b", "B", "b@example.com"));
         new BuyComponentUseCase(auth, game).execute(old, result);
         new LoadPlayerUseCase(auth, game).execute("a", result);
-        assertNull(new GenerateMarketOfferUseCase(auth, catalog, new Random()).execute("a", null));
+        assertNull(new GenerateMarketOfferUseCase(auth, catalog, new Random()).execute("a", null,com.example.pocketpcworkshop.domain.model.Rank.C));
         assertEquals(0, calls[0]); assertEquals(3, errors.size());
         for (GameError error : errors) assertEquals(GameError.SIGN_IN_REQUIRED, error);
     }

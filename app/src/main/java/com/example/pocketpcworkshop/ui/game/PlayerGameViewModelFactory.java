@@ -15,13 +15,14 @@ public final class PlayerGameViewModelFactory implements ViewModelProvider.Facto
     private final Executor main;
     private final SaveBuildUseCase save;
     private final CheckBuildUseCase check;
+    private final com.example.pocketpcworkshop.domain.usecase.orders.SellBuildUseCase sell;
     public PlayerGameViewModelFactory(ObserveSessionUseCase observe, LoadPlayerUseCase load,
-            BuyComponentUseCase buy, GenerateMarketOfferUseCase generate, SaveBuildUseCase save, CheckBuildUseCase check, Executor main) {
-        this.save = save; this.check = check;
+            BuyComponentUseCase buy, GenerateMarketOfferUseCase generate, SaveBuildUseCase save, CheckBuildUseCase check, com.example.pocketpcworkshop.domain.usecase.orders.SellBuildUseCase sell, Executor main) {
+        this.sell=sell;this.save = save; this.check = check;
         this.observe = observe; this.load = load; this.buy = buy; this.generate = generate; this.main = main;
     }
     @NonNull @Override public <T extends ViewModel> T create(@NonNull Class<T> modelClass, @NonNull CreationExtras extras) {
-        if (modelClass == PlayerGameViewModel.class) return modelClass.cast(new PlayerGameViewModel(observe, load, buy, generate, save, check, main, SavedStateHandleSupport.createSavedStateHandle(extras)));
+        if (modelClass == PlayerGameViewModel.class) return modelClass.cast(new PlayerGameViewModel(observe, load, buy, generate, save, check, sell, main, SavedStateHandleSupport.createSavedStateHandle(extras)));
         throw new IllegalArgumentException("Unsupported ViewModel: " + modelClass.getName());
     }
 }

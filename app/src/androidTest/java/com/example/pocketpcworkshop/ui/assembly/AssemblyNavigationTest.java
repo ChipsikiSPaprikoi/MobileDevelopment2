@@ -43,13 +43,15 @@ public class AssemblyNavigationTest {
     @After public void clear() { app.getAuth().reset(); IdlingRegistry.getInstance().unregister(app.storageIdle); }
     private AuthUser user(String uid) { return new AuthUser(uid,"Builder",uid+"@example.com"); }
     private void seed(String uid,boolean wrongCpu) {
+        app.getGameDatabase().players().load(uid);
+        app.getGameDatabase().getOpenHelper().getWritableDatabase().execSQL("UPDATE player_accounts SET experience=1000 WHERE ownerId=?",new Object[]{uid});
         for (String id:PARTS) purchase(uid,id);
         if (wrongCpu) purchase(uid,"intel-core-i5-12400f");
     }
     private void purchase(String uid,String id) {
         Component component=app.getContainer().getCatalogRepository().findComponent(id);
         assertNotNull(component);
-        assertNotNull(app.getGameDatabase().players().buy(new InventoryEntity(uid,UUID.randomUUID().toString(),id,component.getMarketPrice(),System.currentTimeMillis())));
+        assertNotNull(app.getGameDatabase().players().buy(new InventoryEntity(uid,UUID.randomUUID().toString(),id,component.getMarketPrice(),System.currentTimeMillis()),component.getRank()));
     }
     private void choose(ComponentCategory slot,String id) {
         onView(withId(AssemblyPresentation.slotId(slot))).perform(scrollTo(),click());

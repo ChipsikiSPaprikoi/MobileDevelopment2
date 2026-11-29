@@ -1,0 +1,38 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="14dp" android:paddingBottom="14dp">
+    <include android:id="@+id/screen_header" layout="@layout/view_screen_header" />
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="false" android:scrollbars="none">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="20dp">
+            <ProgressBar android:id="@+id/order_progress" android:layout_width="32dp" android:layout_height="32dp" android:layout_gravity="center" android:indeterminateTint="@color/workshop_accent" android:visibility="gone" />
+            <TextView android:id="@+id/order_missing" style="@style/WorkshopBody" android:text="@string/order_missing" android:layout_marginTop="24dp" android:visibility="gone" />
+            <LinearLayout android:id="@+id/order_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView style="@style/WorkshopSection" android:text="@string/order_requirements" android:layout_marginTop="22dp" />
+                <LinearLayout android:id="@+id/order_requirement_rows" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+                <TextView style="@style/WorkshopSection" android:text="@string/order_reward" android:layout_marginTop="30dp" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/background_catalog_row" android:padding="14dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                        <TextView android:id="@+id/order_reward_coins" style="@style/WorkshopText" android:layout_width="0dp" android:layout_weight="1" android:textStyle="bold" android:textSize="15sp" />
+                        <TextView android:id="@+id/order_reward_exp" style="@style/WorkshopText" android:layout_width="wrap_content" android:layout_marginStart="8dp" android:textStyle="bold" android:textSize="13sp" android:textColor="@color/workshop_accent" />
+                    </LinearLayout>
+                    <TextView style="@style/WorkshopBody" android:text="@string/order_reward_explanation" android:textSize="11sp" android:layout_marginTop="8dp" />
+                </LinearLayout>
+                <TextView style="@style/WorkshopSection" android:text="@string/order_check" android:layout_marginTop="30dp" />
+                <LinearLayout android:id="@+id/order_build_field" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="76dp" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="10dp" android:paddingEnd="4dp" android:paddingTop="10dp" android:paddingBottom="10dp" android:background="@drawable/background_catalog_row" android:clickable="true" android:focusable="true">
+                    <ImageView android:layout_width="44dp" android:layout_height="48dp" android:src="@drawable/component_case" android:importantForAccessibility="no" />
+                    <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="10dp">
+                        <TextView android:id="@+id/order_build_name" style="@style/WorkshopText" android:textSize="14sp" android:textStyle="bold" />
+                        <TextView android:id="@+id/order_build_subtitle" style="@style/WorkshopBody" android:textSize="11sp" android:layout_marginTop="5dp" />
+                    </LinearLayout>
+                    <ImageButton android:id="@+id/order_remove_build" android:layout_width="48dp" android:layout_height="48dp" android:src="@android:drawable/ic_menu_close_clear_cancel" app:tint="@color/workshop_secondary" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="@string/order_remove_build" android:visibility="gone" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/order_validation" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:padding="14dp" android:orientation="vertical" android:visibility="gone" android:accessibilityLiveRegion="polite">
+                    <TextView android:id="@+id/order_validation_title" style="@style/WorkshopText" android:textSize="14sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/order_validation_message" style="@style/WorkshopBody" android:textSize="12sp" android:layout_marginTop="6dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <TextView android:id="@+id/order_error" style="@style/WorkshopBody" android:textSize="12sp" android:textColor="@color/workshop_error" android:visibility="gone" android:accessibilityLiveRegion="polite" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/order_retry" style="@style/WorkshopSecondaryButton" android:text="@string/order_retry" android:visibility="gone" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/order_assemble" style="@style/WorkshopSecondaryButton" android:text="@string/order_assemble" android:layout_marginTop="8dp" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/order_sell" style="@style/WorkshopButton" android:text="@string/order_sell" android:layout_marginTop="8dp" android:enabled="false" />
+</LinearLayout>

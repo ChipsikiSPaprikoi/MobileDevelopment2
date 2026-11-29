@@ -19,7 +19,7 @@ public final class BuildTestParts {
                 case MOTHERBOARD: p.number(MEMORY_SLOTS,4).number(MAX_MEMORY_GB,128).number(PCIE_X16_SLOTS,1).number(M2_NVME_SLOTS,2)
                         .number(M2_HEATSINKS,1).number(SATA_PORTS,4).number(USB2_HEADERS,1).feature(SOCKETS,"AM4").feature(MEMORY_TYPES,"DDR4")
                         .feature(FORM_FACTORS,"MICRO_ATX").feature(MEMORY_FORM_FACTORS,"DIMM").feature(SUPPORTED_CPU_IDS,"test-cpu"); break;
-                case STORAGE: p.number(NEEDS_M2_HEATSINK,0).feature(STORAGE_INTERFACES,"NVME").feature(FORM_FACTORS,"M2_2280"); break;
+                case STORAGE: p.number(NEEDS_M2_HEATSINK,0).number(STORAGE_GB,1000).feature(STORAGE_TYPES,"SSD").feature(STORAGE_INTERFACES,"NVME").feature(FORM_FACTORS,"M2_2280"); break;
                 case PSU: p.number(PSU_W,650).number(PSU_LENGTH_MM,125).number(PCIE_8_PIN_CONNECTORS,2).number(PCIE_8_PIN_CABLES,1)
                         .number(NATIVE_16_PIN_CABLES,0).number(SATA_POWER_CONNECTORS,3).feature(FORM_FACTORS,"ATX"); break;
                 case CASE: p.number(MAX_GPU_LENGTH_MM,320).number(MAX_COOLER_HEIGHT_MM,165).number(MAX_PSU_LENGTH_MM,160).number(CASE_SLOTS,4)

@@ -55,6 +55,21 @@ public final class NavigationComponentNavigator implements Navigator {
         controller.navigate(R.id.action_global_build_detail, arguments);
     }
 
+    private Bundle orderArgs(String id) { Bundle args=new Bundle();args.putString("order_id",id);return args; }
+    @Override public void openOrder(String id) { controller.navigate(R.id.action_global_order_detail,orderArgs(id)); }
+    @Override public void openBuildPicker(String id) { controller.navigate(R.id.action_global_build_picker,orderArgs(id)); }
+    @Override public void openOrderAssembly(String id) { controller.navigate(R.id.action_global_order_assembly,orderArgs(id)); }
+    @Override public void returnToOrder(String id) {
+        try {
+            Bundle args=controller.getBackStackEntry(R.id.order_detail_fragment).getArguments();
+            if (args!=null && id.equals(args.getString("order_id")) && controller.popBackStack(R.id.order_detail_fragment,false)) return;
+        } catch(IllegalArgumentException absent) { /* Restore a detail screen after a missing back stack. */ }
+        openOrder(id);
+    }
+    @Override public void openSaleResult(String id) {
+        controller.navigate(R.id.action_global_sale_result,orderArgs(id),new androidx.navigation.NavOptions.Builder()
+                .setPopUpTo(R.id.order_detail_fragment,true).build());
+    }
     @Override public void requireSignIn() { controller.navigate(R.id.action_global_sign_in); }
 
     @Override public void goBack() { backDispatcher.onBackPressed(); }

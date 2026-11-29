@@ -13,6 +13,11 @@ public final class GamePresentation {
             case SIGN_IN_REQUIRED: return R.string.game_sign_in_required;
             case EMPTY_CATALOG: return R.string.game_empty_catalog;
             case COMPONENT_UNAVAILABLE: return R.string.assembly_component_unavailable;
+            case RANK_LOCKED: return R.string.order_locked;
+            case ORDER_UNAVAILABLE: return R.string.order_missing;
+            case ORDER_COMPLETED: return R.string.order_already_completed;
+            case BUILD_UNAVAILABLE: return R.string.order_build_unavailable;
+            case ORDER_REQUIREMENTS: return R.string.order_invalid;
             case INCOMPATIBLE_BUILD: return R.string.assembly_incompatible;
             default: return R.string.game_storage_error;
         }

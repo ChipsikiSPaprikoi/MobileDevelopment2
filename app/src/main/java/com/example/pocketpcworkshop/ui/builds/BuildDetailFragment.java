@@ -38,6 +38,8 @@ public final class BuildDetailFragment extends BaseGameFragment {
         rendered = build; binding.buildDetailRows.removeAllViews();
         if (build == null) return;
         binding.buildDetailRank.setText(build.getRank().getLabel());
+        binding.buildDetailValue.setText(getString(R.string.price_coins,GamePresentation.coins(build.getMarketValue())));
+        binding.buildDetailValue.setContentDescription(getString(R.string.build_market_value,GamePresentation.coins(build.getMarketValue())));
         for (ComponentCategory slot : ComponentCategory.values()) {
             OwnedComponent item = build.getParts().get(slot);
             ItemComponentAttributeBinding row = ItemComponentAttributeBinding.inflate(getLayoutInflater(),binding.buildDetailRows,false);

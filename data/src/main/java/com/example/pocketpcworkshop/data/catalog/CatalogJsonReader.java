@@ -35,7 +35,7 @@ public final class CatalogJsonReader {
                 throw new IllegalArgumentException("Expected a single catalog JSON object");
             }
             JSONObject catalog = (JSONObject) root;
-            if (integer(catalog, "schemaVersion") != 2) {
+            if (integer(catalog, "schemaVersion") != 3) {
                 throw new IllegalArgumentException("Unsupported catalog schema version");
             }
             JSONArray entries = catalog.getJSONArray("components");

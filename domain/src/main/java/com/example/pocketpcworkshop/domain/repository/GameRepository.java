@@ -8,4 +8,5 @@ public interface GameRepository {
     /** Atomic and idempotent by (ownerId, offerId), including across process restarts. */
     void purchase(MarketOffer offer, GameCallback callback);
     void saveBuild(com.example.pocketpcworkshop.domain.assembly.BuildToSave build, GameCallback callback);
+    void sellBuild(com.example.pocketpcworkshop.domain.orders.SaleCommand sale, GameCallback callback);
 }

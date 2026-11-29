@@ -39,7 +39,7 @@ public final class MarketplaceFragment extends BaseGameFragment {
             binding.marketSwipe.cancelTransition();
             shownOwnerId = state.ownerId;
         }
-        binding.marketSwipe.setSwipeEnabled(state.offer != null && state.ownerId != null && !state.loading && !state.buying && !state.saving);
+        binding.marketSwipe.setSwipeEnabled(state.offer != null && state.ownerId != null && !state.loading && !state.buying && !(state.saving || state.orders.selling));
         binding.marketProgress.setVisibility(state.loading ? View.VISIBLE : View.GONE);
         binding.marketError.setVisibility(state.error == null ? View.GONE : View.VISIBLE);
         if (state.error != null) binding.marketError.setText(GamePresentation.error(state.error));
@@ -67,7 +67,7 @@ public final class MarketplaceFragment extends BaseGameFragment {
         binding.marketPrice.setText(CatalogResources.price(requireContext(), component.getMarketPrice()));
         binding.offerPrice.setText(CatalogResources.price(requireContext(), offer.getPrice()));
         binding.buyComponent.setText(state.buying ? getString(R.string.game_buying) : getString(R.string.game_buy_for, GamePresentation.coins(offer.getPrice())));
-        binding.buyComponent.setEnabled(!state.buying && !state.loading && !state.saving && !binding.marketSwipe.isTransitioning());
+        binding.buyComponent.setEnabled(!state.buying && !state.loading && !(state.saving || state.orders.selling) && !binding.marketSwipe.isTransitioning());
         binding.buyComponent.setVisibility(state.purchased ? View.GONE : View.VISIBLE);
         binding.purchaseSuccess.setVisibility(state.purchased ? View.VISIBLE : View.GONE);
         binding.purchaseDescription.setText(getString(R.string.game_purchase_description, component.getName()));

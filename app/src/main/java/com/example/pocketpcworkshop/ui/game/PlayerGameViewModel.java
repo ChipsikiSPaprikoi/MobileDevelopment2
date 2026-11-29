@@ -10,10 +10,18 @@ import com.example.pocketpcworkshop.domain.assembly.*;
 import com.example.pocketpcworkshop.domain.model.*;
 import com.example.pocketpcworkshop.domain.usecase.assembly.*;
 import java.util.concurrent.Executor;
+import com.example.pocketpcworkshop.domain.orders.CustomerOrder;
+import com.example.pocketpcworkshop.domain.usecase.orders.SellBuildUseCase;
+import com.example.pocketpcworkshop.ui.orders.*;
 
 /** Activity-scoped owner of gameplay state. All mutations run on the main executor. */
 public final class PlayerGameViewModel extends ViewModel {
     private final LoadPlayerUseCase load;
+    private final SellBuildUseCase sell;
+    private final OrderSelections orderSelections;
+    private boolean selling;
+    private GameError orderError;
+    private String completedOrderId, savedForOrderId;
     private final BuyComponentUseCase buy;
     private final GenerateMarketOfferUseCase generate;
     private final Executor main;
@@ -36,7 +44,8 @@ public final class PlayerGameViewModel extends ViewModel {
 
     public PlayerGameViewModel(ObserveSessionUseCase observe, LoadPlayerUseCase load,
             BuyComponentUseCase buy, GenerateMarketOfferUseCase generate, SaveBuildUseCase saveBuild,
-            CheckBuildUseCase checkBuild, Executor main, SavedStateHandle savedState) {
+            CheckBuildUseCase checkBuild, SellBuildUseCase sell, Executor main, SavedStateHandle savedState) {
+        this.sell=sell; this.orderSelections=new OrderSelections(savedState);
         this.load = load; this.buy = buy; this.generate = generate; this.main = main;
         this.saveBuild = saveBuild; this.checkBuild = checkBuild; this.savedState = savedState;
         publish();
@@ -51,6 +60,7 @@ public final class PlayerGameViewModel extends ViewModel {
             return;
         }
         generation++;
+        orderSelections.changeUser(nextId); selling=false; orderError=null; completedOrderId=null; savedForOrderId=null;
         draft.clear(); saving = false; assemblyError = null; savedBuildId = null;
         if (nextId != null && nextId.equals(savedState.get("draft_owner"))) {
             ArrayList<String> restored = savedState.get("draft_parts");
@@ -69,20 +79,20 @@ public final class PlayerGameViewModel extends ViewModel {
         if (ownerId != null) reload();
     }
     public void reload() {
-        if (closed || ownerId == null || loading || buying || saving) return;
+        if (closed || ownerId == null || loading || buying || saving || selling) return;
         loading = true; error = null; publish();
         load.execute(ownerId, callback(false));
     }
     public void nextOffer() {
-        if (closed || loading || buying || saving || ownerId == null) return;
+        if (closed || loading || buying || saving || selling || ownerId == null) return;
         if (player == null) { reload(); return; }
         String previous = offer == null ? null : offer.getComponent().getId();
-        offer = generate.execute(ownerId, previous);
+        offer = generate.execute(ownerId, previous, player.getProgress().getUnlockedRank());
         purchased = false; error = offer == null ? GameError.EMPTY_CATALOG : null;
         publish();
     }
     public void buyOffer() {
-        if (closed || loading || buying || saving || purchased || offer == null || player == null) return;
+        if (closed || loading || buying || saving || selling || purchased || offer == null || player == null) return;
         buying = true; error = null; publish();
         buy.execute(offer, callback(true));
     }
@@ -94,7 +104,7 @@ public final class PlayerGameViewModel extends ViewModel {
         return Collections.unmodifiableList(choices);
     }
     public boolean select(ComponentCategory slot, String instanceId) {
-        if (closed || loading || saving || ownerId == null) return false;
+        if (closed || loading || saving || selling || ownerId == null) return false;
         for (OwnedComponent item : choices(slot)) {
             if (item.getInstanceId().equals(instanceId)) {
                 draft.put(slot, instanceId); assemblyError = null; savedBuildId = null; publish(); return true;
@@ -102,8 +112,10 @@ public final class PlayerGameViewModel extends ViewModel {
         }
         assemblyError = GameError.COMPONENT_UNAVAILABLE; publish(); return false;
     }
-    public void finishBuild() {
-        if (closed || player == null || loading || buying || saving || !checkBuild.execute(componentSelection()).isCompatible()) return;
+    public void finishBuild() { finishBuild(null); }
+    public void finishBuild(String orderId) {
+        if (orderId!=null && (player==null || !activeOrder(orderId))) return;
+        if (closed || player == null || loading || buying || saving || selling || !checkBuild.execute(componentSelection()).isCompatible()) return;
         saving = true; assemblyError = null; publish();
         int requestGeneration = generation;
         String requestOwner = ownerId, requestId = draftId;
@@ -112,7 +124,9 @@ public final class PlayerGameViewModel extends ViewModel {
                 main.execute(() -> {
                     if (!accepts(requestGeneration, requestOwner) || !requestOwner.equals(snapshot.getOwnerId())) return;
                     player = snapshot; saving = false; draft.clear(); draftId = UUID.randomUUID().toString();
-                    savedBuildId = requestId; publish();
+                    savedBuildId = requestId; savedForOrderId=orderId;
+                    if (orderId!=null && activeOrder(orderId)) orderSelections.choose(orderId,requestId);
+                    orderSelections.reconcile(snapshot); publish();
                 });
             }
             @Override public void onFailure(GameError failure) {
@@ -126,7 +140,38 @@ public final class PlayerGameViewModel extends ViewModel {
         });
     }
     public void consumeSavedBuild(String id) {
-        if (Objects.equals(savedBuildId, id)) { savedBuildId = null; publish(); }
+        if (Objects.equals(savedBuildId, id)) { savedBuildId = null; savedForOrderId=null; publish(); }
+    }
+    private boolean activeOrder(String id) {
+        CustomerOrder order=player==null?null:player.findOrder(id);
+        return order!=null && !order.isCompleted() && player.getProgress().allows(order.getRequirements().getMinimumRank());
+    }
+    public boolean chooseOrderBuild(String orderId,String buildId) {
+        if (closed || loading || buying || saving || selling || !activeOrder(orderId)) return false;
+        if (buildId!=null && player.findBuild(buildId)==null) return false;
+        orderSelections.choose(orderId,buildId);orderError=null;publish();return true;
+    }
+    public void sellOrder(String orderId) {
+        if (closed || player==null || loading || buying || saving || selling || !activeOrder(orderId)) return;
+        String buildId=orderSelections.snapshot().get(orderId);
+        if (buildId==null) return;
+        selling=true;orderError=null;publish();
+        int requestGeneration=generation;String requestOwner=ownerId;
+        sell.execute(player,orderId,buildId,new GameCallback() {
+            @Override public void onSuccess(PlayerSnapshot snapshot) { main.execute(()->{
+                if (!accepts(requestGeneration,requestOwner) || !requestOwner.equals(snapshot.getOwnerId())) return;
+                player=snapshot;selling=false;orderError=null;completedOrderId=orderId;
+                orderSelections.reconcile(snapshot);publish();
+            }); }
+            @Override public void onFailure(GameError failure) { main.execute(()->{
+                if (!accepts(requestGeneration,requestOwner)) return;
+                selling=false;orderError=failure;publish();
+                if (failure==GameError.BUILD_UNAVAILABLE || failure==GameError.ORDER_COMPLETED) reload();
+            }); }
+        });
+    }
+    public void consumeSale(String orderId) {
+        if (Objects.equals(completedOrderId,orderId)) { completedOrderId=null;publish(); }
     }
     private Map<ComponentCategory, OwnedComponent> selection() {
         Map<ComponentCategory, OwnedComponent> result = new EnumMap<>(ComponentCategory.class);
@@ -149,12 +194,13 @@ public final class PlayerGameViewModel extends ViewModel {
                 main.execute(() -> {
                     if (!accepts(requestGeneration, requestOwner) || !requestOwner.equals(snapshot.getOwnerId())) return;
                     player = snapshot;
+                    orderSelections.reconcile(snapshot);
                     Set<String> free = new HashSet<>();
                     for (OwnedComponent item : player.getInventory()) free.add(item.getInstanceId());
                     draft.values().removeIf(id -> !free.contains(id));
                     loading = false; buying = false; error = null;
                     if (purchase) purchased = true;
-                    if (offer == null) offer = generate.execute(ownerId, null);
+                    if (offer == null) offer = generate.execute(ownerId, null, player.getProgress().getUnlockedRank());
                     if (offer == null) error = GameError.EMPTY_CATALOG;
                     publish();
                 });
@@ -178,7 +224,8 @@ public final class PlayerGameViewModel extends ViewModel {
             savedState.set("draft_owner", ownerId); savedState.set("draft_parts", parts); savedState.set("draft_id", draftId);
         }
         state.setValue(new PlayerGameState(ownerId, player, offer, loading, buying, purchased, error,
-                selection(), checkBuild.execute(componentSelection()), saving, assemblyError, savedBuildId));
+                selection(), checkBuild.execute(componentSelection()), saving, assemblyError, savedBuildId, savedForOrderId,
+                new OrderFlowState(orderSelections.snapshot(),selling,orderError,completedOrderId)));
     }
     @Override protected void onCleared() { closed = true; generation++; subscription.close(); }
 }

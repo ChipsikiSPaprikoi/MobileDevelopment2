@@ -11,6 +11,11 @@ public interface Navigator {
     void openProfile();
     void openComponentPicker(ComponentCategory category);
     void openBuild(String id);
+    void openOrder(String id);
+    void openBuildPicker(String orderId);
+    void openOrderAssembly(String orderId);
+    void returnToOrder(String orderId);
+    void openSaleResult(String orderId);
     void requireSignIn();
     void goBack();
 }

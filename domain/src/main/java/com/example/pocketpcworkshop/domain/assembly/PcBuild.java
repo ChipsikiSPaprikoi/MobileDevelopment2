@@ -12,6 +12,15 @@ public final class PcBuild {
         this.id = id; this.ownerId = ownerId; this.number = number; this.createdAt = createdAt; this.rank = rank;
         this.parts = Collections.unmodifiableMap(new EnumMap<>(parts));
     }
+    public long getMarketValue() {
+        long total = 0;
+        for (OwnedComponent item : parts.values()) {
+            Long price = item.getComponent().getMarketPrice();
+            if (price == null || price <= 0) throw new IllegalStateException("Missing component market value");
+            total = Math.addExact(total, price);
+        }
+        return total;
+    }
     public String getId() { return id; }
     public String getOwnerId() { return ownerId; }
     public long getNumber() { return number; }

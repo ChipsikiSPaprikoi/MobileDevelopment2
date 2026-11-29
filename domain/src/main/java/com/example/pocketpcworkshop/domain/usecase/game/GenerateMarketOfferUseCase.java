@@ -13,13 +13,13 @@ public final class GenerateMarketOfferUseCase {
         this.auth = auth; this.catalog = catalog; this.random = random;
     }
     /** Uniform component choice, excluding the previous one when alternatives exist. */
-    public MarketOffer execute(String expectedOwnerId, String previousComponentId) {
+    public MarketOffer execute(String expectedOwnerId, String previousComponentId, Rank maximumRank) {
         AuthUser user = auth.getCurrentUser();
         if (user == null || !user.getId().equals(expectedOwnerId)) return null;
         List<Component> choices = new ArrayList<>();
         for (ComponentCategory category : catalog.getCategories()) {
             for (Component component : catalog.getComponents(category)) {
-                if (component.getMarketPrice() != null && component.getMarketPrice() > 0) choices.add(component);
+                if (component.getMarketPrice() != null && component.getMarketPrice() > 0 && component.getRank().ordinal() <= maximumRank.ordinal()) choices.add(component);
             }
         }
         if (choices.size() > 1) choices.removeIf(c -> c.getId().equals(previousComponentId));

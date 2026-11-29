@@ -36,10 +36,10 @@ public class MarketplaceNavigationTest {
     @Test public void purchaseSwipeInventoryDetailsProfileAndRecreation() throws Exception {
         try (ActivityScenario<MainActivity> scenario = ActivityScenario.launch(MainActivity.class)) {
             onView(withId(R.id.offer_name)).check(matches(isDisplayed()));
-            onView(withId(R.id.player_coins)).check(matches(withText("● 100 000")));
+            onView(withId(R.id.player_coins)).check(matches(withText("● 300 000")));
             PlayerGameState initial = state(scenario);
             String name = initial.offer.getComponent().getName();
-            long remaining = 100000-initial.offer.getPrice();
+            long remaining = 300000-initial.offer.getPrice();
             capture("market");
             onView(withId(R.id.buy_component)).perform(scrollTo(), click());
             onView(withId(R.id.purchase_success)).check(matches(isDisplayed()));
@@ -70,7 +70,7 @@ public class MarketplaceNavigationTest {
         }
         try (ActivityScenario<MainActivity> reopened = ActivityScenario.launch(MainActivity.class)) {
             onView(withId(R.id.inventory_fragment)).perform(click()); count(2);
-            assertTrue(state(reopened).player.getBalance() < 100000);
+            assertTrue(state(reopened).player.getBalance() < 300000);
         }
     }
     @Test public void switchingAccountsLoadsIndependentBalanceAndInventory() throws Exception {
@@ -80,7 +80,7 @@ public class MarketplaceNavigationTest {
             remaining = state(scenario).player.getBalance();
             onView(withId(R.id.inventory_fragment)).perform(click()); count(1);
             switchTo(b);
-            onView(withId(R.id.player_coins)).check(matches(withText("● 100 000")));
+            onView(withId(R.id.player_coins)).check(matches(withText("● 300 000")));
             count(0); onView(withId(R.id.inventory_empty)).check(matches(isDisplayed())); capture("empty-inventory");
             onView(withId(R.id.market_fragment)).perform(click());
             assertFalse(state(scenario).purchased);
@@ -99,13 +99,15 @@ public class MarketplaceNavigationTest {
         }
     }
     @Test public void insufficientFundsShowsWarningWithoutGivingAComponent() throws Exception {
-        app.offerIndex = 19; // Most expensive GPU in the packaged catalog; normal starting balance.
+        app.offerIndex = 19;
+        app.getGameDatabase().players().load(a);
+        app.getGameDatabase().getOpenHelper().getWritableDatabase().execSQL("UPDATE player_accounts SET experience=43500,balance=0 WHERE ownerId=?",new Object[]{a});
         try (ActivityScenario<MainActivity> scenario = ActivityScenario.launch(MainActivity.class)) {
             onView(withId(R.id.market_illustration)).check(matches(isDisplayed()));
-            assertTrue(state(scenario).offer.getPrice() > 100000);
+            assertTrue(state(scenario).offer.getPrice() > 0);
             onView(withId(R.id.buy_component)).perform(scrollTo(), click());
             onView(withId(R.id.market_error)).check(matches(withText(R.string.game_not_enough_coins)));
-            assertEquals(100000, state(scenario).player.getBalance());
+            assertEquals(0, state(scenario).player.getBalance());
             assertFalse(state(scenario).purchased);
             onView(withId(R.id.market_error)).perform(scrollTo()); capture("insufficient-funds");
             onView(withId(R.id.inventory_fragment)).perform(click()); count(0);
@@ -130,11 +132,13 @@ public class MarketplaceNavigationTest {
                 assertEquals(0f, card.getTranslationY(), 0.01f);
                 assertEquals(1f, card.getAlpha(), 0.01f);
             });
-            assertEquals(100000, state(scenario).player.getBalance());
+            assertEquals(300000, state(scenario).player.getBalance());
         }
     }
     @Test public void longOfferScrollsBeforeUpwardSwipeSkipsIt() {
         app.offerIndex = 19;
+        app.getGameDatabase().players().load(a);
+        app.getGameDatabase().getOpenHelper().getWritableDatabase().execSQL("UPDATE player_accounts SET experience=43500 WHERE ownerId=?",new Object[]{a});
         try (ActivityScenario<MainActivity> scenario = ActivityScenario.launch(MainActivity.class)) {
             String original = state(scenario).offer.getId();
             // A deliberately shorter viewport models a smaller phone, without changing emulator settings.

@@ -23,12 +23,12 @@ public class BuildStorageTest {
     private String name;
     @Before public void open() {
         context=ApplicationProvider.getApplicationContext(); name="build-test-"+UUID.randomUUID()+".db";
-        db=Room.databaseBuilder(context,PlayerDatabase.class,name).addMigrations(PlayerDatabase.MIGRATION_1_2).build();
+        db=Room.databaseBuilder(context,PlayerDatabase.class,name).addMigrations(PlayerDatabase.MIGRATION_1_2,PlayerDatabase.MIGRATION_2_3).build();
     }
     @After public void close() { db.close(); context.deleteDatabase(name); }
     private Map<ComponentCategory,OwnedComponent> seed(String owner) {
         Map<ComponentCategory,OwnedComponent> selected=BuildTestParts.owned(BuildTestParts.compatible());
-        for (OwnedComponent item:selected.values()) assertNotNull(db.players().buy(new InventoryEntity(owner,item.getInstanceId(),item.getComponent().getId(),1000,1)));
+        for (OwnedComponent item:selected.values()) assertNotNull(db.players().buy(new InventoryEntity(owner,item.getInstanceId(),item.getComponent().getId(),1000,1),com.example.pocketpcworkshop.domain.model.Rank.C));
         return selected;
     }
     private BuildToSave recipe(String owner,String id,Map<ComponentCategory,OwnedComponent> selected) {
@@ -37,24 +37,24 @@ public class BuildStorageTest {
     @Test public void saveIsAtomicIdempotentScopedAndPersistentWithOriginalPurchaseReceipts() {
         Map<ComponentCategory,OwnedComponent> a=seed("a"), b=seed("b");
         db.players().saveBuild(recipe("a","build",a));
-        assertEquals(91000,db.players().load("a").player.balance); assertTrue(db.players().inventory("a").isEmpty());
+        assertEquals(291000,db.players().load("a").player.balance); assertTrue(db.players().inventory("a").isEmpty());
         assertEquals(9,db.players().inventory("b").size()); assertTrue(db.players().builds("b").isEmpty());
         db.players().saveBuild(recipe("a","build",a)); assertEquals(1,db.players().builds("a").size());
         OwnedComponent cpu=a.get(ComponentCategory.CPU);
-        db.players().buy(new InventoryEntity("a",cpu.getInstanceId(),cpu.getComponent().getId(),1000,1));
-        assertEquals(91000,db.players().load("a").player.balance); assertTrue(db.players().inventory("a").isEmpty());
+        db.players().buy(new InventoryEntity("a",cpu.getInstanceId(),cpu.getComponent().getId(),1000,1),com.example.pocketpcworkshop.domain.model.Rank.C);
+        assertEquals(291000,db.players().load("a").player.balance); assertTrue(db.players().inventory("a").isEmpty());
         assertThrows(RuntimeException.class, () -> db.players().saveBuild(recipe("a","another",a)));
         db.close(); db=Room.databaseBuilder(context,PlayerDatabase.class,name).build();
         assertEquals(1,db.players().builds("a").size()); assertEquals(9,db.players().load("a").buildParts.size());
         db.players().saveBuild(recipe("b","build",b)); assertEquals(1,db.players().builds("b").get(0).number);
-        assertEquals(91000,db.players().load("b").player.balance);
+        assertEquals(291000,db.players().load("b").player.balance);
     }
     @Test public void failedPartInsertRollsBackBuildAndLeavesAllPartsFree() {
         Map<ComponentCategory,OwnedComponent> selected=seed("a");
         db.getOpenHelper().getWritableDatabase().execSQL("CREATE TRIGGER fail_build_part BEFORE INSERT ON build_parts WHEN NEW.category='RAM' BEGIN SELECT RAISE(ABORT, 'test rollback'); END");
         assertThrows(android.database.SQLException.class, () -> db.players().saveBuild(recipe("a","one",selected)));
         assertTrue(db.players().builds("a").isEmpty()); assertEquals(9,db.players().inventory("a").size());
-        assertEquals(91000,db.players().player("a").balance);
+        assertEquals(291000,db.players().player("a").balance);
     }
     @Test public void ownerCannotUseOtherAccountsPartsAndConcurrentSavesCannotDuplicateInstances() throws Exception {
         Map<ComponentCategory,OwnedComponent> selected=seed("a"); db.players().load("b");
@@ -79,10 +79,10 @@ public class BuildStorageTest {
             old.execSQL("INSERT INTO inventory_entries VALUES('existing','old-offer','amd-ryzen-3-4100',4800,123)");
             old.setVersion(1);
         }
-        db=Room.databaseBuilder(context,PlayerDatabase.class,name).addMigrations(PlayerDatabase.MIGRATION_1_2).build();
+        db=Room.databaseBuilder(context,PlayerDatabase.class,name).addMigrations(PlayerDatabase.MIGRATION_1_2,PlayerDatabase.MIGRATION_2_3).build();
         PlayerDao.Snapshot restored=db.players().load("existing");
         assertEquals(43210,restored.player.balance); assertEquals(1,restored.inventory.size());
         assertEquals("old-offer",restored.inventory.get(0).offerId); assertTrue(restored.builds.isEmpty());
-        assertEquals(100000,db.players().load("new").player.balance);
+        assertEquals(300000,db.players().load("new").player.balance);
     }
 }

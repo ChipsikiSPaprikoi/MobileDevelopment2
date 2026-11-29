@@ -22,7 +22,7 @@ public class AssemblyViewModelTest {
     private PlayerGameViewModel model(SavedStateHandle state) {
         CheckBuildUseCase check=new CheckBuildUseCase();
         return new PlayerGameViewModel(new ObserveSessionUseCase(auth),new LoadPlayerUseCase(auth,repository),new BuyComponentUseCase(auth,repository),
-                new GenerateMarketOfferUseCase(auth,new GameTestCatalog(),new Random(3)),new SaveBuildUseCase(auth,repository,check),check,Runnable::run,state);
+                new GenerateMarketOfferUseCase(auth,new GameTestCatalog(),new Random(3)),new SaveBuildUseCase(auth,repository,check),check,new com.example.pocketpcworkshop.domain.usecase.orders.SellBuildUseCase(auth,repository,new com.example.pocketpcworkshop.domain.usecase.orders.CheckOrderUseCase()),Runnable::run,state);
     }
     private void user(String id) { auth.setUser(new AuthUser(id,id,id+"@example.com")); }
     private PlayerSnapshot player(String id) { return new PlayerSnapshot(id,91000,new ArrayList<>(parts.values())); }
@@ -67,6 +67,7 @@ public class AssemblyViewModelTest {
     private static class Pending implements GameRepository {
         final List<GameCallback> loads=new ArrayList<>(),saves=new ArrayList<>();
         final List<BuildToSave> recipes=new ArrayList<>();
+        public void sellBuild(com.example.pocketpcworkshop.domain.orders.SaleCommand command,GameCallback callback) { throw new UnsupportedOperationException("Sale is outside this test"); }
         public void load(String uid,GameCallback callback) { loads.add(callback); }
         public void purchase(MarketOffer offer,GameCallback callback) { fail("Unexpected purchase"); }
         public void saveBuild(BuildToSave recipe,GameCallback callback) { recipes.add(recipe); saves.add(callback); }

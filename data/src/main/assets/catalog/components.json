@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "components": [
     {
       "id": "amd-ryzen-3-4100",
@@ -2663,7 +2663,8 @@
       ],
       "hardware": {
         "metrics": {
-          "NEEDS_M2_HEATSINK": 0
+          "NEEDS_M2_HEATSINK": 0,
+          "STORAGE_GB": 240
         },
         "features": {
           "STORAGE_INTERFACES": [
@@ -2671,6 +2672,9 @@
           ],
           "FORM_FACTORS": [
             "2.5"
+          ],
+          "STORAGE_TYPES": [
+            "SSD"
           ]
         },
         "radiatorMounts": []
@@ -2725,7 +2729,8 @@
       ],
       "hardware": {
         "metrics": {
-          "NEEDS_M2_HEATSINK": 0
+          "NEEDS_M2_HEATSINK": 0,
+          "STORAGE_GB": 1000
         },
         "features": {
           "STORAGE_INTERFACES": [
@@ -2733,6 +2738,9 @@
           ],
           "FORM_FACTORS": [
             "3.5"
+          ],
+          "STORAGE_TYPES": [
+            "HDD"
           ]
         },
         "radiatorMounts": []
@@ -2787,7 +2795,8 @@
       ],
       "hardware": {
         "metrics": {
-          "NEEDS_M2_HEATSINK": 0
+          "NEEDS_M2_HEATSINK": 0,
+          "STORAGE_GB": 500
         },
         "features": {
           "STORAGE_INTERFACES": [
@@ -2795,6 +2804,9 @@
           ],
           "FORM_FACTORS": [
             "M2_2280"
+          ],
+          "STORAGE_TYPES": [
+            "SSD"
           ]
         },
         "radiatorMounts": []
@@ -2849,7 +2861,8 @@
       ],
       "hardware": {
         "metrics": {
-          "NEEDS_M2_HEATSINK": 0
+          "NEEDS_M2_HEATSINK": 0,
+          "STORAGE_GB": 1000
         },
         "features": {
           "STORAGE_INTERFACES": [
@@ -2857,6 +2870,9 @@
           ],
           "FORM_FACTORS": [
             "M2_2280"
+          ],
+          "STORAGE_TYPES": [
+            "SSD"
           ]
         },
         "radiatorMounts": []
@@ -2911,7 +2927,8 @@
       ],
       "hardware": {
         "metrics": {
-          "NEEDS_M2_HEATSINK": 0
+          "NEEDS_M2_HEATSINK": 0,
+          "STORAGE_GB": 1000
         },
         "features": {
           "STORAGE_INTERFACES": [
@@ -2919,6 +2936,9 @@
           ],
           "FORM_FACTORS": [
             "M2_2280"
+          ],
+          "STORAGE_TYPES": [
+            "SSD"
           ]
         },
         "radiatorMounts": []
@@ -2973,7 +2993,8 @@
       ],
       "hardware": {
         "metrics": {
-          "NEEDS_M2_HEATSINK": 0
+          "NEEDS_M2_HEATSINK": 0,
+          "STORAGE_GB": 2000
         },
         "features": {
           "STORAGE_INTERFACES": [
@@ -2981,6 +3002,9 @@
           ],
           "FORM_FACTORS": [
             "M2_2280"
+          ],
+          "STORAGE_TYPES": [
+            "SSD"
           ]
         },
         "radiatorMounts": []
@@ -3035,7 +3059,8 @@
       ],
       "hardware": {
         "metrics": {
-          "NEEDS_M2_HEATSINK": 0
+          "NEEDS_M2_HEATSINK": 0,
+          "STORAGE_GB": 1000
         },
         "features": {
           "STORAGE_INTERFACES": [
@@ -3043,6 +3068,9 @@
           ],
           "FORM_FACTORS": [
             "M2_2280"
+          ],
+          "STORAGE_TYPES": [
+            "SSD"
           ]
         },
         "radiatorMounts": []
@@ -3097,7 +3125,8 @@
       ],
       "hardware": {
         "metrics": {
-          "NEEDS_M2_HEATSINK": 0
+          "NEEDS_M2_HEATSINK": 0,
+          "STORAGE_GB": 2000
         },
         "features": {
           "STORAGE_INTERFACES": [
@@ -3105,6 +3134,9 @@
           ],
           "FORM_FACTORS": [
             "M2_2280"
+          ],
+          "STORAGE_TYPES": [
+            "SSD"
           ]
         },
         "radiatorMounts": []
@@ -3159,7 +3191,8 @@
       ],
       "hardware": {
         "metrics": {
-          "NEEDS_M2_HEATSINK": 1
+          "NEEDS_M2_HEATSINK": 1,
+          "STORAGE_GB": 1000
         },
         "features": {
           "STORAGE_INTERFACES": [
@@ -3167,6 +3200,9 @@
           ],
           "FORM_FACTORS": [
             "M2_2280"
+          ],
+          "STORAGE_TYPES": [
+            "SSD"
           ]
         },
         "radiatorMounts": []
@@ -3221,7 +3257,8 @@
       ],
       "hardware": {
         "metrics": {
-          "NEEDS_M2_HEATSINK": 1
+          "NEEDS_M2_HEATSINK": 1,
+          "STORAGE_GB": 2000
         },
         "features": {
           "STORAGE_INTERFACES": [
@@ -3229,6 +3266,9 @@
           ],
           "FORM_FACTORS": [
             "M2_2280"
+          ],
+          "STORAGE_TYPES": [
+            "SSD"
           ]
         },
         "radiatorMounts": []

@@ -9,6 +9,9 @@ android {
     }
     defaultConfig {
         minSdk = 24
+        javaCompileOptions {
+            annotationProcessorOptions { arguments["room.schemaLocation"] = "$projectDir/schemas" }
+        }
     }
     sourceSets {
         getByName("test").resources.directories.add("src/main/assets")
@@ -21,6 +24,8 @@ android {
 
 dependencies {
     implementation(project(":domain"))
+    implementation(libs.room.runtime)
+    annotationProcessor(libs.room.compiler)
     implementation(platform(libs.firebase.bom))
     implementation(libs.firebase.auth)
     testImplementation(libs.junit)

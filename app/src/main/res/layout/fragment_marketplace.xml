@@ -1,0 +1,69 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:paddingTop="18dp">
+    <TextView android:id="@+id/section_title" style="@style/WorkshopHeading" android:textSize="25sp" android:text="@string/marketplace"
+        android:layout_marginStart="20dp" android:layout_marginEnd="20dp" />
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="12dp"
+        android:layout_marginStart="20dp" android:layout_marginEnd="20dp" android:background="@color/workshop_divider" />
+    <com.example.pocketpcworkshop.ui.market.OfferSwipeLayout android:id="@+id/market_swipe"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+    <androidx.core.widget.NestedScrollView android:id="@+id/market_scroll" android:layout_width="match_parent"
+        android:layout_height="match_parent" android:fillViewport="true" android:scrollbars="none">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+            android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingBottom="12dp">
+            <ProgressBar android:id="@+id/market_progress" android:layout_width="32dp" android:layout_height="32dp"
+                android:layout_gravity="center" android:layout_marginTop="24dp" android:indeterminateTint="@color/workshop_accent" android:visibility="gone" />
+            <TextView android:id="@+id/market_error" style="@style/WorkshopBody" android:layout_marginTop="16dp"
+                android:textColor="@color/workshop_error" android:accessibilityLiveRegion="polite" android:visibility="gone" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/market_retry" style="@style/WorkshopSecondaryButton"
+                android:text="@string/game_retry" android:layout_marginTop="12dp" android:visibility="gone" />
+            <LinearLayout android:id="@+id/offer_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                <TextView style="@style/WorkshopText" android:text="@string/game_offer" android:textSize="14sp" android:textStyle="bold"
+                    android:textColor="@color/workshop_secondary" android:layout_marginTop="16dp" android:layout_marginBottom="16dp" />
+                <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <FrameLayout android:layout_width="0dp" android:layout_height="0dp" android:background="@drawable/background_component_hero"
+                        app:layout_constraintDimensionRatio="350:264" app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent">
+                        <ImageView android:id="@+id/market_cpu_illustration" android:layout_width="match_parent" android:layout_height="match_parent"
+                            android:src="@drawable/market_cpu_hero" android:scaleType="fitXY" android:importantForAccessibility="no" />
+                        <ImageView android:id="@+id/market_illustration" android:layout_width="160dp" android:layout_height="160dp" android:layout_gravity="center"
+                            android:scaleType="fitCenter" android:importantForAccessibility="no" android:visibility="gone" />
+                    </FrameLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"
+                    android:gravity="center_vertical" android:layout_marginTop="14dp">
+                    <TextView android:id="@+id/offer_name" style="@style/WorkshopHeading" android:layout_width="0dp" android:layout_weight="1" android:textSize="25sp" />
+                    <TextView android:id="@+id/offer_rank" style="@style/WorkshopText" android:layout_width="34dp" android:layout_height="wrap_content"
+                        android:minHeight="26dp" android:padding="5dp" android:layout_marginStart="8dp" android:gravity="center" android:textSize="12sp"
+                        android:textStyle="bold" android:textColor="@color/workshop_accent" android:background="@drawable/background_rank" />
+                </LinearLayout>
+                <TextView android:id="@+id/offer_description" style="@style/WorkshopBody" android:layout_marginTop="8dp" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="20dp"
+                    android:baselineAligned="false">
+                    <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"
+                        android:layout_marginEnd="6dp" android:orientation="vertical" android:padding="14dp" android:background="@drawable/background_progress_card">
+                        <TextView style="@style/WorkshopBody" android:text="@string/market_value" android:textSize="11sp" />
+                        <TextView android:id="@+id/market_price" style="@style/WorkshopText" android:layout_marginTop="10dp" android:textSize="18sp" android:textStyle="bold" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"
+                        android:layout_marginStart="6dp" android:orientation="vertical" android:padding="14dp" android:background="@drawable/background_offer_card">
+                        <TextView style="@style/WorkshopBody" android:text="@string/game_offer_price" android:textSize="11sp" />
+                        <TextView android:id="@+id/offer_price" style="@style/WorkshopText" android:layout_marginTop="10dp" android:textSize="18sp"
+                            android:textStyle="bold" android:textColor="@color/workshop_accent" />
+                    </LinearLayout>
+                </LinearLayout>
+                <com.google.android.material.button.MaterialButton android:id="@+id/buy_component" style="@style/WorkshopButton"
+                    android:layout_marginTop="24dp" />
+                <LinearLayout android:id="@+id/purchase_success" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp" android:orientation="vertical" android:padding="14dp" android:background="@drawable/background_offer_card"
+                    android:accessibilityLiveRegion="polite" android:visibility="gone">
+                    <TextView style="@style/WorkshopText" android:text="@string/game_purchase_success" android:textStyle="bold" android:textColor="@color/workshop_accent" />
+                    <TextView android:id="@+id/purchase_description" style="@style/WorkshopBody" android:layout_marginTop="6dp" android:textSize="12sp" />
+                </LinearLayout>
+                <TextView style="@style/WorkshopBody" android:text="@string/game_swipe_hint" android:textSize="12sp" android:gravity="center"
+                    android:layout_marginTop="28dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</com.example.pocketpcworkshop.ui.market.OfferSwipeLayout>
+</LinearLayout>

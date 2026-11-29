@@ -1,10 +1,10 @@
 <navigation xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/player_navigation"
     app:startDestination="@id/market_fragment">
-    <fragment android:id="@+id/market_fragment" android:name="com.example.pocketpcworkshop.ui.player.GameSectionFragment">
+    <fragment android:id="@+id/market_fragment" android:name="com.example.pocketpcworkshop.ui.market.MarketplaceFragment">
         <argument android:name="section_title" app:argType="reference" android:defaultValue="@string/marketplace" />
     </fragment>
-    <fragment android:id="@+id/inventory_fragment" android:name="com.example.pocketpcworkshop.ui.player.GameSectionFragment">
+    <fragment android:id="@+id/inventory_fragment" android:name="com.example.pocketpcworkshop.ui.inventory.InventoryFragment">
         <argument android:name="section_title" app:argType="reference" android:defaultValue="@string/my_components" />
     </fragment>
     <fragment android:id="@+id/assembly_fragment" android:name="com.example.pocketpcworkshop.ui.player.GameSectionFragment">

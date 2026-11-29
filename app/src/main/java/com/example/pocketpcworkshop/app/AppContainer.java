@@ -16,6 +16,12 @@ import com.example.pocketpcworkshop.domain.usecase.GetCatalogCategoriesUseCase;
 import com.example.pocketpcworkshop.domain.usecase.GetCategoryComponentsUseCase;
 import com.example.pocketpcworkshop.domain.usecase.GetComponentUseCase;
 import java.io.IOException;
+import java.util.Random;
+import androidx.core.content.ContextCompat;
+import com.example.pocketpcworkshop.data.game.RoomGameRepository;
+import com.example.pocketpcworkshop.domain.repository.GameRepository;
+import com.example.pocketpcworkshop.domain.usecase.game.*;
+import com.example.pocketpcworkshop.ui.game.PlayerGameViewModelFactory;
 
 /** Application-level composition root; UI code does not construct data sources. */
 public final class AppContainer {
@@ -27,12 +33,18 @@ public final class AppContainer {
     private final RegisterUserUseCase registerUser;
     private final SignInUseCase signIn;
     private final SessionViewModelFactory sessionFactory;
+    private final PlayerGameViewModelFactory gameFactory;
+    public interface GameStorageFactory { GameRepository create(CatalogRepository catalog); }
 
     public AppContainer(Context context) {
         this(context, FirebaseAuthRepositoryFactory.create(context));
     }
 
     public AppContainer(Context context, AuthRepository authRepository) {
+        this(context, authRepository, catalog -> RoomGameRepository.create(context, catalog), new Random());
+    }
+
+    public AppContainer(Context context, AuthRepository authRepository, GameStorageFactory storage, Random random) {
         try {
             catalogRepository = new LocalCatalogRepository(new CatalogAssetDataSource(context.getAssets()).load());
         } catch (IOException e) {
@@ -41,12 +53,17 @@ public final class AppContainer {
         getCatalogCategories = new GetCatalogCategoriesUseCase(catalogRepository);
         getCategoryComponents = new GetCategoryComponentsUseCase(catalogRepository);
         getComponent = new GetComponentUseCase(catalogRepository);
+        GameRepository game = storage.create(catalogRepository);
+        gameFactory = new PlayerGameViewModelFactory(new ObserveSessionUseCase(authRepository),
+                new LoadPlayerUseCase(authRepository, game), new BuyComponentUseCase(authRepository, game),
+                new GenerateMarketOfferUseCase(authRepository, catalogRepository, random), ContextCompat.getMainExecutor(context));
         registerUser = new RegisterUserUseCase(authRepository);
         signIn = new SignInUseCase(authRepository);
         sessionFactory = new SessionViewModelFactory(new GetCurrentUserUseCase(authRepository),
                 new ObserveSessionUseCase(authRepository), new SignOutUseCase(authRepository));
     }
 
+    public PlayerGameViewModelFactory getPlayerGameViewModelFactory() { return gameFactory; }
     public RegisterUserUseCase getRegisterUserUseCase() { return registerUser; }
     public SignInUseCase getSignInUseCase() { return signIn; }
     public SessionViewModelFactory getSessionViewModelFactory() { return sessionFactory; }

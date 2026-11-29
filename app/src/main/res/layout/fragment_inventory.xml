@@ -1,0 +1,15 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="18dp">
+    <TextView android:id="@+id/section_title" style="@style/WorkshopHeading" android:textSize="25sp" android:text="@string/my_components" />
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="12dp" android:background="@color/workshop_divider" />
+    <TextView style="@style/WorkshopText" android:text="@string/game_inventory_caption" android:textSize="14sp" android:textStyle="bold"
+        android:textColor="@color/workshop_secondary" android:layout_marginTop="16dp" android:layout_marginBottom="16dp" />
+    <ProgressBar android:id="@+id/inventory_progress" android:layout_width="32dp" android:layout_height="32dp" android:layout_gravity="center"
+        android:indeterminateTint="@color/workshop_accent" android:visibility="gone" />
+    <TextView android:id="@+id/inventory_empty" style="@style/WorkshopBody" android:text="@string/game_inventory_empty" android:visibility="gone" />
+    <TextView android:id="@+id/inventory_error" style="@style/WorkshopBody" android:textColor="@color/workshop_error" android:visibility="gone" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/inventory_retry" style="@style/WorkshopSecondaryButton"
+        android:text="@string/game_retry" android:layout_marginTop="12dp" android:visibility="gone" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/inventory_list" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:clipToPadding="false" android:paddingBottom="8dp" />
+</LinearLayout>

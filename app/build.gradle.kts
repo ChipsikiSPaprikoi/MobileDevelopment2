@@ -57,6 +57,8 @@ dependencies {
     testImplementation(testFixtures(project(":domain")))
     testImplementation(libs.arch.core.testing)
     androidTestImplementation(libs.espresso.core)
+    androidTestImplementation(libs.room.runtime)
+    androidTestImplementation(libs.espresso.idling.resource)
     androidTestImplementation(libs.ext.junit)
     androidTestImplementation(testFixtures(project(":domain")))
 }

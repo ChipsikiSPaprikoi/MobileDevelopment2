@@ -19,11 +19,13 @@ import com.example.pocketpcworkshop.ui.navigation.NavigationHost;
 import com.example.pocketpcworkshop.ui.navigation.Navigator;
 import com.example.pocketpcworkshop.ui.session.SessionViewModel;
 import java.util.Locale;
+import com.example.pocketpcworkshop.ui.game.*;
 
 public class MainActivity extends AppCompatActivity implements NavigationHost {
     private Navigator navigator;
     private NavController controller;
     private SessionViewModel session;
+    private PlayerGameViewModel game;
     private ActivityMainBinding binding;
 
     @Override protected void onCreate(Bundle savedInstanceState) {
@@ -44,6 +46,9 @@ public class MainActivity extends AppCompatActivity implements NavigationHost {
         navigator = new NavigationComponentNavigator(controller, getOnBackPressedDispatcher());
         session = new ViewModelProvider(this, ((PocketPcApplication) getApplication()).getContainer()
                 .getSessionViewModelFactory()).get(SessionViewModel.class);
+        game = new ViewModelProvider(this, ((PocketPcApplication) getApplication()).getContainer()
+                .getPlayerGameViewModelFactory()).get(PlayerGameViewModel.class);
+        game.getState().observe(this, state -> renderPlayerHeader(session.getUser().getValue()));
         binding.playerHeader.getRoot().setOnClickListener(v -> navigator.openProfile());
         controller.addOnDestinationChangedListener((nav, destination, args) -> {
             renderPlayerHeader(session.getUser().getValue());
@@ -60,6 +65,10 @@ public class MainActivity extends AppCompatActivity implements NavigationHost {
         boolean visible = user != null && (destination == R.id.player_shell_fragment || destination == R.id.profile_fragment);
         binding.playerHeaderContainer.setVisibility(visible ? View.VISIBLE : View.GONE);
         if (user == null) return;
+        PlayerGameState state = game == null ? null : game.getState().getValue();
+        String coins = state != null && state.player != null && user.getId().equals(state.ownerId)
+                ? GamePresentation.coins(state.player.getBalance()) : getString(R.string.value_unknown);
+        binding.playerHeader.playerCoins.setText(getString(R.string.game_header_coins, coins));
         String login = user.getLogin().isEmpty() ? getString(R.string.player_name_fallback) : user.getLogin();
         binding.playerHeader.playerLogin.setText(login);
         binding.playerHeader.playerInitial.setText(login.substring(0, login.offsetByCodePoints(0, 1)).toUpperCase(Locale.getDefault()));

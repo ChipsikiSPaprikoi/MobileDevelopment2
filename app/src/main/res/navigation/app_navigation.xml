@@ -34,6 +34,7 @@
     <fragment android:id="@+id/profile_fragment"
         android:name="com.example.pocketpcworkshop.ui.profile.ProfileFragment" />
 
+    <action android:id="@+id/action_global_component" app:destination="@id/component_detail_fragment" />
     <action android:id="@+id/action_global_catalog" app:destination="@id/categories_fragment" />
     <action android:id="@+id/action_global_profile" app:destination="@id/profile_fragment" />
     <action android:id="@+id/action_global_player" app:destination="@id/player_shell_fragment"

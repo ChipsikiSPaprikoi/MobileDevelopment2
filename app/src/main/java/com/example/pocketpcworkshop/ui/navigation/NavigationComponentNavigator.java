@@ -29,7 +29,7 @@ public final class NavigationComponentNavigator implements Navigator {
     @Override public void openComponent(String id) {
         Bundle arguments = new Bundle();
         arguments.putString(NavigationArguments.COMPONENT_ID, id);
-        controller.navigate(R.id.action_components_to_detail, arguments);
+        controller.navigate(R.id.action_global_component, arguments);
     }
 
     @Override public void openAuth(boolean register) {

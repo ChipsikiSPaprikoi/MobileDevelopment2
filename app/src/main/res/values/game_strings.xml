@@ -15,4 +15,7 @@
     <string name="game_inventory_caption">Комплектующие в инвентаре</string>
     <string name="game_inventory_empty">В инвентаре пока нет комплектующих.</string>
     <string name="game_next_offer">Следующее предложение</string>
+    <string name="market_recognizing">Распознаём комплектующее…</string>
+    <string name="market_recognition_unavailable">Не удалось запустить распознавание. Попробуйте ещё раз.</string>
+    <string name="market_recognition_uncertain">Не удалось уверенно определить комплектующее. Пропустите объявление или повторите распознавание.</string>
 </resources>

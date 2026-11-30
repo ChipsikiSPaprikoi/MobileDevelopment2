@@ -28,6 +28,16 @@
                             android:padding="16dp" android:scaleType="fitCenter" android:importantForAccessibility="no" />
                     </FrameLayout>
                 </androidx.constraintlayout.widget.ConstraintLayout>
+                <LinearLayout android:id="@+id/recognition_status" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical"
+                    android:layout_marginTop="16dp" android:visibility="gone" android:accessibilityLiveRegion="polite">
+                    <ProgressBar android:layout_width="24dp" android:layout_height="24dp"
+                        android:indeterminateTint="@color/workshop_accent" />
+                    <TextView style="@style/WorkshopBody" android:layout_width="0dp" android:layout_weight="1"
+                        android:layout_marginStart="12dp" android:text="@string/market_recognizing" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/offer_details" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
                 <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"
                     android:gravity="center_vertical" android:layout_marginTop="14dp">
                     <TextView android:id="@+id/offer_name" style="@style/WorkshopHeading" android:layout_width="0dp" android:layout_weight="1" android:textSize="25sp" />
@@ -58,7 +68,8 @@
                     <TextView style="@style/WorkshopText" android:text="@string/game_purchase_success" android:textStyle="bold" android:textColor="@color/workshop_accent" />
                     <TextView android:id="@+id/purchase_description" style="@style/WorkshopBody" android:layout_marginTop="6dp" android:textSize="12sp" />
                 </LinearLayout>
-                <TextView style="@style/WorkshopBody" android:text="@string/game_swipe_hint" android:textSize="12sp" android:gravity="center"
+                </LinearLayout>
+                <TextView android:id="@+id/market_swipe_hint" style="@style/WorkshopBody" android:text="@string/game_swipe_hint" android:textSize="12sp" android:gravity="center"
                     android:layout_marginTop="28dp" />
             </LinearLayout>
         </LinearLayout>

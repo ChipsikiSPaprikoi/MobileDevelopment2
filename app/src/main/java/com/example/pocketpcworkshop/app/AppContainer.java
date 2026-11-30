@@ -1,6 +1,11 @@
 package com.example.pocketpcworkshop.app;
 
 import android.content.Context;
+import android.graphics.BitmapFactory;
+import java.io.IOException;
+import com.example.pocketpcworkshop.data.recognition.TfliteComponentRecognizer;
+import com.example.pocketpcworkshop.domain.repository.ComponentRecognizer;
+import com.example.pocketpcworkshop.ui.catalog.ComponentImages;
 import com.example.pocketpcworkshop.data.auth.FirebaseAuthRepositoryFactory;
 import com.example.pocketpcworkshop.domain.repository.AuthRepository;
 import com.example.pocketpcworkshop.domain.usecase.auth.RegisterUserUseCase;
@@ -17,7 +22,6 @@ import com.example.pocketpcworkshop.domain.repository.CatalogRepository;
 import com.example.pocketpcworkshop.domain.usecase.GetCatalogCategoriesUseCase;
 import com.example.pocketpcworkshop.domain.usecase.GetCategoryComponentsUseCase;
 import com.example.pocketpcworkshop.domain.usecase.GetComponentUseCase;
-import java.io.IOException;
 import java.util.Random;
 import androidx.core.content.ContextCompat;
 import com.example.pocketpcworkshop.data.game.RoomGameRepository;
@@ -45,11 +49,21 @@ public final class AppContainer {
     }
 
     public AppContainer(Context context, AuthRepository authRepository) {
-        this(context, authRepository, catalog -> RoomGameRepository.create(context, catalog), new Random(), CatalogRepositories.remote(context));
+        this(context, authRepository, catalog -> RoomGameRepository.create(context, catalog), new Random(), CatalogRepositories.remote(context), recognizer(context));
     }
 
-    public AppContainer(Context context, AuthRepository authRepository, GameStorageFactory storage, Random random) {
-        this(context,authRepository,storage,random,packagedCatalog(context));
+    public AppContainer(Context context, AuthRepository authRepository, GameStorageFactory storage,
+                        Random random, ComponentRecognizer recognizer) {
+        this(context,authRepository,storage,random,packagedCatalog(context),recognizer);
+    }
+
+    private static ComponentRecognizer recognizer(Context context) {
+        Context app = context.getApplicationContext();
+        return new TfliteComponentRecognizer(app.getAssets(),key -> {
+            int resource = ComponentImages.photo(key);
+            if (resource == 0) throw new IOException("No photo for model input");
+            return BitmapFactory.decodeResource(app.getResources(),resource);
+        });
     }
 
     private static CatalogRepository packagedCatalog(Context context) {
@@ -57,7 +71,7 @@ public final class AppContainer {
         catch (IOException error) { throw new IllegalStateException("Unable to load the packaged component catalog",error); }
     }
 
-    private AppContainer(Context context, AuthRepository authRepository, GameStorageFactory storage, Random random, CatalogRepository catalog) {
+    private AppContainer(Context context, AuthRepository authRepository, GameStorageFactory storage, Random random, CatalogRepository catalog, ComponentRecognizer recognizer) {
         catalogRepository = catalog;
         loadCatalog = new LoadCatalogUseCase(catalog);
         getCatalogCategories = new GetCatalogCategoriesUseCase(catalogRepository);
@@ -67,7 +81,7 @@ public final class AppContainer {
         CheckBuildUseCase checkBuild = new CheckBuildUseCase();
         gameFactory = new PlayerGameViewModelFactory(new ObserveSessionUseCase(authRepository),
                 new LoadPlayerUseCase(authRepository, game), new BuyComponentUseCase(authRepository, game),
-                new GenerateMarketOfferUseCase(authRepository, catalogRepository, random), new SaveBuildUseCase(authRepository, game, checkBuild), checkBuild,
+                new GenerateMarketOfferUseCase(authRepository, catalogRepository, random, recognizer), new SaveBuildUseCase(authRepository, game, checkBuild), checkBuild,
                 new com.example.pocketpcworkshop.domain.usecase.orders.SellBuildUseCase(authRepository,game,
                         new com.example.pocketpcworkshop.domain.usecase.orders.CheckOrderUseCase()), ContextCompat.getMainExecutor(context));
         registerUser = new RegisterUserUseCase(authRepository);

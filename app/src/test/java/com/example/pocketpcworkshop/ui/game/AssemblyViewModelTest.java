@@ -22,7 +22,7 @@ public class AssemblyViewModelTest {
     private PlayerGameViewModel model(SavedStateHandle state) {
         CheckBuildUseCase check=new CheckBuildUseCase();
         return new PlayerGameViewModel(new ObserveSessionUseCase(auth),new LoadPlayerUseCase(auth,repository),new BuyComponentUseCase(auth,repository),
-                new GenerateMarketOfferUseCase(auth,new GameTestCatalog(),new Random(3)),new SaveBuildUseCase(auth,repository,check),check,new com.example.pocketpcworkshop.domain.usecase.orders.SellBuildUseCase(auth,repository,new com.example.pocketpcworkshop.domain.usecase.orders.CheckOrderUseCase()),Runnable::run,state);
+                new GenerateMarketOfferUseCase(auth,new GameTestCatalog(),new Random(3),new com.example.pocketpcworkshop.testing.ImmediateComponentRecognizer()),new SaveBuildUseCase(auth,repository,check),check,new com.example.pocketpcworkshop.domain.usecase.orders.SellBuildUseCase(auth,repository,new com.example.pocketpcworkshop.domain.usecase.orders.CheckOrderUseCase()),Runnable::run,state);
     }
     private void user(String id) { auth.setUser(new AuthUser(id,id,id+"@example.com")); }
     private PlayerSnapshot player(String id) { return new PlayerSnapshot(id,91000,new ArrayList<>(parts.values())); }

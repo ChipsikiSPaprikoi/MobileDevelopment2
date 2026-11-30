@@ -15,9 +15,10 @@ public class PlayerGameViewModelTest {
     @Rule public InstantTaskExecutorRule main = new InstantTaskExecutorRule();
     private final FakeAuthRepository auth = new FakeAuthRepository();
     private final PendingGame game = new PendingGame();
-    private PlayerGameViewModel model() {
+    private PlayerGameViewModel model() { return model(new ImmediateComponentRecognizer()); }
+    private PlayerGameViewModel model(com.example.pocketpcworkshop.domain.repository.ComponentRecognizer recognizer) {
         return new PlayerGameViewModel(new ObserveSessionUseCase(auth), new LoadPlayerUseCase(auth, game),
-                new BuyComponentUseCase(auth, game), new GenerateMarketOfferUseCase(auth, new GameTestCatalog(), new Random(4)),
+                new BuyComponentUseCase(auth, game), new GenerateMarketOfferUseCase(auth, new GameTestCatalog(), new Random(4),recognizer),
                 new com.example.pocketpcworkshop.domain.usecase.assembly.SaveBuildUseCase(auth, game, new com.example.pocketpcworkshop.domain.usecase.assembly.CheckBuildUseCase()),
                 new com.example.pocketpcworkshop.domain.usecase.assembly.CheckBuildUseCase(), new com.example.pocketpcworkshop.domain.usecase.orders.SellBuildUseCase(auth,game,new com.example.pocketpcworkshop.domain.usecase.orders.CheckOrderUseCase()), Runnable::run, new androidx.lifecycle.SavedStateHandle());
     }
@@ -68,6 +69,29 @@ public class PlayerGameViewModelTest {
         auth.setUser(user("b")); ViewModelStore store = new ViewModelStore(); store.put("game", vm); store.clear();
         assertEquals(0, auth.observerCount());
         game.loads.get(1).onSuccess(snapshot("b", 5)); assertNull(vm.getState().getValue().player);
+    }
+    @Test public void imageOnlyStageBlocksPurchaseAndRetryKeepsImageUntilSuccessfulInference() {
+        List<com.example.pocketpcworkshop.domain.repository.ComponentRecognizer.Callback> callbacks = new ArrayList<>();
+        auth.setUser(user("a")); PlayerGameViewModel vm=model((image,callback)->callbacks.add(callback));
+        game.loads.get(0).onSuccess(snapshot("a",100000));
+        PlayerGameState pending=vm.getState().getValue();
+        assertTrue(pending.recognizing);assertNotNull(pending.marketImage);assertNull(pending.offer);
+        vm.buyOffer();assertTrue(game.buys.isEmpty());
+        callbacks.get(0).onFailure();assertFalse(vm.getState().getValue().recognizing);
+        assertEquals(GameError.RECOGNITION_UNAVAILABLE,vm.getState().getValue().error);
+        vm.retryMarket();assertSame(pending.marketImage,vm.getState().getValue().marketImage);
+        callbacks.get(1).onRecognized(new ComponentRecognition(pending.marketImage.getKey(),1,1));
+        assertNotNull(vm.getState().getValue().offer);assertFalse(vm.getState().getValue().recognizing);
+        vm.buyOffer();assertEquals(1,game.buys.size());
+    }
+    @Test public void recognitionFromPreviousAccountCannotRevealAnOfferAfterLogout() {
+        List<com.example.pocketpcworkshop.domain.repository.ComponentRecognizer.Callback> callbacks = new ArrayList<>();
+        auth.setUser(user("a")); PlayerGameViewModel vm=model((image,callback)->callbacks.add(callback));
+        game.loads.get(0).onSuccess(snapshot("a",100000));
+        MarketImage image=vm.getState().getValue().marketImage;
+        auth.setUser(null);callbacks.get(0).onRecognized(new ComponentRecognition(image.getKey(),1,1));
+        assertNull(vm.getState().getValue().offer);assertNull(vm.getState().getValue().marketImage);
+        assertFalse(vm.getState().getValue().recognizing);
     }
     private static AuthUser user(String uid) { return new AuthUser(uid, uid, uid+"@example.com"); }
     private static PlayerSnapshot snapshot(String uid, long coins) { return new PlayerSnapshot(uid, coins, Collections.emptyList()); }

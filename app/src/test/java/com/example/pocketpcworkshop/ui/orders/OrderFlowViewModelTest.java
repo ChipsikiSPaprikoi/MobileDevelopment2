@@ -28,7 +28,7 @@ public class OrderFlowViewModelTest {
     private void user(String owner) { auth.setUser(new AuthUser(owner,owner,owner+"@example.com")); }
     private PlayerGameViewModel model(SavedStateHandle handle) {
         CheckBuildUseCase check=new CheckBuildUseCase();
-        return new PlayerGameViewModel(new ObserveSessionUseCase(auth),new LoadPlayerUseCase(auth,repository),new BuyComponentUseCase(auth,repository),new GenerateMarketOfferUseCase(auth,new GameTestCatalog(),new Random(1)),new SaveBuildUseCase(auth,repository,check),check,new SellBuildUseCase(auth,repository,new CheckOrderUseCase()),Runnable::run,handle);
+        return new PlayerGameViewModel(new ObserveSessionUseCase(auth),new LoadPlayerUseCase(auth,repository),new BuyComponentUseCase(auth,repository),new GenerateMarketOfferUseCase(auth,new GameTestCatalog(),new Random(1),new com.example.pocketpcworkshop.testing.ImmediateComponentRecognizer()),new SaveBuildUseCase(auth,repository,check),check,new SellBuildUseCase(auth,repository,new CheckOrderUseCase()),Runnable::run,handle);
     }
     @Test public void selectionCanBeRemovedRestoresAfterRecreationAndCannotLeakAcrossAccounts() {
         user("a");SavedStateHandle saved=new SavedStateHandle();PlayerGameViewModel vm=model(saved);repository.loads.get(0).onSuccess(player("a",true));

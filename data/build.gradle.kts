@@ -24,6 +24,7 @@ android {
 
 dependencies {
     implementation(project(":domain"))
+    implementation(libs.tensorflow.lite)
     implementation(libs.retrofit)
     implementation(libs.okhttp)
     testImplementation(libs.mockwebserver)

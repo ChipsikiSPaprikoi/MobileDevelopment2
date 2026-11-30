@@ -38,6 +38,9 @@ public final class PlayerGameViewModel extends ViewModel {
     private String ownerId;
     private PlayerSnapshot player;
     private MarketOffer offer;
+    private MarketImage marketImage;
+    private boolean recognizing;
+    private int recognitionGeneration;
     private boolean loading, buying, purchased, closed;
     private GameError error;
     private int generation;
@@ -72,7 +75,7 @@ public final class PlayerGameViewModel extends ViewModel {
             String restoredId = savedState.get("draft_id");
             draftId = restoredId == null ? UUID.randomUUID().toString() : restoredId;
         } else draftId = UUID.randomUUID().toString();
-        ownerId = nextId; player = null; offer = null;
+        ownerId = nextId; player = null; offer = null; marketImage = null; recognizing = false; recognitionGeneration++;
         if (ownerId == null) savedState.set("draft_owner", null);
         buying = false; purchased = false; error = null; loading = false;
         publish(); // Never display the previous account while loading its replacement.
@@ -84,12 +87,35 @@ public final class PlayerGameViewModel extends ViewModel {
         load.execute(ownerId, callback(false));
     }
     public void nextOffer() {
-        if (closed || loading || buying || saving || selling || ownerId == null) return;
+        if (closed || loading || buying || saving || selling || recognizing || ownerId == null) return;
         if (player == null) { reload(); return; }
-        String previous = offer == null ? null : offer.getComponent().getId();
-        offer = generate.execute(ownerId, previous, player.getProgress().getUnlockedRank());
-        purchased = false; error = offer == null ? GameError.EMPTY_CATALOG : null;
-        publish();
+        String previous = marketImage == null ? null : marketImage.getKey();
+        marketImage = generate.selectImage(ownerId,previous,player.getProgress().getUnlockedRank());
+        offer = null; purchased = false;
+        error = marketImage == null ? GameError.EMPTY_CATALOG : null;
+        if (marketImage == null) { publish(); return; }
+        recognizeImage();
+    }
+    public void retryMarket() {
+        if (player == null) { reload(); return; }
+        if (marketImage == null) { nextOffer(); return; }
+        if (!recognizing && !buying && !saving && !selling) recognizeImage();
+    }
+    private void recognizeImage() {
+        int token = ++recognitionGeneration, requestGeneration = generation;
+        String requestOwner = ownerId;
+        MarketImage image = marketImage;
+        recognizing = true; error = null; offer = null; publish();
+        generate.recognize(requestOwner,image,player.getProgress().getUnlockedRank(),new MarketOfferCallback() {
+            @Override public void onSuccess(MarketOffer identified) { main.execute(() -> {
+                if (!accepts(requestGeneration,requestOwner) || token != recognitionGeneration) return;
+                recognizing = false; offer = identified; error = null; publish();
+            }); }
+            @Override public void onFailure(GameError failure) { main.execute(() -> {
+                if (!accepts(requestGeneration,requestOwner) || token != recognitionGeneration) return;
+                recognizing = false; offer = null; error = failure; publish();
+            }); }
+        });
     }
     public void buyOffer() {
         if (closed || loading || buying || saving || selling || purchased || offer == null || player == null) return;
@@ -200,9 +226,8 @@ public final class PlayerGameViewModel extends ViewModel {
                     draft.values().removeIf(id -> !free.contains(id));
                     loading = false; buying = false; error = null;
                     if (purchase) purchased = true;
-                    if (offer == null) offer = generate.execute(ownerId, null, player.getProgress().getUnlockedRank());
-                    if (offer == null) error = GameError.EMPTY_CATALOG;
                     publish();
+                    if (marketImage == null && offer == null && !recognizing) nextOffer();
                 });
             }
             @Override public void onFailure(GameError failure) {
@@ -223,9 +248,9 @@ public final class PlayerGameViewModel extends ViewModel {
             draft.forEach((slot, id) -> parts.add(slot.name() + ":" + id));
             savedState.set("draft_owner", ownerId); savedState.set("draft_parts", parts); savedState.set("draft_id", draftId);
         }
-        state.setValue(new PlayerGameState(ownerId, player, offer, loading, buying, purchased, error,
+        state.setValue(new PlayerGameState(ownerId, player, offer, marketImage, recognizing, loading, buying, purchased, error,
                 selection(), checkBuild.execute(componentSelection()), saving, assemblyError, savedBuildId, savedForOrderId,
                 new OrderFlowState(orderSelections.snapshot(),selling,orderError,completedOrderId)));
     }
-    @Override protected void onCleared() { closed = true; generation++; subscription.close(); }
+    @Override protected void onCleared() { closed = true; generation++; recognitionGeneration++; subscription.close(); }
 }

@@ -30,7 +30,7 @@ public final class MarketplaceFragment extends BaseGameFragment {
         ViewCompat.addAccessibilityAction(binding.marketSwipe, getString(R.string.game_next_offer),
                 (target, arguments) -> binding != null && binding.marketSwipe.showNextOffer());
         binding.buyComponent.setOnClickListener(v -> game.buyOffer());
-        binding.marketRetry.setOnClickListener(v -> game.reload());
+        binding.marketRetry.setOnClickListener(v -> game.retryMarket());
         render(game.getState().getValue());
         game.getState().observe(getViewLifecycleOwner(), this::render);
     }
@@ -40,7 +40,7 @@ public final class MarketplaceFragment extends BaseGameFragment {
             binding.marketSwipe.cancelTransition();
             shownOwnerId = state.ownerId;
         }
-        binding.marketSwipe.setSwipeEnabled(state.offer != null && state.ownerId != null && !state.loading && !state.buying && !(state.saving || state.orders.selling));
+        binding.marketSwipe.setSwipeEnabled(state.marketImage != null && state.ownerId != null && !state.loading && (!state.recognizing || binding.marketSwipe.isTransitioning()) && !state.buying && !(state.saving || state.orders.selling));
         binding.marketProgress.setVisibility(state.loading ? View.VISIBLE : View.GONE);
         binding.marketError.setVisibility(state.error == null ? View.GONE : View.VISIBLE);
         if (state.error != null) binding.marketError.setText(GamePresentation.error(state.error));
@@ -48,16 +48,20 @@ public final class MarketplaceFragment extends BaseGameFragment {
             if (binding != null) binding.marketScroll.smoothScrollTo(0, 0);
         });
         shownError = state.error;
-        binding.marketRetry.setVisibility(state.player == null && state.error != null ? View.VISIBLE : View.GONE);
+        binding.marketRetry.setVisibility(state.error != null && (state.player == null || state.offer == null) && !state.recognizing ? View.VISIBLE : View.GONE);
+        binding.recognitionStatus.setVisibility(state.recognizing ? View.VISIBLE : View.GONE);
+        binding.marketSwipeHint.setVisibility(state.recognizing ? View.GONE : View.VISIBLE);
         MarketOffer offer = state.offer;
-        binding.offerContent.setVisibility(offer == null ? View.GONE : View.VISIBLE);
-        if (offer == null) { shownOfferId = null; return; }
-        if (!offer.getId().equals(shownOfferId)) {
+        binding.offerDetails.setVisibility(offer != null && !state.recognizing ? View.VISIBLE : View.GONE);
+        binding.offerContent.setVisibility(state.marketImage == null ? View.GONE : View.VISIBLE);
+        if (state.marketImage == null) { shownOfferId = null; return; }
+        if (!state.marketImage.getRequestId().equals(shownOfferId)) {
             if (shownOfferId != null) binding.marketScroll.scrollTo(0, 0);
-            shownOfferId = offer.getId();
+            shownOfferId = state.marketImage.getRequestId();
+            binding.marketIllustration.setImageResource(ComponentImages.photo(state.marketImage.getKey()));
         }
+        if (offer == null) return;
         Component component = offer.getComponent();
-        binding.marketIllustration.setImageResource(ComponentImages.photo(component));
         binding.offerName.setText(component.getName());
         binding.offerRank.setText(component.getRank().getLabel());
         binding.offerDescription.setText(getString(R.string.catalog_summary,

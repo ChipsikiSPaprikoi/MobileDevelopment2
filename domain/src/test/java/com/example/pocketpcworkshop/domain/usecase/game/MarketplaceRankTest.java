@@ -16,10 +16,10 @@ public class MarketplaceRankTest {
             public Component findComponent(String id) { return parts.stream().filter(p->p.getId().equals(id)).findFirst().orElse(null); }
         };
         FakeAuthRepository auth=new FakeAuthRepository();auth.setUser(new AuthUser("a","A","a@example.com"));
-        GenerateMarketOfferUseCase generate=new GenerateMarketOfferUseCase(auth,catalog,new Random(42));
+        GenerateMarketOfferUseCase generate=new GenerateMarketOfferUseCase(auth,catalog,new Random(42),new com.example.pocketpcworkshop.testing.ImmediateComponentRecognizer());
         for(Rank maximum:Rank.values()) {
             Set<Rank> seen=EnumSet.noneOf(Rank.class);
-            for(int i=0;i<300;i++) { Rank rank=generate.execute("a",null,maximum).getComponent().getRank();assertTrue(rank.ordinal()<=maximum.ordinal());seen.add(rank); }
+            for(int i=0;i<300;i++) { Rank rank=com.example.pocketpcworkshop.testing.ImmediateComponentRecognizer.offer(generate,"a",null,maximum).getComponent().getRank();assertTrue(rank.ordinal()<=maximum.ordinal());seen.add(rank); }
             assertEquals(maximum.ordinal()+1,seen.size());
         }
     }

@@ -9,7 +9,12 @@ public final class ComponentImages {
     private ComponentImages() { }
 
     @DrawableRes public static int photo(Component component) {
-        switch (component.getId()) {
+        int photo = photo(component.getId());
+        return photo != 0 ? photo : CatalogResources.categoryImage(component.getCategory());
+    }
+
+    @DrawableRes public static int photo(String componentId) {
+        switch (componentId) {
             case "amd-ryzen-3-4100": return R.drawable.component_amd_ryzen_3_4100;
             case "amd-ryzen-5-5500": return R.drawable.component_amd_ryzen_5_5500;
             case "intel-core-i3-12100f": return R.drawable.component_intel_core_i3_12100f;
@@ -190,7 +195,7 @@ public final class ComponentImages {
             case "noctua-nf-a14x25-g2-pwm": return R.drawable.component_noctua_nf_a14x25_g2_pwm;
             case "bequiet-silent-wings-pro-4-120-pwm": return R.drawable.component_bequiet_silent_wings_pro_4_120_pwm;
             case "bequiet-silent-wings-pro-4-140-pwm": return R.drawable.component_bequiet_silent_wings_pro_4_140_pwm;
-            default: return CatalogResources.categoryImage(component.getCategory());
+            default: return 0;
         }
     }
 }

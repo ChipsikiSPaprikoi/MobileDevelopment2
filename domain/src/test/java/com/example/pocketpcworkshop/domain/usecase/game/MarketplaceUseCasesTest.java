@@ -12,12 +12,12 @@ public class MarketplaceUseCasesTest {
     private final GameTestCatalog catalog = new GameTestCatalog();
     @Test public void offersStayWithinTenPercentHaveUniqueIdsAndAvoidImmediateRepeat() {
         auth.setUser(new AuthUser("a", "A", "a@example.com"));
-        GenerateMarketOfferUseCase useCase = new GenerateMarketOfferUseCase(auth, catalog, new Random(42));
+        GenerateMarketOfferUseCase useCase = new GenerateMarketOfferUseCase(auth, catalog, new Random(42),new com.example.pocketpcworkshop.testing.ImmediateComponentRecognizer());
         String previous = null;
         Set<String> ids = new HashSet<>();
         boolean cheaper = false, dearer = false;
         for (int i = 0; i < 500; i++) {
-            MarketOffer offer = useCase.execute("a", previous,com.example.pocketpcworkshop.domain.model.Rank.C);
+            MarketOffer offer = ImmediateComponentRecognizer.offer(useCase,"a", previous,com.example.pocketpcworkshop.domain.model.Rank.C);
             long market = offer.getComponent().getMarketPrice();
             assertTrue(offer.getPrice() >= market * 0.9 && offer.getPrice() <= market * 1.1);
             assertNotEquals(market, offer.getPrice());
@@ -46,7 +46,7 @@ public class MarketplaceUseCasesTest {
         auth.setUser(new AuthUser("b", "B", "b@example.com"));
         new BuyComponentUseCase(auth, game).execute(old, result);
         new LoadPlayerUseCase(auth, game).execute("a", result);
-        assertNull(new GenerateMarketOfferUseCase(auth, catalog, new Random()).execute("a", null,com.example.pocketpcworkshop.domain.model.Rank.C));
+        assertNull(new GenerateMarketOfferUseCase(auth, catalog, new Random(),new com.example.pocketpcworkshop.testing.ImmediateComponentRecognizer()).selectImage("a", null,com.example.pocketpcworkshop.domain.model.Rank.C));
         assertEquals(0, calls[0]); assertEquals(3, errors.size());
         for (GameError error : errors) assertEquals(GameError.SIGN_IN_REQUIRED, error);
     }

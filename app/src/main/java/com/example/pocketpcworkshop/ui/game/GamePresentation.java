@@ -9,6 +9,8 @@ public final class GamePresentation {
     public static String coins(long value) { return NumberFormat.getIntegerInstance(Locale.forLanguageTag("ru-RU")).format(value); }
     public static int error(GameError error) {
         switch (error) {
+            case RECOGNITION_UNAVAILABLE: return R.string.market_recognition_unavailable;
+            case RECOGNITION_UNCERTAIN: return R.string.market_recognition_uncertain;
             case NOT_ENOUGH_COINS: return R.string.game_not_enough_coins;
             case SIGN_IN_REQUIRED: return R.string.game_sign_in_required;
             case EMPTY_CATALOG: return R.string.game_empty_catalog;

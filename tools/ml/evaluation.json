@@ -1,0 +1,1000 @@
+{
+  "seed": 20261201,
+  "input_size": 160,
+  "model_bytes": 1283008,
+  "classes": 180,
+  "canonical_input": "Android BitmapFactory + production Canvas preprocessing",
+  "android_inputs_sha256": "ecc7d47d6c032a25aa4186254a588d639e36c12f47a546d0f6ef905e79fdfe03",
+  "backbone": "MobileNetV2 alpha 0.35 / ImageNet",
+  "head": "supervised ridge classifier, FP16 weights",
+  "training": {
+    "correct": 4311,
+    "total": 4320,
+    "accuracy": 0.9979166666666667,
+    "min_correct_score": 0.00046814706274758537,
+    "errors": [
+      {
+        "expected": "corsair-hx1200i-2025",
+        "predicted": "corsair-hx1500i-2025"
+      },
+      {
+        "expected": "corsair-hx1200i-2025",
+        "predicted": "corsair-hx1500i-2025"
+      },
+      {
+        "expected": "corsair-hx1200i-2025",
+        "predicted": "corsair-hx1500i-2025"
+      },
+      {
+        "expected": "corsair-hx1200i-2025",
+        "predicted": "corsair-hx1500i-2025"
+      },
+      {
+        "expected": "corsair-hx1500i-2025",
+        "predicted": "corsair-hx1200i-2025"
+      },
+      {
+        "expected": "corsair-hx1500i-2025",
+        "predicted": "corsair-hx1200i-2025"
+      },
+      {
+        "expected": "corsair-hx1500i-2025",
+        "predicted": "corsair-hx1200i-2025"
+      },
+      {
+        "expected": "corsair-hx1500i-2025",
+        "predicted": "corsair-hx1200i-2025"
+      },
+      {
+        "expected": "corsair-hx1500i-2025",
+        "predicted": "corsair-hx1200i-2025"
+      }
+    ]
+  },
+  "transformed_validation": {
+    "correct": 1073,
+    "total": 1080,
+    "accuracy": 0.9935185185185185,
+    "min_correct_score": 0.0003044927860987772,
+    "errors": [
+      {
+        "expected": "corsair-hx1200i-2025",
+        "predicted": "corsair-hx1500i-2025"
+      },
+      {
+        "expected": "corsair-hx1200i-2025",
+        "predicted": "corsair-hx1500i-2025"
+      },
+      {
+        "expected": "corsair-hx1200i-2025",
+        "predicted": "corsair-hx1500i-2025"
+      },
+      {
+        "expected": "corsair-hx1500i-2025",
+        "predicted": "corsair-hx1200i-2025"
+      },
+      {
+        "expected": "corsair-hx1500i-2025",
+        "predicted": "corsair-hx1200i-2025"
+      },
+      {
+        "expected": "corsair-hx1500i-2025",
+        "predicted": "corsair-hx1200i-2025"
+      },
+      {
+        "expected": "corsair-hx1500i-2025",
+        "predicted": "corsair-hx1200i-2025"
+      }
+    ]
+  },
+  "tflite_original_photos": {
+    "correct": 180,
+    "total": 180,
+    "min_correct_score": 0.9974943399429321,
+    "min_top_two_margin": 0.9958372116088867,
+    "errors": []
+  },
+  "limitations": "One supplied photo per class. Validation transformations share those photos; no camera-photo generalization claim.",
+  "sources": [
+    {
+      "id": "amd-ryzen-3-4100",
+      "file": "component_amd_ryzen_3_4100.jpg",
+      "sha256": "96d60f64f02350bb2f91d471f9b120321a9bb81c30b821314e1c8c0be9e93a0a"
+    },
+    {
+      "id": "amd-ryzen-5-5500",
+      "file": "component_amd_ryzen_5_5500.webp",
+      "sha256": "d04eca2fe5960bc0914a7838279edd3d9473a9809958c4e24b1865b3876d1452"
+    },
+    {
+      "id": "amd-ryzen-5-5600",
+      "file": "component_amd_ryzen_5_5600.jpg",
+      "sha256": "30cb5ec56ce16182f821dcfc2da666d5550063a22c40dde390de3f6fcde615ed"
+    },
+    {
+      "id": "amd-ryzen-5-5600x",
+      "file": "component_amd_ryzen_5_5600x.jpg",
+      "sha256": "7be50b753051f3c19e62aaa6e009ebee743eb20f225ae47575e08daab6df8791"
+    },
+    {
+      "id": "amd-ryzen-7-5700x",
+      "file": "component_amd_ryzen_7_5700x.jpg",
+      "sha256": "d9f083f6bf8d88f86979b0f913bede4247d062daa50e5c498d43f80df85af84d"
+    },
+    {
+      "id": "amd-ryzen-7-5700x3d",
+      "file": "component_amd_ryzen_7_5700x3d.jpg",
+      "sha256": "4544670008ce77a24978017fbc2dd9ff209a35475e141d59f08d35a323d54a97"
+    },
+    {
+      "id": "amd-ryzen-7-7700x",
+      "file": "component_amd_ryzen_7_7700x.jpg",
+      "sha256": "27521fe2a43c9e16a37264228d78b1c9c36ae387eb160c279986214136c39898"
+    },
+    {
+      "id": "amd-ryzen-7-7800x3d",
+      "file": "component_amd_ryzen_7_7800x3d.jpg",
+      "sha256": "274a73bd2053d8d6a82a88e46c8614c4c28726f3fc775050fffaea9c3c1ce01d"
+    },
+    {
+      "id": "amd-ryzen-9-7950x",
+      "file": "component_amd_ryzen_9_7950x.jpg",
+      "sha256": "ab1f186bd71c476a0c752a9335c9456c3a31f42b4c811c3fb008efc2d7bac514"
+    },
+    {
+      "id": "amd-ryzen-9-7950x3d",
+      "file": "component_amd_ryzen_9_7950x3d.jpg",
+      "sha256": "1a65634dce4225167340874c82979d4efe1e1e10dfac127abd75593fc9c77b66"
+    },
+    {
+      "id": "arctic-alpine-17-co",
+      "file": "component_arctic_alpine_17_co.png",
+      "sha256": "b15a651f4134df875ef244fb9e159baff9e18dc94edb8328f01676191293a667"
+    },
+    {
+      "id": "arctic-alpine-am4",
+      "file": "component_arctic_alpine_am4.webp",
+      "sha256": "098a5a647ce9249657f2b81b278593365cb71a91198a37293200419114149065"
+    },
+    {
+      "id": "arctic-f12-pwm",
+      "file": "component_arctic_f12_pwm.jpg",
+      "sha256": "0aa3f60e93f74d3d4941b504965ecc24d3466907ab370edbc058d85ce0fec481"
+    },
+    {
+      "id": "arctic-f14-pwm-pst",
+      "file": "component_arctic_f14_pwm_pst.jpg",
+      "sha256": "75757083e6714edf00cac11eded85d158eda3c7ad650dc9094e71f2590b2ccff"
+    },
+    {
+      "id": "arctic-liquid-freezer-iii-280",
+      "file": "component_arctic_liquid_freezer_iii_280.jpg",
+      "sha256": "b0e120c5b81d2472432e466a4eeb79abe5844cfe4c29e8e412ec8a9ddf4c653d"
+    },
+    {
+      "id": "arctic-liquid-freezer-iii-360",
+      "file": "component_arctic_liquid_freezer_iii_360.jpg",
+      "sha256": "b091629c69a94468db9ddcf4ebd93a09d2f8fb77182e617daf5e3a7183db3bbf"
+    },
+    {
+      "id": "arctic-p12-pwm",
+      "file": "component_arctic_p12_pwm.png",
+      "sha256": "bbdff5ed64bf99fae42577e2791c5763ddfd77ff130a8e7b88897040f4799941"
+    },
+    {
+      "id": "arctic-p14-pwm",
+      "file": "component_arctic_p14_pwm.jpg",
+      "sha256": "1080fa17c9cfd27114a6f15be5e3611cb65b5d268d73dbc98f355c685dedc93f"
+    },
+    {
+      "id": "asus-dual-rx-6650-xt-o8g",
+      "file": "component_asus_dual_rx_6650_xt_o8g.jpg",
+      "sha256": "b965df4f2ba1383484868d24b03acf311effbf5cc02c399395e5f88fe0d272f6"
+    },
+    {
+      "id": "asus-prime-b450m-a-ii",
+      "file": "component_asus_prime_b450m_a_ii.png",
+      "sha256": "63a4f6eaf9159320542a51b935f20f3af6bcf1ade6387a2f17e082a299d78dca"
+    },
+    {
+      "id": "asus-prime-h610m-k-d4",
+      "file": "component_asus_prime_h610m_k_d4.png",
+      "sha256": "221d52e8955dc14c833a0cec7926e61abd019696eeee0d5ed3ea4bffd74391d7"
+    },
+    {
+      "id": "asus-rog-crosshair-x670e-hero",
+      "file": "component_asus_rog_crosshair_x670e_hero.webp",
+      "sha256": "75e25edb983b4fb904fa1fd46f4c355ac78991dd0781fd0a6e69c8685e6a0b52"
+    },
+    {
+      "id": "asus-rog-maximus-z790-hero",
+      "file": "component_asus_rog_maximus_z790_hero.webp",
+      "sha256": "051128bfe02993234ef6791d7b12b22368015c4af9eb150f380338e8b522fe47"
+    },
+    {
+      "id": "asus-rog-strix-z790-e-gaming-wifi-ii",
+      "file": "component_asus_rog_strix_z790_e_gaming_wifi_ii.jpg",
+      "sha256": "fef6165bf85655eff0b62fd840d029ce46b69fc39cb29d7bca25132e1fb43b47"
+    },
+    {
+      "id": "asus-tuf-gaming-b550-plus",
+      "file": "component_asus_tuf_gaming_b550_plus.png",
+      "sha256": "c546d5bec671c5591ae5a8706d38f4ab99a99d3b959b04d2efb626a52da262b2"
+    },
+    {
+      "id": "asus-tuf-gaming-z790-plus-wifi",
+      "file": "component_asus_tuf_gaming_z790_plus_wifi.png",
+      "sha256": "f308fb737b0c34dc0d8dae593175835ca9a91a8204ef48767f83db237068270e"
+    },
+    {
+      "id": "bequiet-dark-base-pro-901",
+      "file": "component_bequiet_dark_base_pro_901.jpg",
+      "sha256": "aaa3e192af2a4680be369282e32975e7bba894c6aff8a5380beafbb98e7224b5"
+    },
+    {
+      "id": "bequiet-dark-rock-pro-5",
+      "file": "component_bequiet_dark_rock_pro_5.jpg",
+      "sha256": "9ead6eb4c12d46f8df8ca8c0032b6b059e9201d383985060aecfbcb4d83dbbc6"
+    },
+    {
+      "id": "bequiet-pure-power-12-m-1000w",
+      "file": "component_bequiet_pure_power_12_m_1000w.webp",
+      "sha256": "0fd2a5dff4ee8285c679572d28b07b8a29fdcd5778a81a3d717338ba61f72201"
+    },
+    {
+      "id": "bequiet-pure-power-12-m-850w",
+      "file": "component_bequiet_pure_power_12_m_850w.jpg",
+      "sha256": "4a36293bb4d4a636952c552795b536608b1c8ad630147735399d657e4fc035f6"
+    },
+    {
+      "id": "bequiet-pure-wings-2-120-pwm",
+      "file": "component_bequiet_pure_wings_2_120_pwm.jpg",
+      "sha256": "a08c78c0661fd24cac48777884900557baa07a4575ff2097b03c39b79462adf8"
+    },
+    {
+      "id": "bequiet-pure-wings-2-140-pwm",
+      "file": "component_bequiet_pure_wings_2_140_pwm.jpg",
+      "sha256": "f89cadec871fd82879551ababcfe2e0a1b7deeae972e9b666bf43835f1c7fd74"
+    },
+    {
+      "id": "bequiet-pure-wings-3-120-pwm",
+      "file": "component_bequiet_pure_wings_3_120_pwm.jpg",
+      "sha256": "2cb15ec4f9835d2d193345d941f5f9d68a4e2712d6f9783009103bad503dde0f"
+    },
+    {
+      "id": "bequiet-pure-wings-3-140-pwm",
+      "file": "component_bequiet_pure_wings_3_140_pwm.jpg",
+      "sha256": "9944702e06a73913b7f20a0ba5eea27963b190f1b9f8531c600aa9e6fa6c5b33"
+    },
+    {
+      "id": "bequiet-shadow-wings-2-120-pwm",
+      "file": "component_bequiet_shadow_wings_2_120_pwm.jpg",
+      "sha256": "72efe67d02ec81d6fd1047cf5f03ffe32ffda7f806d6867b4376cb8ca08e1278"
+    },
+    {
+      "id": "bequiet-shadow-wings-2-140-pwm",
+      "file": "component_bequiet_shadow_wings_2_140_pwm.jpg",
+      "sha256": "a5f307f97da999284e554cc70b2fe91092059c14f82f8f59c2f749458904cd35"
+    },
+    {
+      "id": "bequiet-silent-wings-4-120-pwm",
+      "file": "component_bequiet_silent_wings_4_120_pwm.jpg",
+      "sha256": "55b4aec46e7be17e067f26394cc306aad20d830b483b4609283b1cc53403cb67"
+    },
+    {
+      "id": "bequiet-silent-wings-4-140-pwm",
+      "file": "component_bequiet_silent_wings_4_140_pwm.webp",
+      "sha256": "7eaf637e07807a41bc21845bbf8157f20dda8b272e162c10fac0ddbb5b1c7bb5"
+    },
+    {
+      "id": "bequiet-silent-wings-pro-4-120-pwm",
+      "file": "component_bequiet_silent_wings_pro_4_120_pwm.jpg",
+      "sha256": "da5326fe6c35a6029ff34a0f417f970ceb4191133626566b53034705c78ddf14"
+    },
+    {
+      "id": "bequiet-silent-wings-pro-4-140-pwm",
+      "file": "component_bequiet_silent_wings_pro_4_140_pwm.jpg",
+      "sha256": "b850d69beba0974d24be0cdc77d139e9f5d24f320983d3d1912626e1352bc4e8"
+    },
+    {
+      "id": "bequiet-straight-power-12-1200w",
+      "file": "component_bequiet_straight_power_12_1200w.jpg",
+      "sha256": "7d2999b7d698cb55fb13bb0fe4e8c717cf483a3822a931bd13d0fb145f55caa7"
+    },
+    {
+      "id": "bequiet-straight-power-12-1500w",
+      "file": "component_bequiet_straight_power_12_1500w.jpg",
+      "sha256": "e61794f64f6cc023de82d335b3900475bacd36ea74016d0767d6996bfb4c2fe7"
+    },
+    {
+      "id": "coolermaster-hyper-212-halo-black",
+      "file": "component_coolermaster_hyper_212_halo_black.jpg",
+      "sha256": "23fab0e301a0ad47e34d3bcb20fc307ce3a9487fc092d34591abd826d46f348e"
+    },
+    {
+      "id": "corsair-4000d-airflow",
+      "file": "component_corsair_4000d_airflow.webp",
+      "sha256": "c71a301ab099b83a6f40fb3fe8fe307ac9fbfec0bed8d6d15e499d9c0d7ccaaf"
+    },
+    {
+      "id": "corsair-5000d-airflow",
+      "file": "component_corsair_5000d_airflow.jpg",
+      "sha256": "8e611b216469a1df3b767b0d42d8ab85f0fb5188992a7099ff136b2204c815e6"
+    },
+    {
+      "id": "corsair-7000d-airflow",
+      "file": "component_corsair_7000d_airflow.jpg",
+      "sha256": "802ae1d1697fef87d22262a7b120868c9df001f66de506113051c0657e19a6fd"
+    },
+    {
+      "id": "corsair-cx550",
+      "file": "component_corsair_cx550.jpg",
+      "sha256": "5e8d884dbc9a4a6624fe79aa8073c6557dc8f7843d3635107eb1b70694fe33c8"
+    },
+    {
+      "id": "corsair-cx650",
+      "file": "component_corsair_cx650.jpg",
+      "sha256": "dac305c2392426caf4484a377cc041e48dc7cc2b7a182a1c4668c9a7fcc206bc"
+    },
+    {
+      "id": "corsair-cx750",
+      "file": "component_corsair_cx750.jpg",
+      "sha256": "f1e152241b642b98fa285b37db2bf2412d1b01cc97673a539beb752a58eac93d"
+    },
+    {
+      "id": "corsair-dominator-titanium-48gb-7200",
+      "file": "component_corsair_dominator_titanium_48gb_7200.jpg",
+      "sha256": "7e665528c1a519671dd9c549601faccdb578725f6226f169afca95763a97b517"
+    },
+    {
+      "id": "corsair-h150i-elite-capellix-xt",
+      "file": "component_corsair_h150i_elite_capellix_xt.jpg",
+      "sha256": "74e2a5c122f685f465b752dcd7fe1be75cb836bd2420d358fd1f5bc30244a56c"
+    },
+    {
+      "id": "corsair-hx1200i-2025",
+      "file": "component_corsair_hx1200i_2025.jpg",
+      "sha256": "c6a29ee699f8c1e8b62f63fbaa4745d43bd2fbfdffa3aa7f5df266706e16f2a4"
+    },
+    {
+      "id": "corsair-hx1500i-2025",
+      "file": "component_corsair_hx1500i_2025.jpg",
+      "sha256": "91eeccfe34e18037b8584d829d16618d59510617bcc742adcb236039d5d74377"
+    },
+    {
+      "id": "corsair-rm1000x-2024",
+      "file": "component_corsair_rm1000x_2024.jpg",
+      "sha256": "68931cb9335f0127c40168cd6bf9a2afa512331678b8cb2f1bfb23e0a5b896a0"
+    },
+    {
+      "id": "corsair-rm750e-2025",
+      "file": "component_corsair_rm750e_2025.jpg",
+      "sha256": "3068f5272234334f848a9d46cb9cff6a5e2fc6caef3e573511e9fe64d0d4ffaf"
+    },
+    {
+      "id": "corsair-rm850e-2025",
+      "file": "component_corsair_rm850e_2025.jpg",
+      "sha256": "5f2ca017fd38a1981cd3bfc80745663aa346e2ba8526a46389d293d2ac7eade6"
+    },
+    {
+      "id": "corsair-rm850x-2024",
+      "file": "component_corsair_rm850x_2024.webp",
+      "sha256": "3d60d944d65995113190c6d5a36cb840691e0ba3d2cea5d88f3bee5049540565"
+    },
+    {
+      "id": "corsair-vengeance-32gb-ddr5-6000",
+      "file": "component_corsair_vengeance_32gb_ddr5_6000.jpg",
+      "sha256": "4baba38f75cbacd1c16070f0c576eebb5a6d6da2174a97a79f8ef46f86fae823"
+    },
+    {
+      "id": "corsair-vengeance-lpx-16gb-3200",
+      "file": "component_corsair_vengeance_lpx_16gb_3200.jpg",
+      "sha256": "318d4409057af2aa3619fce93b0c5abade9160d13b8572d2987506cd78059171"
+    },
+    {
+      "id": "corsair-vengeance-lpx-32gb-3600",
+      "file": "component_corsair_vengeance_lpx_32gb_3600.jpg",
+      "sha256": "10fef5968d8080fa5a6a0a134e859b19c3d10e86453b37aed4d5c23109a24041"
+    },
+    {
+      "id": "crucial-16gb-kit-ddr4-3200",
+      "file": "component_crucial_16gb_kit_ddr4_3200.jpg",
+      "sha256": "19628b3cc67411652aa906022b26ffaa81fe59b8ae25b745c36017b22502081b"
+    },
+    {
+      "id": "crucial-8gb-ddr4-3200",
+      "file": "component_crucial_8gb_ddr4_3200.jpg",
+      "sha256": "3e7be063b1112eebac446410348a56b16488803258935d12fb0a08ab2a77697f"
+    },
+    {
+      "id": "crucial-bx500-240gb",
+      "file": "component_crucial_bx500_240gb.jpg",
+      "sha256": "6db961c7edf189bcc7432cedb514179cd30078499ab279da6b1bca93d2294855"
+    },
+    {
+      "id": "crucial-p3-500gb",
+      "file": "component_crucial_p3_500gb.jpg",
+      "sha256": "9b7c5007cdbff00436e690a47acaa5130bcedbef56966e89450e9af76d7ea808"
+    },
+    {
+      "id": "crucial-t700-1tb",
+      "file": "component_crucial_t700_1tb.jpg",
+      "sha256": "47252ca624e79b341c60170d078d7509d5634c0a78beb39d1bd49645b77c21c7"
+    },
+    {
+      "id": "crucial-t700-2tb",
+      "file": "component_crucial_t700_2tb.jpg",
+      "sha256": "f50f9ec49764204012998dce372274b8519219ea34f80567ff57d55375754f5b"
+    },
+    {
+      "id": "crucial-t705-1tb",
+      "file": "component_crucial_t705_1tb.jpg",
+      "sha256": "da3c0bbd5da67f2b918812aca78d8ab5b700460cb892c56d460f5d060dcde404"
+    },
+    {
+      "id": "crucial-t705-2tb",
+      "file": "component_crucial_t705_2tb.webp",
+      "sha256": "a80120d8b7d9812a904e28f8e182eb32f9e022690e4ad57a77decfde5e08c32a"
+    },
+    {
+      "id": "deepcool-ag200",
+      "file": "component_deepcool_ag200.jpg",
+      "sha256": "c277285377dda35027b306e607f0ffb769f1c90b1eb538e2f52368d12d0b7dd3"
+    },
+    {
+      "id": "deepcool-ag300",
+      "file": "component_deepcool_ag300.jpg",
+      "sha256": "690fd392f150becf36a0bdbd5433f0e1a7fccc15109cc63547c5dd67718fefb8"
+    },
+    {
+      "id": "deepcool-ag400",
+      "file": "component_deepcool_ag400.jpg",
+      "sha256": "7b163db6be29916c4f73a762ba854d944ea8dc28a4e20b38f11beebb8795e2db"
+    },
+    {
+      "id": "deepcool-ak400",
+      "file": "component_deepcool_ak400.jpg",
+      "sha256": "dfec9f50cc20af9fa4d705874d844855fa232a84043cf04232f2adb38c7489e8"
+    },
+    {
+      "id": "deepcool-ak500",
+      "file": "component_deepcool_ak500.jpg",
+      "sha256": "de545b9a79c8b88eb99b9c78d7edeff1f26d6b5d3bc28174376eb0e68112dde6"
+    },
+    {
+      "id": "deepcool-ak620",
+      "file": "component_deepcool_ak620.jpg",
+      "sha256": "7df5affede81305c89d024e422154f238370f0e50c926de0e8911161337bb3f5"
+    },
+    {
+      "id": "deepcool-cc560",
+      "file": "component_deepcool_cc560.jpg",
+      "sha256": "f04e16d7fffda6e226af3218d29af2264e97bb6005e24787f31cb497a9b40ce8"
+    },
+    {
+      "id": "deepcool-ch560",
+      "file": "component_deepcool_ch560.png",
+      "sha256": "ea17c151406493263869ab4d4f2fbf08f42de1e320d13b8bbc14ac571c142936"
+    },
+    {
+      "id": "deepcool-macube-110",
+      "file": "component_deepcool_macube_110.png",
+      "sha256": "f7a707fabcda9cf159c00dba19a23c5ccd8a6f0b2fccd09c33f8966bc69c2d7d"
+    },
+    {
+      "id": "deepcool-matrexx-40",
+      "file": "component_deepcool_matrexx_40.jpg",
+      "sha256": "08bc2f76597e816fa7854b8a634dd98c75416ef1307de342a310def11fbabb3f"
+    },
+    {
+      "id": "deepcool-matrexx-50",
+      "file": "component_deepcool_matrexx_50.jpg",
+      "sha256": "93f9b12da194c4c5c95fc478302dbb02b98a8db7d7bf693243e1917a5b4a6e3f"
+    },
+    {
+      "id": "deepcool-pf400",
+      "file": "component_deepcool_pf400.jpg",
+      "sha256": "c920c2978fc0bc745f38e8b32eee00637fcf7f39f92527ef3b6db2d80f52e5e0"
+    },
+    {
+      "id": "deepcool-pf450",
+      "file": "component_deepcool_pf450.jpg",
+      "sha256": "e1594de2ceefc1940c12347ba197541c64c03720012d0c74596bd904c257d4b8"
+    },
+    {
+      "id": "deepcool-pf500",
+      "file": "component_deepcool_pf500.jpg",
+      "sha256": "25bb27a35bccf6e46f45f9a1205c9f2c497c48d44b4b367d231414bbdad042b9"
+    },
+    {
+      "id": "fractal-meshify-2",
+      "file": "component_fractal_meshify_2.jpg",
+      "sha256": "4f5d3df43c93b5961afb347800c044dea4d46f9bf1a1a8b317c3c615c2cc8717"
+    },
+    {
+      "id": "fractal-meshify-2-xl",
+      "file": "component_fractal_meshify_2_xl.jpg",
+      "sha256": "293079be7c8a1fe52c82ea95d04c5d69412344dfa31746e281c392c1d3cf2135"
+    },
+    {
+      "id": "gigabyte-b550m-ds3h-rev-17",
+      "file": "component_gigabyte_b550m_ds3h_rev_17.jpg",
+      "sha256": "793495b785996a258d53a4da61558096aaf8c913c8af31ee7e407f2e4dd58108"
+    },
+    {
+      "id": "gigabyte-b650-aorus-elite-ax-v2",
+      "file": "component_gigabyte_b650_aorus_elite_ax_v2.jpg",
+      "sha256": "3b0101c19f8dee15446c39a8a46dc92cc633d7bae0894a3d7aec4adee37f5337"
+    },
+    {
+      "id": "gigabyte-b760m-ds3h-ddr4",
+      "file": "component_gigabyte_b760m_ds3h_ddr4.jpg",
+      "sha256": "e48bbc2db0f7a1b132adff97e8f903f684e6b8b2f52ef7b3baa6a1b007dee9b8"
+    },
+    {
+      "id": "gskill-flare-x5-32gb-6000",
+      "file": "component_gskill_flare_x5_32gb_6000.jpg",
+      "sha256": "1059711bfbf45e61841ca1a5b024994caff65e7a29d07288c74cfe788839d2c1"
+    },
+    {
+      "id": "gskill-ripjaws-v-32gb-3600",
+      "file": "component_gskill_ripjaws_v_32gb_3600.jpg",
+      "sha256": "37edbae7bbf4b859c415d55c5ff55fe3c3090650ea6f467b24ed30a95d32b12c"
+    },
+    {
+      "id": "gskill-trident-z5-rgb-64gb-6400",
+      "file": "component_gskill_trident_z5_rgb_64gb_6400.jpg",
+      "sha256": "80f00cbaf2d116970a52b97c690a6f4c2140ffc9074d783c42bfe6899353fef4"
+    },
+    {
+      "id": "id-cooling-se-214-xt",
+      "file": "component_id_cooling_se_214_xt.jpg",
+      "sha256": "1837a594625a74ad3944d44dbec3a60a76e231411f41c2fdcdd13d34727e4263"
+    },
+    {
+      "id": "id-cooling-se-902x",
+      "file": "component_id_cooling_se_902x.jpg",
+      "sha256": "f4ae57164a0691e91dde0b376a603ca254eea2c92c2a74688737e7906ad59c2f"
+    },
+    {
+      "id": "intel-core-i3-12100f",
+      "file": "component_intel_core_i3_12100f.jpg",
+      "sha256": "695362f01afe26d698e9b67fa3d54858103c7ffd59827e93c05a186d027960eb"
+    },
+    {
+      "id": "intel-core-i3-13100f",
+      "file": "component_intel_core_i3_13100f.jpg",
+      "sha256": "4d99da827d6302e2fe9ff1512746c5f4f928cfe6499af25b4f1da10c1df22fa1"
+    },
+    {
+      "id": "intel-core-i5-12400f",
+      "file": "component_intel_core_i5_12400f.jpg",
+      "sha256": "0ec940fa7e20d7459400be263f4c247e58e74db1d0f050f985bd1561e5a11205"
+    },
+    {
+      "id": "intel-core-i5-13400f",
+      "file": "component_intel_core_i5_13400f.jpg",
+      "sha256": "d2fa9ac47ba9d3c8c4240e800e3fcef04402482a9b58353af288bf3f89c21fa7"
+    },
+    {
+      "id": "intel-core-i5-14400f",
+      "file": "component_intel_core_i5_14400f.jpg",
+      "sha256": "08298630005096cf15327f21696c1de7ecd33a7e27115b8d003bd19e262fb21d"
+    },
+    {
+      "id": "intel-core-i7-13700k",
+      "file": "component_intel_core_i7_13700k.jpg",
+      "sha256": "26e0ecbcca6f13aa656405f7985f4c990160359dd2f925783f9500507562b181"
+    },
+    {
+      "id": "intel-core-i7-14700k",
+      "file": "component_intel_core_i7_14700k.jpg",
+      "sha256": "b0c49179a706322a1ec573c893103705ce719851fb3746557f0623663daf2a4c"
+    },
+    {
+      "id": "intel-core-i9-13900k",
+      "file": "component_intel_core_i9_13900k.jpg",
+      "sha256": "d5ac5fcd7329b9206b98df88f5f3e1ece1958e5d3cb09603f940d539d73c650c"
+    },
+    {
+      "id": "intel-core-i9-14900k",
+      "file": "component_intel_core_i9_14900k.jpg",
+      "sha256": "a61ab04d19b0f8b6f54f8b30737e0f5e64569dbf4708a140668c666a7b4b3da6"
+    },
+    {
+      "id": "intel-pentium-gold-g7400",
+      "file": "component_intel_pentium_gold_g7400.jpg",
+      "sha256": "dd86e3d667504cb460296faf37d1dd11644c273db4aa0eb2ac7a080f748ca5ad"
+    },
+    {
+      "id": "kingston-a400-240gb",
+      "file": "component_kingston_a400_240gb.jpg",
+      "sha256": "edefdad8f0a1025b5be6c56d621dea9fa6f3851b3192701ff293ea541f37932e"
+    },
+    {
+      "id": "kingston-a400-480gb",
+      "file": "component_kingston_a400_480gb.jpg",
+      "sha256": "0e68db03c6ca08fdd972f5320630c305952046225af5d5f4183e76b8e1da6eb1"
+    },
+    {
+      "id": "kingston-fury-beast",
+      "file": "component_kingston_fury_beast.jpg",
+      "sha256": "633c8f456126bb8853db0eaa508714afebbdea45336fc8894d6836c11e8f5197"
+    },
+    {
+      "id": "kingston-fury-beast-16gb-single-3200",
+      "file": "component_kingston_fury_beast_16gb_single_3200.jpg",
+      "sha256": "5dc9c68e53e34ebab0c570078fc55ea251a8918109fa3d543a628578768019e5"
+    },
+    {
+      "id": "kingston-fury-beast-32gb-3600",
+      "file": "component_kingston_fury_beast_32gb_3600.jpg",
+      "sha256": "a7ae5fc706ffd22045d760af9a986a2f7e879d1de9dabe35cfa2706c1922a06e"
+    },
+    {
+      "id": "kingston-fury-beast-32gb-6000",
+      "file": "component_kingston_fury_beast_32gb_6000.jpg",
+      "sha256": "87daeae3649382f0fd56a98c03cb20eaa85460d0bfdeb3afeb82578c27289ef0"
+    },
+    {
+      "id": "kingston-fury-beast-32gb-6400",
+      "file": "component_kingston_fury_beast_32gb_6400.jpg",
+      "sha256": "e5a15345e4c504a80d563dc2dbc6245b23046f0aada18a4055bad91b6411b68b"
+    },
+    {
+      "id": "kingston-fury-beast-64gb-3600",
+      "file": "component_kingston_fury_beast_64gb_3600.jpg",
+      "sha256": "fd4d1db97a8f94341be2134923c6e25545d3ce0e7d156d146aa29cda277740e3"
+    },
+    {
+      "id": "kingston-fury-beast-64gb-6000",
+      "file": "component_kingston_fury_beast_64gb_6000.jpg",
+      "sha256": "e9f2786c9f8ece97c52e6478df088deadab832719cf9992313ce612b2ab4209c"
+    },
+    {
+      "id": "kingston-fury-beast-64gb-6400",
+      "file": "component_kingston_fury_beast_64gb_6400.webp",
+      "sha256": "c3b6c9367ede872ec33a2892910d495eaf98bf380d94a55312b742b9c3c05e60"
+    },
+    {
+      "id": "kingston-fury-beast-8gb-3200",
+      "file": "component_kingston_fury_beast_8gb_3200.jpg",
+      "sha256": "7ab28c1639f006e6c1c40cb9ba7ed7e1c6b897ab9e3f1124865cf8d7d6fd4b79"
+    },
+    {
+      "id": "kingston-kc3000-1tb",
+      "file": "component_kingston_kc3000_1tb.jpg",
+      "sha256": "5c742f3cd61b4cd7539801cf27e04e043f28388491e2a2937338c9ec5fbbdb66"
+    },
+    {
+      "id": "kingston-kc3000-2tb",
+      "file": "component_kingston_kc3000_2tb.jpg",
+      "sha256": "8f2d01de3e6b787d9181ed0b6809e7220812abd01aac2c38b49c04b6f2881f49"
+    },
+    {
+      "id": "kingston-valueram-4gb-2666",
+      "file": "component_kingston_valueram_4gb_2666.webp",
+      "sha256": "69e04c8331ddb496ad1cab807d1e99628c6dad009c9083fe99ed186c9366332a"
+    },
+    {
+      "id": "kingston-valueram-8gb-3200",
+      "file": "component_kingston_valueram_8gb_3200.jpg",
+      "sha256": "cce0a2824856d21c99e24dc81a31217109cbe495c5d7b8ee28b31625896a1d5e"
+    },
+    {
+      "id": "lian-li-lancool-iii",
+      "file": "component_lian_li_lancool_iii.jpg",
+      "sha256": "cbca354615e83011872c5f9f3dcfd59ee367bb54e35a2c22e69a2255b64b6e3a"
+    },
+    {
+      "id": "lian-li-o11-dynamic-evo-xl",
+      "file": "component_lian_li_o11_dynamic_evo_xl.jpg",
+      "sha256": "d71bdfe9f3e11b210b8298e2dd9f8aafc41e1a0c8a435b3d0fc9a261096e11d9"
+    },
+    {
+      "id": "montech-air-100-lite",
+      "file": "component_montech_air_100_lite.jpg",
+      "sha256": "d301c1037fd373367381933fc5e2a08579daa194cee9f0abe1544d82089bb29b"
+    },
+    {
+      "id": "montech-air-903-max",
+      "file": "component_montech_air_903_max.jpg",
+      "sha256": "6feb0042af7fe3fabc28ac9caed08bdee577fb95a5fd066cd0b9b6c961d3be87"
+    },
+    {
+      "id": "montech-x3-mesh",
+      "file": "component_montech_x3_mesh.jpg",
+      "sha256": "296740c52ca39f4ee538bef52924d7b1d17d0da8ff2d911cf625f1d503c37f8c"
+    },
+    {
+      "id": "msi-a320m-a-pro",
+      "file": "component_msi_a320m_a_pro.jpg",
+      "sha256": "d5975a8e85d23dbda026f019d7d7d2139ed0373364697391653db2d3e3207768"
+    },
+    {
+      "id": "msi-a520m-a-pro",
+      "file": "component_msi_a520m_a_pro.webp",
+      "sha256": "3b3eae2ca9337b9af8014b3869726f070c07137ce9fb9b99b26f375a17012114"
+    },
+    {
+      "id": "msi-b550-a-pro",
+      "file": "component_msi_b550_a_pro.jpg",
+      "sha256": "9d6267d730011623ea796dc3e07ce4612516f78ee372284f1f0bf4ed898a3147"
+    },
+    {
+      "id": "msi-b550m-pro-vdh",
+      "file": "component_msi_b550m_pro_vdh.jpg",
+      "sha256": "ed0ce091c27a51d38004e17db5f9a2f2ced04a58958831ccf9359e397a942435"
+    },
+    {
+      "id": "msi-geforce-rtx-3060",
+      "file": "component_msi_geforce_rtx_3060.jpg",
+      "sha256": "83b262de5ad71d274752836b3d8a14de695a821c154b6dacf1184c5a449f2f67"
+    },
+    {
+      "id": "msi-gtx-1050-ti-4gt-oc",
+      "file": "component_msi_gtx_1050_ti_4gt_oc.jpg",
+      "sha256": "5767104a379e665f8aa7779218a2e5f750e3f80e397c810519adce4cfe7a9ca9"
+    },
+    {
+      "id": "msi-gtx-1650-d6-ventus-xs-ocv1",
+      "file": "component_msi_gtx_1650_d6_ventus_xs_ocv1.jpg",
+      "sha256": "3d5f8e8396596972a09de543260cd429e38a4b5c3698745202e619d85c40aecf"
+    },
+    {
+      "id": "msi-mag-a550bn",
+      "file": "component_msi_mag_a550bn.jpg",
+      "sha256": "ec8d0e1706fcc4a43c6611517bf2f3925567ae52127759f15d2e5ea69a2b00cb"
+    },
+    {
+      "id": "msi-mag-a650bn",
+      "file": "component_msi_mag_a650bn.jpg",
+      "sha256": "9c5e462d7adff479a40a412f94911de0ba1d5a026c8faeed3505373c52ca51ad"
+    },
+    {
+      "id": "msi-mag-a750gl-pcie5",
+      "file": "component_msi_mag_a750gl_pcie5.jpg",
+      "sha256": "757666564116bcd5442eefdc36b115dfe087a2dee4438ccb7cf9a3e35d3c02ce"
+    },
+    {
+      "id": "msi-mag-a850gl-pcie5",
+      "file": "component_msi_mag_a850gl_pcie5.jpg",
+      "sha256": "c2a2801a7363df8ac75561d3ccc3105fa9e34ad5a07777c94338f618d6a949c6"
+    },
+    {
+      "id": "msi-mag-b650-tomahawk-wifi",
+      "file": "component_msi_mag_b650_tomahawk_wifi.jpg",
+      "sha256": "bbfcb04ed6e6491b7a30df77629fa26b842beed5861586af3d79d4a0767e972b"
+    },
+    {
+      "id": "msi-mpg-x670e-carbon-wifi",
+      "file": "component_msi_mpg_x670e_carbon_wifi.jpg",
+      "sha256": "8f3530449cd927f5bf07b8052084f30fedd2fb3413cb778d3a3d968b053e5a19"
+    },
+    {
+      "id": "msi-pro-b660m-e-ddr4",
+      "file": "component_msi_pro_b660m_e_ddr4.webp",
+      "sha256": "96f52f8a85e437b1c54706b2bf45e0761c478a96e4a2ea3e41d0515034df8b61"
+    },
+    {
+      "id": "msi-pro-b760m-a-wifi-ddr4",
+      "file": "component_msi_pro_b760m_a_wifi_ddr4.jpg",
+      "sha256": "94e013e55a49d14a7875ddd4f0fdb42162d49135983c34f2ecdeec680e5b6ed3"
+    },
+    {
+      "id": "msi-pro-h610m-g-ddr4",
+      "file": "component_msi_pro_h610m_g_ddr4.jpg",
+      "sha256": "13d4f45737d6425b908ac767ba1d4e8043fe2b8bb815d0ac93a750d4a72faa55"
+    },
+    {
+      "id": "msi-pro-z790-p-wifi",
+      "file": "component_msi_pro_z790_p_wifi.jpg",
+      "sha256": "dd882a6b9e561e00248c382dd7ee3ad5453fd074820e06a351f200e755207632"
+    },
+    {
+      "id": "msi-rtx-3050-ventus-2x-8g-oc",
+      "file": "component_msi_rtx_3050_ventus_2x_8g_oc.jpg",
+      "sha256": "093be82139124bd69a44f27f8d59cfe6603b5ea5f3a8b846776dbe76b56ab347"
+    },
+    {
+      "id": "msi-rtx-4060-ti-ventus-2x-black-8g-oc",
+      "file": "component_msi_rtx_4060_ti_ventus_2x_black_8g_oc.jpg",
+      "sha256": "afd5cea3209cf9256870dcb2205f7ac0b0933634825134fc9c8d10c7e14f83b7"
+    },
+    {
+      "id": "msi-rtx-4060-ventus-2x-black-8g-oc",
+      "file": "component_msi_rtx_4060_ventus_2x_black_8g_oc.jpg",
+      "sha256": "74d8e157f2649d88816e9a24f9abd99d37fce7aef0b10fe04ddd423ab536403a"
+    },
+    {
+      "id": "msi-rtx-4070-super-ventus-2x-oc",
+      "file": "component_msi_rtx_4070_super_ventus_2x_oc.jpg",
+      "sha256": "638947b4c9240fe5d04ca94575b5f2f5b1b9b36cb6dfc76870986ed3ff486527"
+    },
+    {
+      "id": "msi-rtx-4070-ventus-2x-12g-oc",
+      "file": "component_msi_rtx_4070_ventus_2x_12g_oc.jpg",
+      "sha256": "570283e61a88da325dc35b93be6df94d579cabec4bd5fa687e9c0e654e137e15"
+    },
+    {
+      "id": "msi-rtx-4080-super-ventus-3x-oc",
+      "file": "component_msi_rtx_4080_super_ventus_3x_oc.webp",
+      "sha256": "15c76ddc98426e0dc8554197d2729f98b1ffebce9198bba586cb63c9c32c63e6"
+    },
+    {
+      "id": "msi-rtx-4090-ventus-3x-24g-oc",
+      "file": "component_msi_rtx_4090_ventus_3x_24g_oc.jpg",
+      "sha256": "f811441b099bbf882ec82db1f3a67aa958956036a90542dc550fa1bbae88ba5c"
+    },
+    {
+      "id": "msi-rx-6500-xt-mech-2x-4g-oc",
+      "file": "component_msi_rx_6500_xt_mech_2x_4g_oc.jpg",
+      "sha256": "ea67ba731683c348af916bfef6cd6fdf0c077696fae70344fdcdc1b6cf7eccb5"
+    },
+    {
+      "id": "noctua-nf-a12x25-g2-pwm",
+      "file": "component_noctua_nf_a12x25_g2_pwm.jpg",
+      "sha256": "628831d4c61eb123dd3f357a166803488fdce18cfde55dc7d7d9e3c8d9a76358"
+    },
+    {
+      "id": "noctua-nf-a12x25-pwm",
+      "file": "component_noctua_nf_a12x25_pwm.jpg",
+      "sha256": "6e77b6836f5d00e067c0abad47a3a88e94dd8e9ead5f8c701ee684f04b347947"
+    },
+    {
+      "id": "noctua-nf-a14-pwm",
+      "file": "component_noctua_nf_a14_pwm.jpg",
+      "sha256": "76783c091c8ba3aae6943f4017e3f5a6d924c97cbd498a3a1b274a79e66ea814"
+    },
+    {
+      "id": "noctua-nf-a14x25-g2-pwm",
+      "file": "component_noctua_nf_a14x25_g2_pwm.jpg",
+      "sha256": "be01e83ca8846c5b21daf1bd01032a04e0dcd2e4e5b49f36049d16a3b4e0ac4d"
+    },
+    {
+      "id": "noctua-nf-p12-redux-1700-pwm",
+      "file": "component_noctua_nf_p12_redux_1700_pwm.jpg",
+      "sha256": "3a1d635e1332819117d672a88f54c6fc489ea73e8201ec831c7ca7a44e1db2b5"
+    },
+    {
+      "id": "noctua-nf-p14s-redux-1500-pwm",
+      "file": "component_noctua_nf_p14s_redux_1500_pwm.jpg",
+      "sha256": "847fc57d6fc75c04220bb6b7429f668952d21dac296e7f8c2e65e0d272eb66c9"
+    },
+    {
+      "id": "noctua-nh-d15",
+      "file": "component_noctua_nh_d15.jpg",
+      "sha256": "51ce8fb69d3c9b9c1becad18c0cfe2f19905453d335bcd4466a9a777932336e8"
+    },
+    {
+      "id": "nzxt-h5-flow-2022",
+      "file": "component_nzxt_h5_flow_2022.webp",
+      "sha256": "8557729d380b39f1cbd31b670585ded68d21b2dc4a95821e13d13b8bb7389fdb"
+    },
+    {
+      "id": "nzxt-h7-flow-2022",
+      "file": "component_nzxt_h7_flow_2022.jpg",
+      "sha256": "b2ae63f20c0ccb4a237128c0800ba483352d22d2e0b05bf9da8b64a7cf1785df"
+    },
+    {
+      "id": "nzxt-kraken-360-2023",
+      "file": "component_nzxt_kraken_360_2023.jpg",
+      "sha256": "765fda50454b16868f43b98eeaa83001e0ea4e2699088af25259e09e2de947f4"
+    },
+    {
+      "id": "samsung-970-evo-plus-1tb",
+      "file": "component_samsung_970_evo_plus_1tb.png",
+      "sha256": "93ce9c2b7ad8eea04a11a73f0565876d70f540592842044c44b3dde13c54f2fe"
+    },
+    {
+      "id": "samsung-970-evo-plus-2tb",
+      "file": "component_samsung_970_evo_plus_2tb.jpg",
+      "sha256": "e8270de9e8046a23661789443775d3f6749681ce16baac4002e7db005f9b84cd"
+    },
+    {
+      "id": "samsung-980-1tb",
+      "file": "component_samsung_980_1tb.jpg",
+      "sha256": "d05c8c813663bd1f5f7d24384279a0f711944981b69960623764f9fc7d4eca00"
+    },
+    {
+      "id": "samsung-990-pro-1tb",
+      "file": "component_samsung_990_pro_1tb.jpg",
+      "sha256": "b0e243e884aa512ef73887b81ad51dc9af5bd0d65e499c9fbc288d1328f2f11d"
+    },
+    {
+      "id": "samsung-990-pro-2tb",
+      "file": "component_samsung_990_pro_2tb.jpg",
+      "sha256": "d65c2aeffc5b04b03d56d9aac90c59d99bb5a8b97bb3bf8bf2b759f88694a022"
+    },
+    {
+      "id": "sapphire-nitro-rx-7900-xtx-vapor-x",
+      "file": "component_sapphire_nitro_rx_7900_xtx_vapor_x.jpg",
+      "sha256": "b9bfd1afd7793389d34d40e04586d4c63912dec85901065aae6f3ce0fb71948f"
+    },
+    {
+      "id": "sapphire-pulse-rx-6400",
+      "file": "component_sapphire_pulse_rx_6400.jpg",
+      "sha256": "0d99625ed476a5001b55a5b9191d8971a7ca02084489479076a336f1ccc744c4"
+    },
+    {
+      "id": "sapphire-pulse-rx-6600",
+      "file": "component_sapphire_pulse_rx_6600.jpg",
+      "sha256": "4bdece966117632977c7db38d8e9d0def32c8df4ccee2a66387352f812c6d312"
+    },
+    {
+      "id": "sapphire-pulse-rx-7600",
+      "file": "component_sapphire_pulse_rx_7600.jpg",
+      "sha256": "6a3a902aec1dc82e6ba9fabf0b9738c2293a7a53afe56bcd71ed9140f3e9102e"
+    },
+    {
+      "id": "sapphire-pulse-rx-7600-xt",
+      "file": "component_sapphire_pulse_rx_7600_xt.jpg",
+      "sha256": "b658e5a0dcf6efffc562119d98b85445801f4fe74ac34e89e69a0347d2d97c5d"
+    },
+    {
+      "id": "sapphire-pulse-rx-7800-xt",
+      "file": "component_sapphire_pulse_rx_7800_xt.jpg",
+      "sha256": "138fb2283adcb4f9d0d9839edaa85d60e99295c217322242139929e5242ac16c"
+    },
+    {
+      "id": "sapphire-pulse-rx-7900-gre",
+      "file": "component_sapphire_pulse_rx_7900_gre.jpg",
+      "sha256": "49e47f7178a2585dd5b97f7f974c8ad23bc2874f4ace7b35f0698ae824bb99c6"
+    },
+    {
+      "id": "sapphire-pulse-rx-7900-xtx",
+      "file": "component_sapphire_pulse_rx_7900_xtx.jpg",
+      "sha256": "32242849b3af7e2e45c875b3aecfc7ac1884bbda5dc1099465d9586f1a55f48e"
+    },
+    {
+      "id": "seagate-barracuda-1tb",
+      "file": "component_seagate_barracuda_1tb.jpg",
+      "sha256": "ffccbabb73aac2144dfff15b239f5388f3cb9fbbabcfd8e6dd33f06562ab2dd4"
+    },
+    {
+      "id": "thermalright-assassin-x-120-refined-se",
+      "file": "component_thermalright_assassin_x_120_refined_se.jpg",
+      "sha256": "45191f1c170b38508625574da118ce6827490ff421623706a2f16a2225c1379e"
+    },
+    {
+      "id": "thermalright-peerless-assassin-120-se",
+      "file": "component_thermalright_peerless_assassin_120_se.jpg",
+      "sha256": "26302e61212f82d9ed47cd81ccd78eae8d2ba072831eb7e05f0b0374796c4d73"
+    },
+    {
+      "id": "thermalright-phantom-spirit-120-se",
+      "file": "component_thermalright_phantom_spirit_120_se.jpg",
+      "sha256": "f8e541387ec60ea98b1185fb16af799d47a8eabc0937e5568d21089d63cc2d85"
+    },
+    {
+      "id": "wd-blue-sn570",
+      "file": "component_wd_blue_sn570.jpg",
+      "sha256": "895e98d4e04a0b248cd38d06d3fe1bba7b1a9d06b989614a1bfd71f763b4b7c1"
+    },
+    {
+      "id": "wd-blue-sn570-500gb",
+      "file": "component_wd_blue_sn570_500gb.jpg",
+      "sha256": "c315fc106cc505132d677f24a000846def93b5d1b95c7a9ba11883bd0094d0f0"
+    },
+    {
+      "id": "wd-blue-sn580-2tb",
+      "file": "component_wd_blue_sn580_2tb.png",
+      "sha256": "1521995123e4772b31d3355747a20533470097bb9a8f8edaedfdfdb796aaf99c"
+    },
+    {
+      "id": "wd-green-sn350-1tb",
+      "file": "component_wd_green_sn350_1tb.jpg",
+      "sha256": "dc7bf531d663f91b3e0dd4b03697ddcafbcf0cd0610ee8a88308263d8b03b1de"
+    },
+    {
+      "id": "zalman-s2",
+      "file": "component_zalman_s2.jpg",
+      "sha256": "acd166afe2e885a8ce007801978e55fc20516e1d566a3cf79da5eb13c18045fa"
+    },
+    {
+      "id": "zalman-t6",
+      "file": "component_zalman_t6.jpg",
+      "sha256": "7c2fe8fd7863fb0870e696ad7f0f2f385c8b9ecc1559bfa4c7d00559e6a25317"
+    }
+  ]
+}

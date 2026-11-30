@@ -14,7 +14,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.pocketpcworkshop"
+        applicationId = "com.example.pocketpcworkshop.tfl"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
@@ -31,6 +31,7 @@ android {
             }
         }
     }
+    androidResources { noCompress += "tflite" }
     buildFeatures {
         viewBinding = true
     }

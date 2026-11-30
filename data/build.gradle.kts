@@ -24,6 +24,9 @@ android {
 
 dependencies {
     implementation(project(":domain"))
+    implementation(libs.retrofit)
+    implementation(libs.okhttp)
+    testImplementation(libs.mockwebserver)
     implementation(libs.room.runtime)
     annotationProcessor(libs.room.compiler)
     implementation(platform(libs.firebase.bom))

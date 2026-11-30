@@ -143,4 +143,7 @@
     <string name="pc_assembly">Сборка ПК</string>
     <string name="orders">Заказы</string>
     <string name="my_builds">Мои сборки</string>
+    <string name="catalog_loading">Загрузка каталога</string>
+    <string name="catalog_load_error">Не удалось загрузить каталог. Проверьте подключение к интернету и попробуйте ещё раз.</string>
+    <string name="catalog_retry">Повторить</string>
 </resources>

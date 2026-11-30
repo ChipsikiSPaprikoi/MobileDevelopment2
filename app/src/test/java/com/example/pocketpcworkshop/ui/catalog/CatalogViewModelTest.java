@@ -74,10 +74,42 @@ public class CatalogViewModelTest {
 
     private static CatalogViewModel model(CatalogRepository repository) {
         return new CatalogViewModel(new GetCatalogCategoriesUseCase(repository),
-                new GetCategoryComponentsUseCase(repository), new GetComponentUseCase(repository));
+                new GetCategoryComponentsUseCase(repository), new GetComponentUseCase(repository),
+                new com.example.pocketpcworkshop.domain.usecase.LoadCatalogUseCase(repository), Runnable::run);
+    }
+
+    @Test public void waitsForCatalogAndRetriesAfterFailureWithoutPublishingAnEmptyList() {
+        TestRepository repository = new TestRepository(); repository.ready = false;
+        CatalogViewModel model = model(repository);
+        model.loadComponents(ComponentCategory.CPU);
+        assertEquals(Boolean.TRUE, model.getLoading().getValue());
+        assertNull(model.getComponents().getValue()); assertEquals(0, repository.listReads);
+        repository.callbacks.get(0).onFailure();
+        assertEquals(Boolean.TRUE, model.getError().getValue());
+        assertEquals(Boolean.FALSE, model.getLoading().getValue());
+        model.retry(); repository.ready = true; repository.callbacks.get(1).onLoaded();
+        assertEquals(Boolean.FALSE, model.getLoading().getValue());
+        assertEquals(Boolean.FALSE, model.getError().getValue());
+        assertSame(repository.cpu, model.getComponents().getValue().get(0));
+    }
+
+    @Test public void staleNetworkCompletionCannotOverwriteTheNewSelection() {
+        TestRepository repository = new TestRepository(); repository.ready = false;
+        CatalogViewModel model = model(repository);
+        model.loadComponents(ComponentCategory.CPU); model.loadComponents(ComponentCategory.GPU);
+        repository.ready = true;
+        repository.callbacks.get(1).onLoaded(); repository.callbacks.get(0).onLoaded();
+        assertSame(repository.gpu, model.getComponents().getValue().get(0));
+        assertEquals(1, repository.listReads);
     }
 
     private static final class TestRepository implements CatalogRepository {
+        boolean ready = true;
+        final List<com.example.pocketpcworkshop.domain.repository.CatalogLoadCallback> callbacks = new ArrayList<>();
+        @Override public boolean isLoaded() { return ready; }
+        @Override public void load(com.example.pocketpcworkshop.domain.repository.CatalogLoadCallback callback) {
+            if (ready) callback.onLoaded(); else callbacks.add(callback);
+        }
         final Component cpu = component("cpu", ComponentCategory.CPU);
         final Component gpu = component("gpu", ComponentCategory.GPU);
         int listReads;

@@ -15,6 +15,12 @@ public final class CatalogAssetDataSource {
 
     public CatalogAssetDataSource(AssetManager assets) { this.assets = assets; }
 
+    public String readJson() throws IOException {
+        try (Reader reader = new InputStreamReader(assets.open(ASSET_PATH), StandardCharsets.UTF_8)) {
+            return CatalogJsonText.read(reader);
+        }
+    }
+
     public List<Component> load() throws IOException {
         try (Reader reader = new InputStreamReader(assets.open(ASSET_PATH), StandardCharsets.UTF_8)) {
             return new CatalogJsonReader().read(reader);

@@ -17,6 +17,7 @@ public class ComponentListFragment extends BaseCatalogFragment {
 
     @Override public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         binding = FragmentComponentsBinding.bind(view);
+        bindCatalogStatus(view);
         ComponentCategory category = ComponentCategory.valueOf(requireArguments().getString(NavigationArguments.CATEGORY));
         bindHeader(binding.screenHeader, CatalogResources.categoryName(category));
         binding.catalogRows.setLayoutManager(new LinearLayoutManager(requireContext()));

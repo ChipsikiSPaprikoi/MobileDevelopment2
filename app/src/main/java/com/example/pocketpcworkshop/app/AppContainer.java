@@ -10,6 +10,8 @@ import com.example.pocketpcworkshop.domain.usecase.auth.ObserveSessionUseCase;
 import com.example.pocketpcworkshop.domain.usecase.auth.GetCurrentUserUseCase;
 import com.example.pocketpcworkshop.ui.session.SessionViewModelFactory;
 import com.example.pocketpcworkshop.data.catalog.CatalogAssetDataSource;
+import com.example.pocketpcworkshop.data.catalog.CatalogRepositories;
+import com.example.pocketpcworkshop.domain.usecase.LoadCatalogUseCase;
 import com.example.pocketpcworkshop.data.catalog.LocalCatalogRepository;
 import com.example.pocketpcworkshop.domain.repository.CatalogRepository;
 import com.example.pocketpcworkshop.domain.usecase.GetCatalogCategoriesUseCase;
@@ -27,6 +29,7 @@ import com.example.pocketpcworkshop.domain.usecase.assembly.*;
 /** Application-level composition root; UI code does not construct data sources. */
 public final class AppContainer {
     private final CatalogRepository catalogRepository;
+    private final LoadCatalogUseCase loadCatalog;
     private final GetCatalogCategoriesUseCase getCatalogCategories;
     private final GetCategoryComponentsUseCase getCategoryComponents;
     private final GetComponentUseCase getComponent;
@@ -42,15 +45,21 @@ public final class AppContainer {
     }
 
     public AppContainer(Context context, AuthRepository authRepository) {
-        this(context, authRepository, catalog -> RoomGameRepository.create(context, catalog), new Random());
+        this(context, authRepository, catalog -> RoomGameRepository.create(context, catalog), new Random(), CatalogRepositories.remote(context));
     }
 
     public AppContainer(Context context, AuthRepository authRepository, GameStorageFactory storage, Random random) {
-        try {
-            catalogRepository = new LocalCatalogRepository(new CatalogAssetDataSource(context.getAssets()).load());
-        } catch (IOException e) {
-            throw new IllegalStateException("Unable to load the packaged component catalog", e);
-        }
+        this(context,authRepository,storage,random,packagedCatalog(context));
+    }
+
+    private static CatalogRepository packagedCatalog(Context context) {
+        try { return new LocalCatalogRepository(new CatalogAssetDataSource(context.getAssets()).load()); }
+        catch (IOException error) { throw new IllegalStateException("Unable to load the packaged component catalog",error); }
+    }
+
+    private AppContainer(Context context, AuthRepository authRepository, GameStorageFactory storage, Random random, CatalogRepository catalog) {
+        catalogRepository = catalog;
+        loadCatalog = new LoadCatalogUseCase(catalog);
         getCatalogCategories = new GetCatalogCategoriesUseCase(catalogRepository);
         getCategoryComponents = new GetCategoryComponentsUseCase(catalogRepository);
         getComponent = new GetComponentUseCase(catalogRepository);
@@ -71,6 +80,7 @@ public final class AppContainer {
     public RegisterUserUseCase getRegisterUserUseCase() { return registerUser; }
     public SignInUseCase getSignInUseCase() { return signIn; }
     public SessionViewModelFactory getSessionViewModelFactory() { return sessionFactory; }
+    public LoadCatalogUseCase getLoadCatalogUseCase() { return loadCatalog; }
     public CatalogRepository getCatalogRepository() { return catalogRepository; }
     public GetCatalogCategoriesUseCase getCatalogCategoriesUseCase() { return getCatalogCategories; }
     public GetCategoryComponentsUseCase getCategoryComponentsUseCase() { return getCategoryComponents; }

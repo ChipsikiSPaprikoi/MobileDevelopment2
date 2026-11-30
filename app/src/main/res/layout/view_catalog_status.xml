@@ -1,0 +1,12 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <ProgressBar android:id="@+id/catalog_progress" android:layout_width="32dp" android:layout_height="32dp"
+        android:layout_gravity="center" android:layout_marginTop="16dp" android:visibility="gone"
+        android:contentDescription="@string/catalog_loading" android:indeterminateTint="@color/workshop_accent" />
+    <TextView android:id="@+id/catalog_error" style="@style/WorkshopBody"
+        android:layout_marginTop="16dp" android:text="@string/catalog_load_error"
+        android:accessibilityLiveRegion="polite" android:visibility="gone" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/catalog_retry"
+        style="@style/WorkshopSecondaryButton" android:layout_marginTop="12dp"
+        android:text="@string/catalog_retry" android:visibility="gone" />
+</LinearLayout>

@@ -21,11 +21,14 @@ public class ComponentDetailFragment extends BaseCatalogFragment {
 
     @Override public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         binding = FragmentComponentDetailBinding.bind(view);
+        bindCatalogStatus(view);
         bindHeader(binding.screenHeader, R.string.component);
         model.loadComponent(requireArguments().getString(NavigationArguments.COMPONENT_ID));
         // Build rows before Android restores the NestedScrollView's saved position.
         renderComponent(model.getComponent().getValue());
         model.getComponent().observe(getViewLifecycleOwner(), this::renderComponent);
+        model.getLoading().observe(getViewLifecycleOwner(), ignored -> updateNotFound());
+        model.getError().observe(getViewLifecycleOwner(), ignored -> updateNotFound());
     }
 
     private void renderComponent(@Nullable Component component) {
@@ -33,7 +36,7 @@ public class ComponentDetailFragment extends BaseCatalogFragment {
         renderedComponent = component;
         componentRendered = true;
         binding.componentContent.setVisibility(component == null ? View.GONE : View.VISIBLE);
-        binding.componentNotFound.setVisibility(component == null ? View.VISIBLE : View.GONE);
+        updateNotFound();
         if (component == null) {
             return;
         }
@@ -47,6 +50,13 @@ public class ComponentDetailFragment extends BaseCatalogFragment {
         binding.compatibilityTitle.setVisibility(component.getCompatibility().isEmpty() ? View.GONE : View.VISIBLE);
         bindAttributes(binding.specificationsRows, component.getSpecifications());
         bindAttributes(binding.compatibilityRows, component.getCompatibility());
+    }
+
+    private void updateNotFound() {
+        boolean absent = model.getComponent().getValue() == null
+                && !Boolean.TRUE.equals(model.getLoading().getValue())
+                && !Boolean.TRUE.equals(model.getError().getValue());
+        binding.componentNotFound.setVisibility(absent ? View.VISIBLE : View.GONE);
     }
 
     private void bindAttributes(LinearLayout parent, List<ComponentAttribute> attributes) {

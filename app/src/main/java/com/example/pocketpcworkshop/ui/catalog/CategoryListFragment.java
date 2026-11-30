@@ -15,6 +15,7 @@ public class CategoryListFragment extends BaseCatalogFragment {
 
     @Override public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         binding = FragmentCategoriesBinding.bind(view);
+        bindCatalogStatus(view);
         bindHeader(binding.screenHeader, R.string.catalog);
         binding.catalogRows.setLayoutManager(new LinearLayoutManager(requireContext()));
         model.getCategories().observe(getViewLifecycleOwner(), categories -> binding.catalogRows.setAdapter(

@@ -10,7 +10,6 @@ import com.example.pocketpcworkshop.databinding.FragmentComponentDetailBinding;
 import com.example.pocketpcworkshop.databinding.ItemComponentAttributeBinding;
 import com.example.pocketpcworkshop.domain.model.Component;
 import com.example.pocketpcworkshop.domain.model.ComponentAttribute;
-import com.example.pocketpcworkshop.domain.model.ComponentCategory;
 import com.example.pocketpcworkshop.ui.navigation.NavigationArguments;
 import java.util.List;
 
@@ -43,11 +42,7 @@ public class ComponentDetailFragment extends BaseCatalogFragment {
         binding.componentDescription.setText(getString(R.string.catalog_summary,
                 getString(CatalogResources.categoryName(component.getCategory())), component.getManufacturer()));
         binding.componentPrice.setText(CatalogResources.price(requireContext(), component.getMarketPrice()));
-        boolean cpu = component.getCategory() == ComponentCategory.CPU;
-        binding.cpuIllustration.setVisibility(cpu ? View.VISIBLE : View.GONE);
-        binding.componentIllustration.setVisibility(cpu ? View.GONE : View.VISIBLE);
-        binding.componentIllustration.setClipToOutline(true);
-        binding.componentIllustration.setImageResource(CatalogResources.categoryImage(component.getCategory()));
+        binding.componentIllustration.setImageResource(ComponentImages.photo(component));
         binding.specificationsTitle.setVisibility(component.getSpecifications().isEmpty() ? View.GONE : View.VISIBLE);
         binding.compatibilityTitle.setVisibility(component.getCompatibility().isEmpty() ? View.GONE : View.VISIBLE);
         bindAttributes(binding.specificationsRows, component.getSpecifications());

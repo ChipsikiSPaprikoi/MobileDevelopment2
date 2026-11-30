@@ -21,13 +21,11 @@
                 <TextView style="@style/WorkshopText" android:text="@string/game_offer" android:textSize="14sp" android:textStyle="bold"
                     android:textColor="@color/workshop_secondary" android:layout_marginTop="16dp" android:layout_marginBottom="16dp" />
                 <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content">
-                    <FrameLayout android:layout_width="0dp" android:layout_height="0dp" android:background="@drawable/background_component_hero"
+                    <FrameLayout android:layout_width="0dp" android:layout_height="0dp" android:background="@drawable/background_component_photo"
                         app:layout_constraintDimensionRatio="350:264" app:layout_constraintStart_toStartOf="parent"
                         app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent">
-                        <ImageView android:id="@+id/market_cpu_illustration" android:layout_width="match_parent" android:layout_height="match_parent"
-                            android:src="@drawable/market_cpu_hero" android:scaleType="fitXY" android:importantForAccessibility="no" />
-                        <ImageView android:id="@+id/market_illustration" android:layout_width="160dp" android:layout_height="160dp" android:layout_gravity="center"
-                            android:scaleType="fitCenter" android:importantForAccessibility="no" android:visibility="gone" />
+                        <ImageView android:id="@+id/market_illustration" android:layout_width="match_parent" android:layout_height="match_parent"
+                            android:padding="16dp" android:scaleType="fitCenter" android:importantForAccessibility="no" />
                     </FrameLayout>
                 </androidx.constraintlayout.widget.ConstraintLayout>
                 <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"

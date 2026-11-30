@@ -14,17 +14,13 @@
             <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent"
                 android:layout_height="wrap_content" android:layout_marginTop="16dp">
                 <FrameLayout android:layout_width="0dp" android:layout_height="0dp"
-                    android:background="@drawable/background_component_hero"
+                    android:background="@drawable/background_component_photo"
                     app:layout_constraintDimensionRatio="350:196"
                     app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
-                    <ImageView android:id="@+id/cpu_illustration" android:layout_width="match_parent"
-                        android:layout_height="match_parent" android:src="@drawable/cpu_hero"
-                        android:scaleType="fitXY" android:importantForAccessibility="no" />
-                    <ImageView android:id="@+id/component_illustration" android:layout_width="128dp"
-                        android:layout_height="128dp" android:layout_gravity="center"
-                        android:background="@drawable/background_component_image"
-                        android:scaleType="fitCenter" android:importantForAccessibility="no" android:visibility="gone" />
+                    <ImageView android:id="@+id/component_illustration" android:layout_width="match_parent"
+                        android:layout_height="match_parent" android:padding="16dp"
+                        android:scaleType="fitCenter" android:importantForAccessibility="no" />
                 </FrameLayout>
             </androidx.constraintlayout.widget.ConstraintLayout>
             <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"

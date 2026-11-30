@@ -10,6 +10,7 @@ import com.example.pocketpcworkshop.databinding.FragmentMarketplaceBinding;
 import com.example.pocketpcworkshop.domain.game.MarketOffer;
 import com.example.pocketpcworkshop.domain.model.*;
 import com.example.pocketpcworkshop.ui.catalog.CatalogResources;
+import com.example.pocketpcworkshop.ui.catalog.ComponentImages;
 import com.example.pocketpcworkshop.ui.game.*;
 
 public final class MarketplaceFragment extends BaseGameFragment {
@@ -56,10 +57,7 @@ public final class MarketplaceFragment extends BaseGameFragment {
             shownOfferId = offer.getId();
         }
         Component component = offer.getComponent();
-        boolean cpu = component.getCategory() == ComponentCategory.CPU;
-        binding.marketCpuIllustration.setVisibility(cpu ? View.VISIBLE : View.GONE);
-        binding.marketIllustration.setVisibility(cpu ? View.GONE : View.VISIBLE);
-        binding.marketIllustration.setImageResource(CatalogResources.categoryImage(component.getCategory()));
+        binding.marketIllustration.setImageResource(ComponentImages.photo(component));
         binding.offerName.setText(component.getName());
         binding.offerRank.setText(component.getRank().getLabel());
         binding.offerDescription.setText(getString(R.string.catalog_summary,

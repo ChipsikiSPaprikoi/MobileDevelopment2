@@ -21,7 +21,7 @@ public final class RoomGameRepository implements GameRepository {
     private final OrderStore orders;
     public static RoomGameRepository create(Context context,CatalogRepository catalog) {
         PlayerDatabase database=Room.databaseBuilder(context.getApplicationContext(),PlayerDatabase.class,"player-game.db")
-                .addMigrations(PlayerDatabase.MIGRATION_1_2,PlayerDatabase.MIGRATION_2_3).build();
+                .addMigrations(PlayerDatabase.MIGRATION_1_2,PlayerDatabase.MIGRATION_2_3,PlayerDatabase.MIGRATION_3_4).build();
         return new RoomGameRepository(database,catalog,Executors.newSingleThreadExecutor());
     }
     public RoomGameRepository(PlayerDatabase database,CatalogRepository catalog,Executor executor) {

@@ -2,12 +2,12 @@
     <string name="game_header_coins">● %1$s</string>
     <string name="game_offer">Предложение</string>
     <string name="game_offer_price">Цена предложения</string>
-    <string name="game_buy_for">Купить за %1$s монет</string>
+    <string name="game_buy_for">Купить за %1$s PC coin</string>
     <string name="game_buying">Покупка…</string>
     <string name="game_swipe_hint">↑ Свайп вверх — пропустить объявление</string>
     <string name="game_purchase_success">Деталь куплена</string>
     <string name="game_purchase_description">%1$s — добавлено в инвентарь.</string>
-    <string name="game_not_enough_coins">Недостаточно монет для покупки этой детали.</string>
+    <string name="game_not_enough_coins">Недостаточно PC coin для покупки этой детали.</string>
     <string name="game_sign_in_required">Войдите в аккаунт, чтобы совершать покупки.</string>
     <string name="game_empty_catalog">Не удалось подобрать предложение из каталога.</string>
     <string name="game_storage_error">Не удалось загрузить или сохранить игровые данные. Попробуйте ещё раз.</string>

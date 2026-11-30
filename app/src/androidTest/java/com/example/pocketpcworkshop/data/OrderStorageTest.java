@@ -28,7 +28,7 @@ public class OrderStorageTest {
         name="orders-"+UUID.randomUUID()+".db";reopen();
     }
     private void reopen() {
-        db=Room.databaseBuilder(context,PlayerDatabase.class,name).addMigrations(PlayerDatabase.MIGRATION_1_2,PlayerDatabase.MIGRATION_2_3).build();
+        db=Room.databaseBuilder(context,PlayerDatabase.class,name).addMigrations(PlayerDatabase.MIGRATION_1_2,PlayerDatabase.MIGRATION_2_3,PlayerDatabase.MIGRATION_3_4).build();
         repository=new RoomGameRepository(db,catalog,Runnable::run,new GenerateOrderUseCase(CatalogOrderTemplates.create(catalog),new Random(3)));
     }
     @After public void close() { db.close();context.deleteDatabase(name); }
@@ -92,7 +92,7 @@ public class OrderStorageTest {
     PcBuild build = seedBuild("a","pc");
     String orderId = load("a").getOrders().get(0).getId();
     db.getOpenHelper().getWritableDatabase().execSQL(
-            "UPDATE customer_orders SET minimumRamGb=8,budget=50000,experienceReward=60 WHERE orderId=?",new Object[]{orderId});
+            "UPDATE customer_orders SET minimumRamGb=8,budget=?,experienceReward=60 WHERE orderId=?",new Object[]{SalePrice.forMarketValue(build.getMarketValue())+1000,orderId});
     PlayerSnapshot updated = load("a");
     assertEquals(120,updated.findOrder(orderId).getExperienceReward());
     assertEquals(0,updated.getProgress().getTotalExperience());
@@ -118,6 +118,47 @@ public class OrderStorageTest {
         db.getOpenHelper().getWritableDatabase().execSQL("UPDATE customer_orders SET budget=1 WHERE orderId=?",new Object[]{order});
         assertEquals(GameError.ORDER_REQUIREMENTS,sell("a",order,build.getId()).error);PlayerSnapshot after=load("a");
         assertNotNull(after.findBuild(build.getId()));assertEquals(before.getBalance(),after.getBalance());assertEquals(0,after.getProgress().getTotalExperience());
+    }
+    @Test public void versionThreeMigrationPreservesProgressAndHistoryAndRepricesActiveBudgetsOnlyOnce() throws Exception {
+        db.close();context.deleteDatabase(name);
+        String schema;
+        try (java.io.InputStream input=androidx.test.platform.app.InstrumentationRegistry.getInstrumentation().getContext().getAssets().open("schemas/player-db-v3.json")) {
+            java.io.ByteArrayOutputStream bytes=new java.io.ByteArrayOutputStream();byte[] buffer=new byte[4096];int count;
+            while((count=input.read(buffer))!=-1)bytes.write(buffer,0,count);
+            schema=bytes.toString(java.nio.charset.StandardCharsets.UTF_8.name());
+        }
+        org.json.JSONObject definition=new org.json.JSONObject(schema).getJSONObject("database");
+        try(SQLiteDatabase old=context.openOrCreateDatabase(name,Context.MODE_PRIVATE,null)) {
+            org.json.JSONArray entities=definition.getJSONArray("entities");
+            for(int i=0;i<entities.length();i++) {
+                org.json.JSONObject entity=entities.getJSONObject(i);String table=entity.getString("tableName");
+                old.execSQL(entity.getString("createSql").replace("${TABLE_NAME}",table));
+                org.json.JSONArray indices=entity.optJSONArray("indices");
+                if(indices!=null)for(int j=0;j<indices.length();j++)old.execSQL(indices.getJSONObject(j).getString("createSql").replace("${TABLE_NAME}",table));
+            }
+            old.execSQL("CREATE TABLE room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)");
+            old.execSQL("INSERT INTO room_master_table VALUES(42,?)",new Object[]{definition.getString("identityHash")});
+            old.execSQL("INSERT INTO player_accounts VALUES('a',123456,1000)");
+            old.execSQL("INSERT INTO saved_builds VALUES('a','ready',7,123,'C',NULL)");
+            CatalogOrderTemplates.create(catalog).get(0).getParts().forEach((slot,part)->{
+                old.execSQL("INSERT INTO inventory_entries VALUES('a',?,?,100,123)",new Object[]{slot.name(),part.getId()});
+                old.execSQL("INSERT INTO build_parts VALUES('a','ready',?,?)",new Object[]{slot.name(),slot.name()});
+            });
+            old.execSQL("INSERT INTO inventory_entries VALUES('a','free-cpu','amd-ryzen-3-4100',500,123)");
+            old.execSQL("INSERT INTO customer_orders VALUES('a','pending',1,'C',90,40000,NULL,NULL,NULL,NULL,NULL,0,0,0,0,0)");
+            old.execSQL("INSERT INTO customer_orders VALUES('a','done',2,'C',90,40000,NULL,NULL,NULL,'historical-pc','C',6,10000,10500,910,1234)");
+            old.setVersion(3);
+        }
+        reopen();PlayerSnapshot restored=load("a");
+        long expectedBudget=new GenerateOrderUseCase(CatalogOrderTemplates.create(catalog),new Random(1)).budgetForRank(Rank.C);
+        assertTrue(expectedBudget>40000);assertEquals(Long.valueOf(expectedBudget),restored.findOrder("pending").getRequirements().getBudget());
+        assertEquals(Long.valueOf(40000),restored.findOrder("done").getRequirements().getBudget());
+        assertEquals(90,restored.findOrder("done").getReceipt().getExperience());assertEquals(10500,restored.findOrder("done").getReceipt().getCoins());
+        assertEquals(123456,restored.getBalance());assertEquals(1000,restored.getProgress().getTotalExperience());
+        assertEquals(9,restored.findBuild("ready").getParts().size());assertEquals(1,restored.getInventory().size());
+        assertEquals(com.example.pocketpcworkshop.data.catalog.CatalogPriceBook.VERSION,db.players().player("a").priceBookVersion);
+        db.getOpenHelper().getWritableDatabase().execSQL("UPDATE customer_orders SET budget=12345 WHERE orderId='pending'");
+        db.close();reopen();assertEquals(Long.valueOf(12345),load("a").findOrder("pending").getRequirements().getBudget());
     }
     @Test public void versionTwoMigrationPreservesExistingBuildBalanceAndPurchaseOwnership() {
         db.close();context.deleteDatabase(name);Map<ComponentCategory,Component> parts=CatalogOrderTemplates.create(catalog).get(0).getParts();

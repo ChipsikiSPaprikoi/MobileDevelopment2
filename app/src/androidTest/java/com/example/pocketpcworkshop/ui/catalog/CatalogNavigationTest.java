@@ -34,7 +34,7 @@ import static org.junit.Assert.*;
 
 @RunWith(AndroidJUnit4.class)
 public class CatalogNavigationTest {
-    @Test public void allNineCategoriesAndAllNinetyCardsShowTheSelectedData() {
+    @Test public void allNineCategoriesAndAllOneHundredEightyCardsShowTheSelectedData() {
         try (ActivityScenario<MainActivity> scenario = ActivityScenario.launch(MainActivity.class)) {
             AtomicReference<CatalogRepository> reference = new AtomicReference<>();
             scenario.onActivity(activity -> reference.set(((PocketPcApplication) activity.getApplication())
@@ -68,20 +68,22 @@ public class CatalogNavigationTest {
                 pressBack();
                 onView(withId(R.id.screen_title)).check(matches(withText("Каталог")));
             }
-            assertEquals(90, opened);
+            assertEquals(180, opened);
             pressBack();
             onView(withId(R.id.open_catalog)).check(matches(isDisplayed()));
         }
     }
 
-    @Test public void selectedComponentAndBackStackSurviveActivityRecreation() {
+    @Test public void selectedComponentAndBackStackSurviveActivityRecreation() throws Exception {
         try (ActivityScenario<MainActivity> scenario = ActivityScenario.launch(MainActivity.class)) {
             onView(withId(R.id.open_catalog)).perform(click());
             onView(withText("Процессоры")).perform(click());
-            onView(withId(R.id.catalog_rows)).perform(scrollToPosition(3));
-            onView(withText("Intel Core i5-12400F")).perform(click());
+            onView(withId(R.id.catalog_rows)).perform(scrollToPosition(componentPosition(scenario,
+                    ComponentCategory.CPU, "intel-core-i3-12100f")));
+            onView(withText("Intel Core i3-12100F")).perform(click());
+            captureNewComponent();
             scenario.recreate();
-            onView(withId(R.id.component_name)).check(matches(withText("Intel Core i5-12400F")));
+            onView(withId(R.id.component_name)).check(matches(withText("Intel Core i3-12100F")));
             onView(withText("LGA1700")).check(matches(withEffectiveVisibility(Visibility.VISIBLE)));
             pressBack();
             onView(withId(R.id.screen_title)).check(matches(withText("Процессоры")));
@@ -123,7 +125,8 @@ public class CatalogNavigationTest {
             onView(withId(R.id.open_catalog)).perform(click());
             onView(withId(R.id.catalog_rows)).perform(scrollToPosition(7));
             onView(withText("Охлаждение процессора")).perform(click());
-            onView(withId(R.id.catalog_rows)).perform(scrollToPosition(9));
+            onView(withId(R.id.catalog_rows)).perform(scrollToPosition(componentPosition(scenario,
+                    ComponentCategory.COOLER, "corsair-h150i-elite-capellix-xt")));
             AtomicInteger firstPosition = new AtomicInteger();
             onView(withId(R.id.catalog_rows)).check((view, error) -> {
                 if (error != null) throw error;
@@ -153,6 +156,31 @@ public class CatalogNavigationTest {
                 assertEquals(firstPosition.get(), ((LinearLayoutManager) ((RecyclerView) view).getLayoutManager()).findFirstVisibleItemPosition());
             });
         }
+    }
+
+    private static int componentPosition(ActivityScenario<MainActivity> scenario,
+                                         ComponentCategory category, String id) {
+        AtomicInteger position = new AtomicInteger(-1);
+        scenario.onActivity(activity -> {
+            List<Component> parts = ((PocketPcApplication) activity.getApplication())
+                    .getContainer().getCatalogRepository().getComponents(category);
+            for (int i = 0; i < parts.size(); i++) if (parts.get(i).getId().equals(id)) position.set(i);
+        });
+        assertTrue("Missing catalog component: " + id, position.get() >= 0);
+        return position.get();
+    }
+
+    private static void captureNewComponent() throws Exception {
+        androidx.test.platform.app.InstrumentationRegistry.getInstrumentation().waitForIdleSync();
+        android.content.Context context = androidx.test.core.app.ApplicationProvider.getApplicationContext();
+        java.io.File folder = context.getExternalFilesDir("catalog-screenshots");
+        assertNotNull(folder);
+        android.graphics.Bitmap screenshot = androidx.test.platform.app.InstrumentationRegistry
+                .getInstrumentation().getUiAutomation().takeScreenshot();
+        assertNotNull(screenshot);
+        try (java.io.FileOutputStream output = new java.io.FileOutputStream(new java.io.File(folder, "intel-c.png"))) {
+            screenshot.compress(android.graphics.Bitmap.CompressFormat.PNG, 100, output);
+        } finally { screenshot.recycle(); }
     }
 
     private static void checkAttributes(int containerId, List<ComponentAttribute> attributes) {

@@ -1,0 +1,1166 @@
+﻿ПОЛНЫЙ КАТАЛОГ ДЛЯ ИЗОБРАЖЕНИЙ — 180 ПОЗИЦИЙ
+Pocket PC Workshop — 30.11.2026
+Всего позиций: 180
+
+Имена файлов — рекомендации для Android res/drawable: строчные буквы, цифры и подчёркивания.
+Артикул важен: у похожих исполнений могут различаться объём памяти, размеры и внешний вид.
+В приложении пока используются существующие иконки категорий.
+
+ПРОЦЕССОРЫ
+============================================================
+001. AMD Ryzen 3 4100
+Ранг: C
+ID каталога: amd-ryzen-3-4100
+Имя изображения: component_amd_ryzen_3_4100.png
+Производитель / документация: https://www.amd.com/en/newsroom/press-releases/2022-3-15-amd-launches-the-ultimate-gaming-processor-brings.html
+
+002. AMD Ryzen 5 5500
+Ранг: C
+ID каталога: amd-ryzen-5-5500
+Имя изображения: component_amd_ryzen_5_5500.png
+Производитель / документация: https://www.amd.com/en/newsroom/press-releases/2022-3-15-amd-launches-the-ultimate-gaming-processor-brings.html
+
+003. Intel Core i3-12100F
+Ранг: C
+ID каталога: intel-core-i3-12100f
+Имя изображения: component_intel_core_i3_12100f.png
+Производитель / документация: https://www.intel.com/content/www/us/en/products/sku/132223/intel-core-i312100f-processor-12m-cache-up-to-4-30-ghz/specifications.html
+
+004. Intel Pentium Gold G7400
+Ранг: C
+ID каталога: intel-pentium-gold-g7400
+Имя изображения: component_intel_pentium_gold_g7400.png
+Производитель / документация: https://www.intel.com/content/www/us/en/products/sku/219435/intel-pentium-gold-g7400-processor-6m-cache-3-70-ghz/specifications.html
+
+005. AMD Ryzen 5 5600
+Ранг: B
+ID каталога: amd-ryzen-5-5600
+Имя изображения: component_amd_ryzen_5_5600.png
+Производитель / документация: https://www.amd.com/en/newsroom/press-releases/2022-3-15-amd-launches-the-ultimate-gaming-processor-brings.html
+
+006. Intel Core i5-12400F
+Ранг: B
+ID каталога: intel-core-i5-12400f
+Имя изображения: component_intel_core_i5_12400f.png
+Производитель / документация: https://www.intel.com/content/www/us/en/products/sku/134587/intel-core-i512400f-processor-18m-cache-up-to-4-40-ghz/specifications.html
+
+007. AMD Ryzen 5 5600X
+Ранг: B
+ID каталога: amd-ryzen-5-5600x
+Имя изображения: component_amd_ryzen_5_5600x.png
+Производитель / документация: https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-5-5600x.html
+
+008. Intel Core i3-13100F
+Ранг: B
+ID каталога: intel-core-i3-13100f
+Имя изображения: component_intel_core_i3_13100f.png
+Производитель / документация: https://www.intel.com/content/www/us/en/products/sku/230576/intel-core-i313100f-processor-12m-cache-up-to-4-50-ghz/specifications.html
+
+009. AMD Ryzen 7 5700X
+Ранг: A
+ID каталога: amd-ryzen-7-5700x
+Имя изображения: component_amd_ryzen_7_5700x.png
+Производитель / документация: https://www.amd.com/en/newsroom/press-releases/2022-3-15-amd-launches-the-ultimate-gaming-processor-brings.html
+
+010. Intel Core i5-13400F
+Ранг: A
+ID каталога: intel-core-i5-13400f
+Имя изображения: component_intel_core_i5_13400f.png
+Производитель / документация: https://www.intel.com/content/www/us/en/products/sku/230501/intel-core-i513400f-processor-20m-cache-up-to-4-60-ghz/specifications.html
+
+011. AMD Ryzen 7 5700X3D
+Ранг: A
+ID каталога: amd-ryzen-7-5700x3d
+Имя изображения: component_amd_ryzen_7_5700x3d.png
+Производитель / документация: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-7-5700x3d.html
+
+012. Intel Core i5-14400F
+Ранг: A
+ID каталога: intel-core-i5-14400f
+Имя изображения: component_intel_core_i5_14400f.png
+Производитель / документация: https://www.intel.com/content/www/us/en/products/sku/236777/intel-core-i5-processor-14400f-20m-cache-up-to-4-70-ghz/specifications.html
+
+013. AMD Ryzen 7 7800X3D
+Ранг: S
+ID каталога: amd-ryzen-7-7800x3d
+Имя изображения: component_amd_ryzen_7_7800x3d.png
+Производитель / документация: https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7800x3d.html
+
+014. Intel Core i7-14700K
+Ранг: S
+ID каталога: intel-core-i7-14700k
+Имя изображения: component_intel_core_i7_14700k.png
+Производитель / документация: https://www.intel.com/content/www/us/en/products/sku/236783/intel-core-i7-processor-14700k-33m-cache-up-to-5-60-ghz/specifications.html
+
+015. AMD Ryzen 7 7700X
+Ранг: S
+ID каталога: amd-ryzen-7-7700x
+Имя изображения: component_amd_ryzen_7_7700x.png
+Производитель / документация: https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7700x.html
+
+016. Intel Core i7-13700K
+Ранг: S
+ID каталога: intel-core-i7-13700k
+Имя изображения: component_intel_core_i7_13700k.png
+Производитель / документация: https://www.intel.com/content/www/us/en/products/sku/230500/intel-core-i713700k-processor-30m-cache-up-to-5-40-ghz/specifications.html
+
+017. AMD Ryzen 9 7950X3D
+Ранг: S+
+ID каталога: amd-ryzen-9-7950x3d
+Имя изображения: component_amd_ryzen_9_7950x3d.png
+Производитель / документация: https://shop-us-en.amd.com/amd-ryzen-9-7950x3d-processor/
+
+018. Intel Core i9-14900K
+Ранг: S+
+ID каталога: intel-core-i9-14900k
+Имя изображения: component_intel_core_i9_14900k.png
+Производитель / документация: https://www.intel.com/content/www/us/en/products/sku/236773/intel-core-i9-processor-14900k-36m-cache-up-to-6-00-ghz/specifications.html
+
+019. AMD Ryzen 9 7950X
+Ранг: S+
+ID каталога: amd-ryzen-9-7950x
+Имя изображения: component_amd_ryzen_9_7950x.png
+Производитель / документация: https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-9-7950x.html
+
+020. Intel Core i9-13900K
+Ранг: S+
+ID каталога: intel-core-i9-13900k
+Имя изображения: component_intel_core_i9_13900k.png
+Производитель / документация: https://www.intel.com/content/www/us/en/products/sku/230496/intel-core-i913900k-processor-36m-cache-up-to-5-80-ghz/specifications.html
+
+ВИДЕОКАРТЫ
+============================================================
+021. MSI GeForce GTX 1650 D6 VENTUS XS OCV1
+Ранг: C
+ID каталога: msi-gtx-1650-d6-ventus-xs-ocv1
+Имя изображения: component_msi_gtx_1650_d6_ventus_xs_ocv1.png
+Производитель / документация: https://us.msi.com/Graphics-Card/GeForce-GTX-1650-D6-VENTUS-XS-OCV1/Specification
+
+022. Sapphire PULSE Radeon RX 6400
+Ранг: C
+ID каталога: sapphire-pulse-rx-6400
+Имя изображения: component_sapphire_pulse_rx_6400.png
+Производитель / документация: https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-6400-4g-gddr6
+
+023. MSI GeForce GTX 1050 Ti 4GT OC
+Ранг: C
+ID каталога: msi-gtx-1050-ti-4gt-oc
+Имя изображения: component_msi_gtx_1050_ti_4gt_oc.png
+Производитель / документация: https://www.msi.com/Graphics-Card/geforce-gtx-1050-ti-4gt-oc/Specification
+
+024. MSI Radeon RX 6500 XT MECH 2X 4G OC
+Ранг: C
+ID каталога: msi-rx-6500-xt-mech-2x-4g-oc
+Имя изображения: component_msi_rx_6500_xt_mech_2x_4g_oc.png
+Производитель / документация: https://www.msi.com/Graphics-Card/Radeon-RX-6500-XT-MECH-2X-4G-OC/Specification
+
+025. MSI GeForce RTX 3060 VENTUS 2X 12G OC
+Ранг: B
+ID каталога: msi-geforce-rtx-3060
+Имя изображения: component_msi_geforce_rtx_3060.png
+Производитель / документация: https://us.msi.com/Graphics-Card/GeForce-RTX-3060-VENTUS-2X-12G-OC/Specification
+
+026. Sapphire PULSE Radeon RX 6600
+Ранг: B
+ID каталога: sapphire-pulse-rx-6600
+Имя изображения: component_sapphire_pulse_rx_6600.png
+Производитель / документация: https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-6600-8g-gddr6
+
+027. MSI GeForce RTX 3050 VENTUS 2X 8G OC
+Ранг: B
+ID каталога: msi-rtx-3050-ventus-2x-8g-oc
+Имя изображения: component_msi_rtx_3050_ventus_2x_8g_oc.png
+Производитель / документация: https://www.msi.com/Graphics-Card/GeForce-RTX-3050-VENTUS-2X-8G-OC/Specification
+
+028. ASUS Dual Radeon RX 6650 XT OC 8GB
+Ранг: B
+ID каталога: asus-dual-rx-6650-xt-o8g
+Имя изображения: component_asus_dual_rx_6650_xt_o8g.png
+Производитель / документация: https://www.asus.com/uk/motherboards-components/graphics-cards/dual/dual-rx6650xt-o8g/techspec/
+
+029. MSI GeForce RTX 4060 VENTUS 2X BLACK 8G OC
+Ранг: A
+ID каталога: msi-rtx-4060-ventus-2x-black-8g-oc
+Имя изображения: component_msi_rtx_4060_ventus_2x_black_8g_oc.png
+Производитель / документация: https://storage-asset.msi.com/datasheet/vga/us/GeForce-RTX-4060-VENTUS-2X-BLACK-8G-OC.pdf
+
+030. Sapphire PULSE Radeon RX 7600
+Ранг: A
+ID каталога: sapphire-pulse-rx-7600
+Имя изображения: component_sapphire_pulse_rx_7600.png
+Производитель / документация: https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-7600-8g-gddr6
+
+031. MSI GeForce RTX 4060 Ti VENTUS 2X BLACK 8G OC
+Ранг: A
+ID каталога: msi-rtx-4060-ti-ventus-2x-black-8g-oc
+Имя изображения: component_msi_rtx_4060_ti_ventus_2x_black_8g_oc.png
+Производитель / документация: https://www.msi.com/Graphics-Card/GeForce-RTX-4060-Ti-VENTUS-2X-BLACK-8G-OC/Specification
+
+032. SAPPHIRE PULSE Radeon RX 7600 XT 16GB
+Ранг: A
+ID каталога: sapphire-pulse-rx-7600-xt
+Имя изображения: component_sapphire_pulse_rx_7600_xt.png
+Производитель / документация: https://www.sapphiretech.com/en/news/pulse-rx7600-xt-16gb
+
+033. MSI GeForce RTX 4070 SUPER 12G VENTUS 2X OC
+Ранг: S
+ID каталога: msi-rtx-4070-super-ventus-2x-oc
+Имя изображения: component_msi_rtx_4070_super_ventus_2x_oc.png
+Производитель / документация: https://www.msi.com/Graphics-Card/GeForce-RTX-4070-SUPER-12G-VENTUS-2X-OC/Specification
+
+034. Sapphire PULSE Radeon RX 7800 XT
+Ранг: S
+ID каталога: sapphire-pulse-rx-7800-xt
+Имя изображения: component_sapphire_pulse_rx_7800_xt.png
+Производитель / документация: https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-7800-xt-16g-gddr6
+
+035. MSI GeForce RTX 4070 VENTUS 2X 12G OC
+Ранг: S
+ID каталога: msi-rtx-4070-ventus-2x-12g-oc
+Имя изображения: component_msi_rtx_4070_ventus_2x_12g_oc.png
+Производитель / документация: https://www.msi.com/Graphics-Card/GeForce-RTX-4070-VENTUS-2X-12G-OC/Specification
+
+036. SAPPHIRE PULSE Radeon RX 7900 GRE 16GB
+Ранг: S
+ID каталога: sapphire-pulse-rx-7900-gre
+Имя изображения: component_sapphire_pulse_rx_7900_gre.png
+Производитель / документация: https://www.sapphiretech.com/en/news/rx-7900-gre-series
+
+037. MSI GeForce RTX 4090 VENTUS 3X 24G OC
+Ранг: S+
+ID каталога: msi-rtx-4090-ventus-3x-24g-oc
+Имя изображения: component_msi_rtx_4090_ventus_3x_24g_oc.png
+Производитель / документация: https://de.msi.com/Graphics-Card/GeForce-RTX-4090-VENTUS-3X-24G-OC/Specification
+
+038. Sapphire PULSE Radeon RX 7900 XTX
+Ранг: S+
+ID каталога: sapphire-pulse-rx-7900-xtx
+Имя изображения: component_sapphire_pulse_rx_7900_xtx.png
+Производитель / документация: https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-7900-xtx-24g-gddr6
+
+039. MSI GeForce RTX 4080 SUPER 16G VENTUS 3X OC
+Ранг: S+
+ID каталога: msi-rtx-4080-super-ventus-3x-oc
+Имя изображения: component_msi_rtx_4080_super_ventus_3x_oc.png
+Производитель / документация: https://www.msi.com/Graphics-Card/GeForce-RTX-4080-SUPER-16G-VENTUS-3X-OC/Specification
+
+040. SAPPHIRE NITRO+ Radeon RX 7900 XTX Vapor-X 24GB
+Ранг: S+
+ID каталога: sapphire-nitro-rx-7900-xtx-vapor-x
+Имя изображения: component_sapphire_nitro_rx_7900_xtx_vapor_x.png
+Производитель / документация: https://nation.sapphiretech.com/en/consumer/nitro-radeon-rx-7900-xtx-vaporx-24g-gddr6
+
+ОПЕРАТИВНАЯ ПАМЯТЬ
+============================================================
+041. Kingston ValueRAM 4 ГБ DDR4-2666
+Ранг: C
+ID каталога: kingston-valueram-4gb-2666
+Артикул: KVR26N19S6/4
+Имя изображения: component_kingston_valueram_4gb_2666.png
+Производитель / документация: https://www.kingston.com/datasheets/KVR26N19S6_4.pdf
+
+042. Kingston ValueRAM 8 ГБ DDR4-3200
+Ранг: C
+ID каталога: kingston-valueram-8gb-3200
+Артикул: KVR32N22S6/8
+Имя изображения: component_kingston_valueram_8gb_3200.png
+Производитель / документация: https://www.kingston.com/datasheets/KVR32N22S6_8.pdf
+
+043. Crucial 8 ГБ (1×8) DDR4-3200
+Ранг: C
+ID каталога: crucial-8gb-ddr4-3200
+Артикул: CT8G4DFRA32A
+Имя изображения: component_crucial_8gb_ddr4_3200.png
+Производитель / документация: https://www.crucial.com/content/dam/crucial/dram-products/desktop/ddr4/flyer/b2c/crucial-ddr4-desktop-memory-b2c-product-flyer.pdf
+
+044. Kingston FURY Beast 8 ГБ (1×8) DDR4-3200
+Ранг: C
+ID каталога: kingston-fury-beast-8gb-3200
+Артикул: KF432C16BB/8
+Имя изображения: component_kingston_fury_beast_8gb_3200.png
+Производитель / документация: https://www.kingston.com/dataSheets/KF432C16BB_8.pdf
+
+045. Kingston FURY Beast 16 ГБ (2×8) DDR4-3200
+Ранг: B
+ID каталога: kingston-fury-beast
+Артикул: KF432C16BBK2/16
+Имя изображения: component_kingston_fury_beast.png
+Производитель / документация: https://www.kingston.com/datasheets/KF432C16BBK2_16.pdf
+
+046. Kingston FURY Beast 16 ГБ (1×16) DDR4-3200
+Ранг: B
+ID каталога: kingston-fury-beast-16gb-single-3200
+Артикул: KF432C16BB/16
+Имя изображения: component_kingston_fury_beast_16gb_single_3200.png
+Производитель / документация: https://www.kingston.com/datasheets/KF432C16BB_16.pdf
+
+047. Crucial 16 ГБ (2×8) DDR4-3200
+Ранг: B
+ID каталога: crucial-16gb-kit-ddr4-3200
+Артикул: CT2K8G4DFRA32A
+Имя изображения: component_crucial_16gb_kit_ddr4_3200.png
+Производитель / документация: https://www.crucial.com/content/dam/crucial/dram-products/desktop/ddr4/flyer/b2c/crucial-ddr4-desktop-memory-b2c-product-flyer.pdf
+
+048. Corsair Vengeance LPX 16 ГБ (2×8) DDR4-3200
+Ранг: B
+ID каталога: corsair-vengeance-lpx-16gb-3200
+Артикул: CMK16GX4M2B3200C16
+Имя изображения: component_corsair_vengeance_lpx_16gb_3200.png
+Производитель / документация: https://www.corsair.com/us/en/p/memory/cmk16gx4m2b3200c16/vengeancea-lpx-16gb-2-x-8gb-ddr4-dram-3200mhz-c16-memory-kit-black-cmk16gx4m2b3200c16
+
+049. Kingston FURY Beast 32 ГБ DDR4-3600
+Ранг: A
+ID каталога: kingston-fury-beast-32gb-3600
+Артикул: KF436C18BBK2/32
+Имя изображения: component_kingston_fury_beast_32gb_3600.png
+Производитель / документация: https://www.kingston.com/datasheets/KF436C18BBK2_32.pdf
+
+050. Kingston FURY Beast 64 ГБ DDR4-3600
+Ранг: A
+ID каталога: kingston-fury-beast-64gb-3600
+Артикул: KF436C18BBK2/64
+Имя изображения: component_kingston_fury_beast_64gb_3600.png
+Производитель / документация: https://www.kingston.com/datasheets/KF436C18BBK2_64.pdf
+
+051. Corsair Vengeance LPX 32 ГБ (2×16) DDR4-3600
+Ранг: A
+ID каталога: corsair-vengeance-lpx-32gb-3600
+Артикул: CMK32GX4M2D3600C18
+Имя изображения: component_corsair_vengeance_lpx_32gb_3600.png
+Производитель / документация: https://www.corsair.com/ww/en/p/memory/cmk32gx4m2d3600c18/vengeancea-lpx-32gb-2-x-16gb-ddr4-dram-3600mhz-c18-memory-kit-black-cmk32gx4m2d3600c18
+
+052. G.SKILL Ripjaws V 32 ГБ (2×16) DDR4-3600
+Ранг: A
+ID каталога: gskill-ripjaws-v-32gb-3600
+Артикул: F4-3600C18D-32GVK
+Имя изображения: component_gskill_ripjaws_v_32gb_3600.png
+Производитель / документация: https://www.gskill.com/product/165/184/1562833535/F4-3600C18D-32GVK
+
+053. Kingston FURY Beast 32 ГБ DDR5-6000
+Ранг: S
+ID каталога: kingston-fury-beast-32gb-6000
+Артикул: KF560C36BBEK2-32
+Имя изображения: component_kingston_fury_beast_32gb_6000.png
+Производитель / документация: https://www.kingston.com/datasheets/KF560C36BBEK2-32.pdf
+
+054. Kingston FURY Beast 64 ГБ DDR5-6000
+Ранг: S
+ID каталога: kingston-fury-beast-64gb-6000
+Артикул: KF560C36BBEK2-64
+Имя изображения: component_kingston_fury_beast_64gb_6000.png
+Производитель / документация: https://www.kingston.com/datasheets/KF560C36BBEK2-64.pdf
+
+055. Corsair Vengeance 32 ГБ (2×16) DDR5-6000
+Ранг: S
+ID каталога: corsair-vengeance-32gb-ddr5-6000
+Артикул: CMK32GX5M2B6000C36
+Имя изображения: component_corsair_vengeance_32gb_ddr5_6000.png
+Производитель / документация: https://www.corsair.com/us/en/p/memory/cmk32gx5m2b6000c36/vengeance-32gb-2x16gb-ddr5-dram-6000mhz-c36-memory-kit-black-cmk32gx5m2b6000c36
+
+056. G.SKILL Flare X5 32 ГБ (2×16) DDR5-6000
+Ранг: S
+ID каталога: gskill-flare-x5-32gb-6000
+Артикул: F5-6000J3636F16GX2-FX5
+Имя изображения: component_gskill_flare_x5_32gb_6000.png
+Производитель / документация: https://www.gskill.com/specification/165/396/1662622664/F5-6000J3636F16GX2-FX5-Specification
+
+057. Kingston FURY Beast 32 ГБ DDR5-6400
+Ранг: S+
+ID каталога: kingston-fury-beast-32gb-6400
+Артикул: KF564C32BBEK2-32
+Имя изображения: component_kingston_fury_beast_32gb_6400.png
+Производитель / документация: https://www.kingston.com/datasheets/KF564C32BBEK2-32.pdf
+
+058. Kingston FURY Beast 64 ГБ DDR5-6400
+Ранг: S+
+ID каталога: kingston-fury-beast-64gb-6400
+Артикул: KF564C32BBEK2-64
+Имя изображения: component_kingston_fury_beast_64gb_6400.png
+Производитель / документация: https://www.kingston.com/datasheets/KF564C32BBEK2-64.pdf
+
+059. Corsair Dominator Titanium 48 ГБ (2×24) DDR5-7200
+Ранг: S+
+ID каталога: corsair-dominator-titanium-48gb-7200
+Артикул: CMP48GX5M2X7200C36
+Имя изображения: component_corsair_dominator_titanium_48gb_7200.png
+Производитель / документация: https://www.corsair.com/ww/en/p/memory/cmp48gx5m2x7200c36/dominator-titanium-rgb-2x24gb-ddr5-dram-7200mt-s-cl36-intel-xmp-memory-kit-cmp48gx5m2x7200c36
+
+060. G.SKILL Trident Z5 RGB 64 ГБ (2×32) DDR5-6400
+Ранг: S+
+ID каталога: gskill-trident-z5-rgb-64gb-6400
+Артикул: F5-6400J3239G32GX2-TZ5RK
+Имя изображения: component_gskill_trident_z5_rgb_64gb_6400.png
+Производитель / документация: https://www.gskill.com/specification/165/374/1665644504/F5-6400J3239G32GX2-TZ5RK-Specification
+
+МАТЕРИНСКИЕ ПЛАТЫ
+============================================================
+061. MSI A320M-A PRO
+Ранг: C
+ID каталога: msi-a320m-a-pro
+Имя изображения: component_msi_a320m_a_pro.png
+Производитель / документация: https://www.msi.com/Motherboard/A320M-A-PRO/Specification
+
+062. MSI PRO H610M-G DDR4
+Ранг: C
+ID каталога: msi-pro-h610m-g-ddr4
+Имя изображения: component_msi_pro_h610m_g_ddr4.png
+Производитель / документация: https://www.msi.com/Motherboard/PRO-H610M-G-DDR4/Specification
+
+063. MSI A520M-A PRO
+Ранг: C
+ID каталога: msi-a520m-a-pro
+Имя изображения: component_msi_a520m_a_pro.png
+Производитель / документация: https://www.msi.com/Motherboard/A520M-A-PRO/Specification
+
+064. ASUS PRIME H610M-K D4
+Ранг: C
+ID каталога: asus-prime-h610m-k-d4
+Имя изображения: component_asus_prime_h610m_k_d4.png
+Производитель / документация: https://www.asus.com/motherboards-components/motherboards/prime/prime-h610m-k-d4/techspec/
+
+065. MSI B550M PRO-VDH
+Ранг: B
+ID каталога: msi-b550m-pro-vdh
+Имя изображения: component_msi_b550m_pro_vdh.png
+Производитель / документация: https://www.msi.com/Motherboard/B550M-PRO-VDH/Specification
+
+066. ASUS PRIME B450M-A II
+Ранг: B
+ID каталога: asus-prime-b450m-a-ii
+Имя изображения: component_asus_prime_b450m_a_ii.png
+Производитель / документация: https://www.asus.com/us/motherboards-components/motherboards/prime/prime-b450m-a-ii/techspec/
+
+067. GIGABYTE B550M DS3H rev. 1.7
+Ранг: B
+ID каталога: gigabyte-b550m-ds3h-rev-17
+Имя изображения: component_gigabyte_b550m_ds3h_rev_17.png
+Производитель / документация: https://www.gigabyte.com/Motherboard/B550M-DS3H-rev-17/sp
+
+068. MSI PRO B660M-E DDR4
+Ранг: B
+ID каталога: msi-pro-b660m-e-ddr4
+Имя изображения: component_msi_pro_b660m_e_ddr4.png
+Производитель / документация: https://www.msi.com/Motherboard/PRO-B660M-E-DDR4/Specification
+
+069. MSI PRO B760M-A WIFI DDR4
+Ранг: A
+ID каталога: msi-pro-b760m-a-wifi-ddr4
+Имя изображения: component_msi_pro_b760m_a_wifi_ddr4.png
+Производитель / документация: https://jp.msi.com/Motherboard/PRO-B760M-A-WIFI-DDR4/Specification
+
+070. ASUS TUF GAMING B550-PLUS
+Ранг: A
+ID каталога: asus-tuf-gaming-b550-plus
+Имя изображения: component_asus_tuf_gaming_b550_plus.png
+Производитель / документация: https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b550-plus/techspec/
+
+071. MSI B550-A PRO
+Ранг: A
+ID каталога: msi-b550-a-pro
+Имя изображения: component_msi_b550_a_pro.png
+Производитель / документация: https://www.msi.com/Motherboard/B550-A-PRO/Specification
+
+072. GIGABYTE B760M DS3H DDR4
+Ранг: A
+ID каталога: gigabyte-b760m-ds3h-ddr4
+Имя изображения: component_gigabyte_b760m_ds3h_ddr4.png
+Производитель / документация: https://www.gigabyte.com/Motherboard/B760M-DS3H-DDR4-rev-10/sp
+
+073. MSI MAG B650 TOMAHAWK WIFI
+Ранг: S
+ID каталога: msi-mag-b650-tomahawk-wifi
+Имя изображения: component_msi_mag_b650_tomahawk_wifi.png
+Производитель / документация: https://www.msi.com/Motherboard/MAG-B650-TOMAHAWK-WIFI/Specification
+
+074. ASUS TUF GAMING Z790-PLUS WIFI
+Ранг: S
+ID каталога: asus-tuf-gaming-z790-plus-wifi
+Имя изображения: component_asus_tuf_gaming_z790_plus_wifi.png
+Производитель / документация: https://www.asus.com/us/motherboards-components/motherboards/tuf-gaming/tuf-gaming-z790-plus-wifi/techspec/
+
+075. GIGABYTE B650 AORUS ELITE AX V2
+Ранг: S
+ID каталога: gigabyte-b650-aorus-elite-ax-v2
+Имя изображения: component_gigabyte_b650_aorus_elite_ax_v2.png
+Производитель / документация: https://www.gigabyte.com/eu/Motherboard/B650-AORUS-ELITE-AX-V2/sp
+
+076. MSI PRO Z790-P WIFI DDR5
+Ранг: S
+ID каталога: msi-pro-z790-p-wifi
+Имя изображения: component_msi_pro_z790_p_wifi.png
+Производитель / документация: https://www.msi.com/Motherboard/PRO-Z790-P-WIFI/Specification
+
+077. ASUS ROG CROSSHAIR X670E HERO
+Ранг: S+
+ID каталога: asus-rog-crosshair-x670e-hero
+Имя изображения: component_asus_rog_crosshair_x670e_hero.png
+Производитель / документация: https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x670e-hero-model/spec/
+
+078. ASUS ROG MAXIMUS Z790 HERO
+Ранг: S+
+ID каталога: asus-rog-maximus-z790-hero
+Имя изображения: component_asus_rog_maximus_z790_hero.png
+Производитель / документация: https://rog.asus.com/motherboards/rog-maximus/rog-maximus-z790-hero-model/spec/
+
+079. MSI MPG X670E CARBON WIFI
+Ранг: S+
+ID каталога: msi-mpg-x670e-carbon-wifi
+Имя изображения: component_msi_mpg_x670e_carbon_wifi.png
+Производитель / документация: https://www.msi.com/Motherboard/MPG-X670E-CARBON-WIFI/Specification
+
+080. ASUS ROG STRIX Z790-E GAMING WIFI II
+Ранг: S+
+ID каталога: asus-rog-strix-z790-e-gaming-wifi-ii
+Имя изображения: component_asus_rog_strix_z790_e_gaming_wifi_ii.png
+Производитель / документация: https://dlcdnets.asus.com/pub/ASUS/mb/LGA1700/ROG_STRIX_Z790-E_GAMING_WIFI_II/E22929_ROG_STRIX_Z790-E_GAMING_WIFI_II_EM_V3_WEB.pdf
+
+НАКОПИТЕЛИ SSD/HDD
+============================================================
+081. Kingston A400 240 ГБ
+Ранг: C
+ID каталога: kingston-a400-240gb
+Артикул: SA400S37/240G
+Имя изображения: component_kingston_a400_240gb.png
+Производитель / документация: https://www.kingston.com/datasheets/SA400_en.pdf
+
+082. Seagate BarraCuda 1 ТБ
+Ранг: C
+ID каталога: seagate-barracuda-1tb
+Артикул: ST1000DM010
+Имя изображения: component_seagate_barracuda_1tb.png
+Производитель / документация: https://www.seagate.com/www-content/datasheets/pdfs/3-5-barracudaDS1900-11-1806US-en_CA.pdf
+
+083. Kingston A400 480 ГБ
+Ранг: C
+ID каталога: kingston-a400-480gb
+Артикул: SA400S37/480G
+Имя изображения: component_kingston_a400_480gb.png
+Производитель / документация: https://www.kingston.com/en/memory/search
+
+084. Crucial BX500 240 ГБ
+Ранг: C
+ID каталога: crucial-bx500-240gb
+Артикул: CT240BX500SSD1
+Имя изображения: component_crucial_bx500_240gb.png
+Производитель / документация: https://uk.crucial.com/content/dam/crucial/ssd-products/bx500/flyer/b2c/crucial-bx500-b2c-product-flyer-en.pdf
+
+085. Western Digital WD Blue SN570 500 ГБ
+Ранг: B
+ID каталога: wd-blue-sn570-500gb
+Артикул: WDS500G3B0C
+Имя изображения: component_wd_blue_sn570_500gb.png
+Производитель / документация: https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/western-digital/product/internal-drives/wd-blue-nvme-ssd/product-brief-wd-blue-sn570-nvme-ssd.pdf
+
+086. Western Digital WD Blue SN570 1 ТБ
+Ранг: B
+ID каталога: wd-blue-sn570
+Артикул: WDS100T3B0C
+Имя изображения: component_wd_blue_sn570.png
+Производитель / документация: https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/western-digital/product/internal-drives/wd-blue-nvme-ssd/product-brief-wd-blue-sn570-nvme-ssd.pdf
+
+087. WD Green SN350 1 ТБ
+Ранг: B
+ID каталога: wd-green-sn350-1tb
+Артикул: WDS100T3G0C
+Имя изображения: component_wd_green_sn350_1tb.png
+Производитель / документация: https://documents.westerndigital.com/content/dam/doc-library/en_us/assets/public/mywd/download/discover-your-drive-en.pdf
+
+088. Crucial P3 500 ГБ
+Ранг: B
+ID каталога: crucial-p3-500gb
+Артикул: CT500P3SSD8
+Имя изображения: component_crucial_p3_500gb.png
+Производитель / документация: https://www.crucial.com/content/dam/crucial/ssd-products/p3/flyers/b2c/crucial-p3-productflyer-consumer.pdf
+
+089. Samsung 970 EVO Plus 1 ТБ
+Ранг: A
+ID каталога: samsung-970-evo-plus-1tb
+Артикул: MZ-V7S1T0
+Имя изображения: component_samsung_970_evo_plus_1tb.png
+Производитель / документация: https://image.semiconductor.samsung.com/resources/data-sheet/Samsung_NVMe_SSD_970_EVO_Plus_Data_Sheet_Rev.3.0.pdf
+
+090. Samsung 970 EVO Plus 2 ТБ
+Ранг: A
+ID каталога: samsung-970-evo-plus-2tb
+Артикул: MZ-V7S2T0
+Имя изображения: component_samsung_970_evo_plus_2tb.png
+Производитель / документация: https://image.semiconductor.samsung.com/resources/data-sheet/Samsung_NVMe_SSD_970_EVO_Plus_Data_Sheet_Rev.3.0.pdf
+
+091. Samsung 980 1 ТБ
+Ранг: A
+ID каталога: samsung-980-1tb
+Артикул: MZ-V8V1T0BW
+Имя изображения: component_samsung_980_1tb.png
+Производитель / документация: https://www.samsung.com/sec/support/model/MZ-V8V1T0BW/
+
+092. WD Blue SN580 2 ТБ
+Ранг: A
+ID каталога: wd-blue-sn580-2tb
+Артикул: WDS200T3B0E
+Имя изображения: component_wd_blue_sn580_2tb.png
+Производитель / документация: https://documents.westerndigital.com/content/dam/doc-library/en_us/assets/public/western-digital/product/internal-drives/wd-blue-ssd/product-brief-wd-blue-sn580-nvme-ssd.pdf
+
+093. Samsung 990 PRO 1 ТБ
+Ранг: S
+ID каталога: samsung-990-pro-1tb
+Артикул: MZ-V9P1T0
+Имя изображения: component_samsung_990_pro_1tb.png
+Производитель / документация: https://download.semiconductor.samsung.com/resources/brochure/990_PRO_Series_Brouchure_Web_Version_1.0_230509.pdf
+
+094. Samsung 990 PRO 2 ТБ
+Ранг: S
+ID каталога: samsung-990-pro-2tb
+Артикул: MZ-V9P2T0
+Имя изображения: component_samsung_990_pro_2tb.png
+Производитель / документация: https://download.semiconductor.samsung.com/resources/brochure/990_PRO_Series_Brouchure_Web_Version_1.0_230509.pdf
+
+095. Kingston KC3000 1 ТБ
+Ранг: S
+ID каталога: kingston-kc3000-1tb
+Артикул: SKC3000S/1024G
+Имя изображения: component_kingston_kc3000_1tb.png
+Производитель / документация: https://www.kingston.com/datasheets/KC3000_en.pdf
+
+096. Kingston KC3000 2 ТБ
+Ранг: S
+ID каталога: kingston-kc3000-2tb
+Артикул: SKC3000D/2048G
+Имя изображения: component_kingston_kc3000_2tb.png
+Производитель / документация: https://www.kingston.com/unitedkingdom/en/company/press/article/64751
+
+097. Crucial T700 1 ТБ
+Ранг: S+
+ID каталога: crucial-t700-1tb
+Артикул: CT1000T700SSD3
+Имя изображения: component_crucial_t700_1tb.png
+Производитель / документация: https://www.crucial.com/content/dam/crucial/ssd-products/t700/flyers/product/b2c/crucial-t700-b2c-product-flyer-en.pdf
+
+098. Crucial T700 2 ТБ
+Ранг: S+
+ID каталога: crucial-t700-2tb
+Артикул: CT2000T700SSD3
+Имя изображения: component_crucial_t700_2tb.png
+Производитель / документация: https://www.crucial.com/content/dam/crucial/ssd-products/t700/flyers/product/b2c/crucial-t700-b2c-product-flyer-en.pdf
+
+099. Crucial T705 1 ТБ
+Ранг: S+
+ID каталога: crucial-t705-1tb
+Артикул: CT1000T705SSD3
+Имя изображения: component_crucial_t705_1tb.png
+Производитель / документация: https://www.crucial.com/content/dam/crucial/ssd-products/t705/flyers/b2c/crucial-t705-b2c-product-flyer-en.pdf
+
+100. Crucial T705 2 ТБ
+Ранг: S+
+ID каталога: crucial-t705-2tb
+Артикул: CT2000T705SSD3
+Имя изображения: component_crucial_t705_2tb.png
+Производитель / документация: https://www.crucial.com/content/dam/crucial/ssd-products/t705/flyers/b2c/crucial-t705-b2c-product-flyer-en.pdf
+
+БЛОКИ ПИТАНИЯ
+============================================================
+101. DeepCool PF400
+Ранг: C
+ID каталога: deepcool-pf400
+Имя изображения: component_deepcool_pf400.png
+Производитель / документация: https://global.deepcool.com/products/PowerSupplyUnits/powersupplyunits/2021/15142.shtml
+
+102. MSI MAG A550BN
+Ранг: C
+ID каталога: msi-mag-a550bn
+Имя изображения: component_msi_mag_a550bn.png
+Производитель / документация: https://www.msi.com/Power-Supply/MAG-A550BN/Specification
+
+103. DeepCool PF450
+Ранг: C
+ID каталога: deepcool-pf450
+Артикул: R-PF450D-HA0B-EU
+Имя изображения: component_deepcool_pf450.png
+Производитель / документация: https://global.deepcool.com/products/PowerSupplyUnits/powersupplyunits/2021/15141.shtml
+
+104. DeepCool PF500
+Ранг: C
+ID каталога: deepcool-pf500
+Артикул: R-PF500D-HA0B-EU
+Имя изображения: component_deepcool_pf500.png
+Производитель / документация: https://global.deepcool.com/products/PowerSupplyUnits/powersupplyunits/PF500D-230V-Power-Supply-Unit/2021/15140.shtml
+
+105. Corsair CX650 (CP-9020278)
+Ранг: B
+ID каталога: corsair-cx650
+Имя изображения: component_corsair_cx650.png
+Производитель / документация: https://www.corsair.com/ww/pl/p/psu/cp-9020278-ww/cx-series-cx650-650-watt-80-plus-bronze-atx-power-supply-ww-cp-9020278-ww
+
+106. Corsair CX750 (CP-9020279)
+Ранг: B
+ID каталога: corsair-cx750
+Имя изображения: component_corsair_cx750.png
+Производитель / документация: https://www.corsair.com/pl/pl/p/psu/cp-9020279-eu/cx-series-cx750-750-watt-80-plus-bronze-atx-power-supply-eu-cp-9020279-eu
+
+107. Corsair CX550
+Ранг: B
+ID каталога: corsair-cx550
+Артикул: CP-9020277-EU
+Имя изображения: component_corsair_cx550.png
+Производитель / документация: https://www.corsair.com/eu/en/p/psu/cp-9020277-eu/cx-series-cx550-550-watt-80-plus-bronze-atx-power-supply-eu-cp-9020277-eu
+
+108. MSI MAG A650BN
+Ранг: B
+ID каталога: msi-mag-a650bn
+Артикул: MAG A650BN
+Имя изображения: component_msi_mag_a650bn.png
+Производитель / документация: https://www.msi.com/Power-Supply/MAG-A650BN/Specification
+
+109. Corsair RM750e (2025)
+Ранг: A
+ID каталога: corsair-rm750e-2025
+Имя изображения: component_corsair_rm750e_2025.png
+Производитель / документация: https://www.corsair.com/us/en/explorer/diy-builder/power-supply-units/corsair-rme-series-2025/
+
+110. Corsair RM850e (2025)
+Ранг: A
+ID каталога: corsair-rm850e-2025
+Имя изображения: component_corsair_rm850e_2025.png
+Производитель / документация: https://www.corsair.com/us/en/explorer/diy-builder/power-supply-units/corsair-rme-series-2025/
+
+111. MSI MAG A750GL PCIE5
+Ранг: A
+ID каталога: msi-mag-a750gl-pcie5
+Артикул: MAG A750GL PCIE5
+Имя изображения: component_msi_mag_a750gl_pcie5.png
+Производитель / документация: https://www.msi.com/Power-Supply/MAG-A750GL-PCIE5/Specification
+
+112. MSI MAG A850GL PCIE5
+Ранг: A
+ID каталога: msi-mag-a850gl-pcie5
+Артикул: MAG A850GL PCIE5
+Имя изображения: component_msi_mag_a850gl_pcie5.png
+Производитель / документация: https://www.msi.com/Power-Supply/MAG-A850GL-PCIE5/Specification
+
+113. Corsair RM850x (2024)
+Ранг: S
+ID каталога: corsair-rm850x-2024
+Имя изображения: component_corsair_rm850x_2024.png
+Производитель / документация: https://www.corsair.com/newsroom/press-release/corsair-updates-popular-rmx-series-low-noise-power-supplies-with-atx-3-1-compliance-and-native-atx-12v-2x6-connector
+
+114. Corsair RM1000x (2024)
+Ранг: S
+ID каталога: corsair-rm1000x-2024
+Имя изображения: component_corsair_rm1000x_2024.png
+Производитель / документация: https://www.corsair.com/newsroom/press-release/corsair-updates-popular-rmx-series-low-noise-power-supplies-with-atx-3-1-compliance-and-native-atx-12v-2x6-connector
+
+115. be quiet! Pure Power 12 M 850W
+Ранг: S
+ID каталога: bequiet-pure-power-12-m-850w
+Артикул: BN344
+Имя изображения: component_bequiet_pure_power_12_m_850w.png
+Производитель / документация: https://www.bequiet.com/en/powersupply/4067
+
+116. be quiet! Pure Power 12 M 1000W
+Ранг: S
+ID каталога: bequiet-pure-power-12-m-1000w
+Артикул: BN345
+Имя изображения: component_bequiet_pure_power_12_m_1000w.png
+Производитель / документация: https://www.bequiet.com/en/powersupply/4066
+
+117. Corsair HX1200i (2025)
+Ранг: S+
+ID каталога: corsair-hx1200i-2025
+Имя изображения: component_corsair_hx1200i_2025.png
+Производитель / документация: https://www.corsair.com/us/en/explorer/diy-builder/power-supply-units/corsair-hxi-series-2025/
+
+118. Corsair HX1500i (2025)
+Ранг: S+
+ID каталога: corsair-hx1500i-2025
+Имя изображения: component_corsair_hx1500i_2025.png
+Производитель / документация: https://www.corsair.com/us/en/explorer/diy-builder/power-supply-units/corsair-hxi-series-2025/
+
+119. be quiet! Straight Power 12 1200W
+Ранг: S+
+ID каталога: bequiet-straight-power-12-1200w
+Артикул: BN339
+Имя изображения: component_bequiet_straight_power_12_1200w.png
+Производитель / документация: https://www.bequiet.com/en/powersupply/4105
+
+120. be quiet! Straight Power 12 1500W
+Ранг: S+
+ID каталога: bequiet-straight-power-12-1500w
+Артикул: BN340
+Имя изображения: component_bequiet_straight_power_12_1500w.png
+Производитель / документация: https://www.bequiet.com/en/powersupply/4106
+
+КОРПУСА
+============================================================
+121. DeepCool MATREXX 40
+Ранг: C
+ID каталога: deepcool-matrexx-40
+Имя изображения: component_deepcool_matrexx_40.png
+Производитель / документация: https://global.deepcool.com/products/Cases/fulltowercases/2021/11876.shtml
+
+122. Zalman T6
+Ранг: C
+ID каталога: zalman-t6
+Имя изображения: component_zalman_t6.png
+Производитель / документация: https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=133
+
+123. DeepCool MATREXX 50
+Ранг: C
+ID каталога: deepcool-matrexx-50
+Имя изображения: component_deepcool_matrexx_50.png
+Производитель / документация: https://www.deepcool.com/download/pdf/MATREXX_50_Installation.pdf
+
+124. Zalman S2
+Ранг: C
+ID каталога: zalman-s2
+Имя изображения: component_zalman_s2.png
+Производитель / документация: https://www.zalman.com/US/Product/ProductDetail.do
+
+125. DeepCool CC560
+Ранг: B
+ID каталога: deepcool-cc560
+Имя изображения: component_deepcool_cc560.png
+Производитель / документация: https://ru.deepcool.com/products/Cases/CC560-Mid-Tower-ATX-PC-Case/2021/15236.shtml
+
+126. Montech AIR 100 LITE
+Ранг: B
+ID каталога: montech-air-100-lite
+Имя изображения: component_montech_air_100_lite.png
+Производитель / документация: https://www.montechpc.com/air-100-lite
+
+127. Montech X3 Mesh
+Ранг: B
+ID каталога: montech-x3-mesh
+Имя изображения: component_montech_x3_mesh.png
+Производитель / документация: https://www.montechpc.com/x3-mesh
+
+128. DeepCool MACUBE 110
+Ранг: B
+ID каталога: deepcool-macube-110
+Имя изображения: component_deepcool_macube_110.png
+Производитель / документация: https://global.deepcool.com/products/Cases/fulltowercases/2020/4670.shtml
+
+129. Corsair 4000D AIRFLOW
+Ранг: A
+ID каталога: corsair-4000d-airflow
+Имя изображения: component_corsair_4000d_airflow.png
+Производитель / документация: https://assets.corsair.com/image/upload/v1684779868/corsairmedia/sys_master/productcontent/WW_4000D_4000D_Airflow_QSG_AB.pdf
+
+130. NZXT H5 Flow (2022)
+Ранг: A
+ID каталога: nzxt-h5-flow-2022
+Имя изображения: component_nzxt_h5_flow_2022.png
+Производитель / документация: https://support.nzxt.com/hc/en-us/articles/37734705208347-H5-2022-Series-Specs
+
+131. DeepCool CH560
+Ранг: A
+ID каталога: deepcool-ch560
+Имя изображения: component_deepcool_ch560.png
+Производитель / документация: https://www.deepcool.com/products/Cases/CH560-New-Generation-of-Airflow-Case/2023/17101.shtml
+
+132. Montech AIR 903 MAX
+Ранг: A
+ID каталога: montech-air-903-max
+Имя изображения: component_montech_air_903_max.png
+Производитель / документация: https://www.montechpc.com/air-903-max
+
+133. Fractal Design Meshify 2
+Ранг: S
+ID каталога: fractal-meshify-2
+Имя изображения: component_fractal_meshify_2.png
+Производитель / документация: https://assets.fractal-design.com/files/uxzbxy2o/production/1b5e72d86317371ecfa754c2f99957b7ae3ce173.pdf
+
+134. Lian Li LANCOOL III
+Ранг: S
+ID каталога: lian-li-lancool-iii
+Имя изображения: component_lian_li_lancool_iii.png
+Производитель / документация: https://lian-li.com/product/lancool-iii/
+
+135. NZXT H7 Flow (2022)
+Ранг: S
+ID каталога: nzxt-h7-flow-2022
+Имя изображения: component_nzxt_h7_flow_2022.png
+Производитель / документация: https://support.nzxt.com/hc/en-us/articles/47607864027547-H7-Series-2022-2023-Specs
+
+136. Corsair 5000D AIRFLOW
+Ранг: S
+ID каталога: corsair-5000d-airflow
+Имя изображения: component_corsair_5000d_airflow.png
+Производитель / документация: https://www.corsair.com/us/en/p/pc-cases/cc-9011210-ww/5000d-airflow-tempered-glass-mid-tower-atx-pc-case-black-cc-9011210-ww
+
+137. Lian Li O11 Dynamic EVO XL
+Ранг: S+
+ID каталога: lian-li-o11-dynamic-evo-xl
+Имя изображения: component_lian_li_o11_dynamic_evo_xl.png
+Производитель / документация: https://lian-li.com/pl/product/o11-dynamic-evo-xl/
+
+138. Corsair 7000D AIRFLOW
+Ранг: S+
+ID каталога: corsair-7000d-airflow
+Имя изображения: component_corsair_7000d_airflow.png
+Производитель / документация: https://www.corsair.com/eu/en/p/pc-cases/CC-9011218-WW/7000d-airflow-full-tower-atx-pc-case-black-cc-9011218-ww
+
+139. Fractal Design Meshify 2 XL
+Ранг: S+
+ID каталога: fractal-meshify-2-xl
+Имя изображения: component_fractal_meshify_2_xl.png
+Производитель / документация: https://www.fractal-design.com/products/cases/meshify-series/meshify-2-xl/meshify-2-xl-black-light-tg/
+
+140. be quiet! Dark Base Pro 901
+Ранг: S+
+ID каталога: bequiet-dark-base-pro-901
+Имя изображения: component_bequiet_dark_base_pro_901.png
+Производитель / документация: https://www.bequiet.com/en-us/products/dark-base-pro-901-black
+
+ОХЛАЖДЕНИЕ ПРОЦЕССОРА
+============================================================
+141. ARCTIC Alpine AM4
+Ранг: C
+ID каталога: arctic-alpine-am4
+Имя изображения: component_arctic_alpine_am4.png
+Производитель / документация: https://www.arctic.de/media/5c/dc/84/1585032731/alpine_am4_spec_sheet_german.pdf
+
+142. ARCTIC Alpine 17 CO
+Ранг: C
+ID каталога: arctic-alpine-17-co
+Имя изображения: component_arctic_alpine_17_co.png
+Производитель / документация: https://www.arctic.de/en/Alpine-17-CO/ACALP00041A
+
+143. DeepCool AG200
+Ранг: C
+ID каталога: deepcool-ag200
+Имя изображения: component_deepcool_ag200.png
+Производитель / документация: https://www.deepcool.com/products/Cooling/cpuaircoolers/AG200-Single-Tower-CPU-Cooler-1700-AM5/2022/16203.shtml/
+
+144. ID-COOLING SE-902X
+Ранг: C
+ID каталога: id-cooling-se-902x
+Имя изображения: component_id_cooling_se_902x.png
+Производитель / документация: https://www.idcooling.com/product/detail?id=52&name=SE-902X
+
+145. DeepCool AG400
+Ранг: B
+ID каталога: deepcool-ag400
+Имя изображения: component_deepcool_ag400.png
+Производитель / документация: https://www.deepcool.com/products/Cooling/cpuaircoolers/GAMMAXX-AG400-Single-Tower-CPU-Cooler-1851-1700-AM5/2024/15898.shtml
+
+146. ID-COOLING SE-214-XT
+Ранг: B
+ID каталога: id-cooling-se-214-xt
+Имя изображения: component_id_cooling_se_214_xt.png
+Производитель / документация: https://www.idcooling.com/product/detail?id=271&name=SE-214-XT
+
+147. DeepCool AG300
+Ранг: B
+ID каталога: deepcool-ag300
+Имя изображения: component_deepcool_ag300.png
+Производитель / документация: https://www.deepcool.com/products/Cooling/cpuaircoolers/AG300-Single-Tower-CPU-Cooler-1700-AM5/2022/16202.shtml
+
+148. Thermalright Assassin X 120 Refined SE
+Ранг: B
+ID каталога: thermalright-assassin-x-120-refined-se
+Имя изображения: component_thermalright_assassin_x_120_refined_se.png
+Производитель / документация: https://www.thermalright.com/product/assassin-x-120-refined-se/
+
+149. DeepCool AK400
+Ранг: A
+ID каталога: deepcool-ak400
+Имя изображения: component_deepcool_ak400.png
+Производитель / документация: https://www.deepcool.com/products/Cooling/cpuaircoolers/AK400-Performance-CPU-Cooler/2021/15222.shtml
+
+150. Cooler Master Hyper 212 Halo Black
+Ранг: A
+ID каталога: coolermaster-hyper-212-halo-black
+Имя изображения: component_coolermaster_hyper_212_halo_black.png
+Производитель / документация: https://www.coolermaster.com/en-us/products/hyper-212-halo-black.html
+
+151. DeepCool AK500
+Ранг: A
+ID каталога: deepcool-ak500
+Имя изображения: component_deepcool_ak500.png
+Производитель / документация: https://www.deepcool.com/products/Cooling/cpuaircoolers/AK500-High-Performance-CPU-Cooler/2022/16040.shtml
+
+152. Thermalright Peerless Assassin 120 SE
+Ранг: A
+ID каталога: thermalright-peerless-assassin-120-se
+Имя изображения: component_thermalright_peerless_assassin_120_se.png
+Производитель / документация: https://www.thermalright.com/product/peerless-assassin-120-se/
+
+153. Noctua NH-D15
+Ранг: S
+ID каталога: noctua-nh-d15
+Имя изображения: component_noctua_nh_d15.png
+Производитель / документация: https://cdn.noctua.at/media/noctua_nh_d15_infosheet_en_web.pdf
+
+154. be quiet! Dark Rock Pro 5
+Ранг: S
+ID каталога: bequiet-dark-rock-pro-5
+Имя изображения: component_bequiet_dark_rock_pro_5.png
+Производитель / документация: https://www.bequiet.com/en-eur/products/dark-rock-pro-5
+
+155. DeepCool AK620
+Ранг: S
+ID каталога: deepcool-ak620
+Имя изображения: component_deepcool_ak620.png
+Производитель / документация: https://global.deepcool.com/products/Cooling/cpuaircoolers/AK620-High-Performance-CPU-Cooler-1700-AM5/2021/13067.shtml
+
+156. Thermalright Phantom Spirit 120 SE
+Ранг: S
+ID каталога: thermalright-phantom-spirit-120-se
+Имя изображения: component_thermalright_phantom_spirit_120_se.png
+Производитель / документация: https://www.thermalright.com/product/phantom-spirit-120-se/
+
+157. ARCTIC Liquid Freezer III 360
+Ранг: S+
+ID каталога: arctic-liquid-freezer-iii-360
+Имя изображения: component_arctic_liquid_freezer_iii_360.png
+Производитель / документация: https://www.arctic.de/en/Liquid-Freezer-III-360/ACFRE00136A
+
+158. Corsair iCUE H150i ELITE CAPELLIX XT
+Ранг: S+
+ID каталога: corsair-h150i-elite-capellix-xt
+Имя изображения: component_corsair_h150i_elite_capellix_xt.png
+Производитель / документация: https://www.corsair.com/us/en/p/cpu-coolers/cw-9060070-ww/icue-h150i-elite-capellix-xt-liquid-cpu-cooler
+
+159. ARCTIC Liquid Freezer III 280
+Ранг: S+
+ID каталога: arctic-liquid-freezer-iii-280
+Имя изображения: component_arctic_liquid_freezer_iii_280.png
+Производитель / документация: https://www.arctic.de/en/Liquid-Freezer-III-280/ACFRE00135A
+
+160. NZXT Kraken 360 (2023)
+Ранг: S+
+ID каталога: nzxt-kraken-360-2023
+Имя изображения: component_nzxt_kraken_360_2023.png
+Производитель / документация: https://support.nzxt.com/hc/en-us/articles/47207322896923-Kraken-2023-Specs
+
+КОРПУСНЫЕ ВЕНТИЛЯТОРЫ
+============================================================
+161. ARCTIC P12 PWM
+Ранг: C
+ID каталога: arctic-p12-pwm
+Имя изображения: component_arctic_p12_pwm.png
+Производитель / документация: https://www.arctic.de/media/8c/5d/bd/1693305992/Spec_Sheet_P12_PWM_EN.pdf
+
+162. ARCTIC P14 PWM
+Ранг: C
+ID каталога: arctic-p14-pwm
+Имя изображения: component_arctic_p14_pwm.png
+Производитель / документация: https://www.arctic.de/en/P14-PWM/P14PWM
+
+163. ARCTIC F12 PWM
+Ранг: C
+ID каталога: arctic-f12-pwm
+Артикул: ACFAN00203A
+Имя изображения: component_arctic_f12_pwm.png
+Производитель / документация: https://www.arctic.de/media/07/95/27/1741617898/Spec_Sheet_F12_PWM_5Pack_EN.pdf
+
+164. ARCTIC F14 PWM PST
+Ранг: C
+ID каталога: arctic-f14-pwm-pst
+Артикул: ACFAN00219A
+Имя изображения: component_arctic_f14_pwm_pst.png
+Производитель / документация: https://www.arctic.de/media/40/77/52/1690271547/Spec_Sheet_F14_PWM_PST_EN.pdf
+
+165. be quiet! Pure Wings 3 120mm PWM
+Ранг: B
+ID каталога: bequiet-pure-wings-3-120-pwm
+Имя изображения: component_bequiet_pure_wings_3_120_pwm.png
+Производитель / документация: https://www.bequiet.com/en-eur/products/pure-wings-3-120mm-pwm
+
+166. be quiet! Pure Wings 3 140mm PWM
+Ранг: B
+ID каталога: bequiet-pure-wings-3-140-pwm
+Имя изображения: component_bequiet_pure_wings_3_140_pwm.png
+Производитель / документация: https://www.bequiet.com/en-row/products/pure-wings-3-140mm-pwm
+
+167. be quiet! Pure Wings 2 120mm PWM
+Ранг: B
+ID каталога: bequiet-pure-wings-2-120-pwm
+Артикул: BL039
+Имя изображения: component_bequiet_pure_wings_2_120_pwm.png
+Производитель / документация: https://www.bequiet.com/en/casefans/617/
+
+168. be quiet! Pure Wings 2 140mm PWM
+Ранг: B
+ID каталога: bequiet-pure-wings-2-140-pwm
+Артикул: BL040
+Имя изображения: component_bequiet_pure_wings_2_140_pwm.png
+Производитель / документация: https://bequiet.com/en/casefans/616
+
+169. Noctua NF-P12 redux-1700 PWM
+Ранг: A
+ID каталога: noctua-nf-p12-redux-1700-pwm
+Имя изображения: component_noctua_nf_p12_redux_1700_pwm.png
+Производитель / документация: https://cdn.noctua.at/media/noctua_nf_p12_redux_1700_pwm_infosheet_en_web.pdf
+
+170. Noctua NF-P14s redux-1500 PWM
+Ранг: A
+ID каталога: noctua-nf-p14s-redux-1500-pwm
+Имя изображения: component_noctua_nf_p14s_redux_1500_pwm.png
+Производитель / документация: https://www.noctua.at/en/products/nf-p14s-redux-1500-pwm/specifications
+
+171. be quiet! Shadow Wings 2 120mm PWM
+Ранг: A
+ID каталога: bequiet-shadow-wings-2-120-pwm
+Артикул: BL085
+Имя изображения: component_bequiet_shadow_wings_2_120_pwm.png
+Производитель / документация: https://bequiet.com/en/casefans/1626
+
+172. be quiet! Shadow Wings 2 140mm PWM
+Ранг: A
+ID каталога: bequiet-shadow-wings-2-140-pwm
+Артикул: BL087
+Имя изображения: component_bequiet_shadow_wings_2_140_pwm.png
+Производитель / документация: https://bert.bequiet.com/en/casefans/1625
+
+173. Noctua NF-A12x25 PWM
+Ранг: S
+ID каталога: noctua-nf-a12x25-pwm
+Имя изображения: component_noctua_nf_a12x25_pwm.png
+Производитель / документация: https://cdn.noctua.at/media/noctua_nf_a12x25_pwm_infosheet_en_web.pdf
+
+174. Noctua NF-A14 PWM
+Ранг: S
+ID каталога: noctua-nf-a14-pwm
+Имя изображения: component_noctua_nf_a14_pwm.png
+Производитель / документация: https://www.noctua.at/en/products/nf-a14-pwm/specifications
+
+175. be quiet! Silent Wings 4 120mm PWM
+Ранг: S
+ID каталога: bequiet-silent-wings-4-120-pwm
+Артикул: BL093
+Имя изображения: component_bequiet_silent_wings_4_120_pwm.png
+Производитель / документация: https://www.bequiet.com/en-us/products/silent-wings-4-120mm-pwm
+
+176. be quiet! Silent Wings 4 140mm PWM
+Ранг: S
+ID каталога: bequiet-silent-wings-4-140-pwm
+Артикул: BL096
+Имя изображения: component_bequiet_silent_wings_4_140_pwm.png
+Производитель / документация: https://www.bequiet.com/en-us/products/silent-wings-4-140mm-pwm
+
+177. Noctua NF-A12x25 G2 PWM
+Ранг: S+
+ID каталога: noctua-nf-a12x25-g2-pwm
+Имя изображения: component_noctua_nf_a12x25_g2_pwm.png
+Производитель / документация: https://cdn.noctua.at/media/noctua_nf_a12x25_g2_pwm_infosheet_en_web.pdf
+
+178. Noctua NF-A14x25 G2 PWM
+Ранг: S+
+ID каталога: noctua-nf-a14x25-g2-pwm
+Имя изображения: component_noctua_nf_a14x25_g2_pwm.png
+Производитель / документация: https://www.noctua.at/en/products/nf-a14x25-g2-pwm/specifications
+
+179. be quiet! Silent Wings Pro 4 120mm PWM
+Ранг: S+
+ID каталога: bequiet-silent-wings-pro-4-120-pwm
+Артикул: BL098
+Имя изображения: component_bequiet_silent_wings_pro_4_120_pwm.png
+Производитель / документация: https://www.bequiet.com/en/casefans/3705
+
+180. be quiet! Silent Wings Pro 4 140mm PWM
+Ранг: S+
+ID каталога: bequiet-silent-wings-pro-4-140-pwm
+Артикул: BL099
+Имя изображения: component_bequiet_silent_wings_pro_4_140_pwm.png
+Производитель / документация: https://www.bequiet.com/en-us/products/silent-wings-pro-4-140mm-pwm
+

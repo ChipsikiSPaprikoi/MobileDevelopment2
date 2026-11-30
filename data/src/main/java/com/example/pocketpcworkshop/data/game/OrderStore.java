@@ -6,6 +6,8 @@ import com.example.pocketpcworkshop.domain.orders.*;
 import com.example.pocketpcworkshop.domain.progression.*;
 import com.example.pocketpcworkshop.domain.usecase.orders.*;
 import java.util.*;
+import com.example.pocketpcworkshop.data.catalog.CatalogPriceBook;
+import com.example.pocketpcworkshop.domain.model.Rank;
 /** Runs only inside the repository's database transaction. */
 final class OrderStore {
     private final PlayerDao dao;
@@ -14,6 +16,16 @@ final class OrderStore {
     OrderStore(PlayerDao dao,PlayerSnapshotMapper mapper,GenerateOrderUseCase generate) { this.dao=dao;this.mapper=mapper;this.generate=generate; }
     void ensurePool(String ownerId) {
         PlayerDao.Snapshot raw=dao.load(ownerId);
+        if (raw.player.priceBookVersion != CatalogPriceBook.VERSION) {
+            for (CustomerOrderEntity row : raw.orders) {
+                if (row.completedAt == 0 && row.budget != null) {
+                    row.budget = generate.budgetForRank(Rank.valueOf(row.requiredRank));
+                    dao.updateOrder(row);
+                }
+            }
+            dao.updatePriceBookVersion(ownerId, CatalogPriceBook.VERSION);
+            raw = dao.load(ownerId);
+        }
         List<CustomerOrder> active=new ArrayList<>();
         for(CustomerOrder order:mapper.mapOrders(raw)) if(!order.isCompleted()) active.add(order);
         // Update already-issued active orders without changing past payouts or player EXP.
@@ -39,6 +51,7 @@ final class OrderStore {
         }
     }
     PlayerDao.Snapshot sell(SaleCommand command) {
+        ensurePool(command.getOwnerId());
         PlayerDao.Snapshot raw=dao.load(command.getOwnerId());
         PlayerSnapshot player=mapper.map(raw);
         CustomerOrder order=player.findOrder(command.getOrderId());

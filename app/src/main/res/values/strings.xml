@@ -41,7 +41,7 @@
     <string name="socket">Сокет</string>
     <string name="memory_type">Тип оперативной памяти</string>
     <string name="catalog_summary">%1$s · %2$s</string>
-    <string name="price_coins">%1$s монет</string>
+    <string name="price_coins">%1$s PC coin</string>
     <string name="value_unknown">—</string>
     <string name="component_not_found">Комплектующее не найдено.</string>
     <string name="cores">Ядра</string>
@@ -126,7 +126,7 @@
     <string name="player_initial_coins">● 0</string>
     <string name="profile_initial_level">01</string>
     <string name="profile_initial_experience">0 EXP</string>
-    <string name="profile_initial_coins">0 монет</string>
+    <string name="profile_initial_coins">0 PC coin</string>
     <string name="game_level">Игровой уровень</string>
     <string name="game_currency">Игровая валюта</string>
     <string name="next_level">Следующий уровень</string>

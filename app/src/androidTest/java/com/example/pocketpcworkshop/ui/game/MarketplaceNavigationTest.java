@@ -54,7 +54,7 @@ public class MarketplaceNavigationTest {
             onView(withId(R.id.section_title)).check(matches(withText(R.string.my_components)));
             count(1); capture("inventory");
             onView(withId(R.id.player_header)).perform(click());
-            onView(withId(R.id.profile_coins)).check(matches(withText(GamePresentation.coins(remaining)+" монет")));
+            onView(withId(R.id.profile_coins)).check(matches(withText(GamePresentation.coins(remaining)+" PC coin")));
             capture("profile"); pressBack();
             onView(withId(R.id.market_fragment)).perform(click());
             scrollToOfferEnd(scenario);
@@ -99,7 +99,7 @@ public class MarketplaceNavigationTest {
         }
     }
     @Test public void insufficientFundsShowsWarningWithoutGivingAComponent() throws Exception {
-        app.offerIndex = 19;
+        app.offerIndex = catalogIndex("msi-rtx-4090-ventus-3x-24g-oc");
         app.getGameDatabase().players().load(a);
         app.getGameDatabase().getOpenHelper().getWritableDatabase().execSQL("UPDATE player_accounts SET experience=43500,balance=0 WHERE ownerId=?",new Object[]{a});
         try (ActivityScenario<MainActivity> scenario = ActivityScenario.launch(MainActivity.class)) {
@@ -136,7 +136,7 @@ public class MarketplaceNavigationTest {
         }
     }
     @Test public void longOfferScrollsBeforeUpwardSwipeSkipsIt() {
-        app.offerIndex = 19;
+        app.offerIndex = catalogIndex("msi-rtx-4090-ventus-3x-24g-oc");
         app.getGameDatabase().players().load(a);
         app.getGameDatabase().getOpenHelper().getWritableDatabase().execSQL("UPDATE player_accounts SET experience=43500 WHERE ownerId=?",new Object[]{a});
         try (ActivityScenario<MainActivity> scenario = ActivityScenario.launch(MainActivity.class)) {
@@ -160,6 +160,17 @@ public class MarketplaceNavigationTest {
             onView(withId(R.id.offer_name)).check(matches(isDisplayed()));
             onView(withId(R.id.buy_component)).perform(scrollTo());
         }
+    }
+    private int catalogIndex(String id) {
+        int index = 0;
+        com.example.pocketpcworkshop.domain.repository.CatalogRepository catalog = app.getContainer().getCatalogRepository();
+        for (com.example.pocketpcworkshop.domain.model.ComponentCategory category : catalog.getCategories()) {
+            for (com.example.pocketpcworkshop.domain.model.Component part : catalog.getComponents(category)) {
+                if (part.getId().equals(id)) return index;
+                index++;
+            }
+        }
+        throw new AssertionError("Missing test offer: " + id);
     }
     private void scrollToOfferEnd(ActivityScenario<MainActivity> scenario) {
         scenario.onActivity(activity -> {

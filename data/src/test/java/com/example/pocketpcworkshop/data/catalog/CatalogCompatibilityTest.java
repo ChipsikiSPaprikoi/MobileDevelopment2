@@ -9,7 +9,7 @@ import java.nio.charset.StandardCharsets;
 import java.util.*;
 import static org.junit.Assert.*;
 public class CatalogCompatibilityTest {
-    @Test public void allNinetyProfilesAreCompleteAndRealExampleBuildIsCompatible() throws Exception {
+    @Test public void allOneHundredEightyProfilesAreCompleteAndRealExampleBuildIsCompatible() throws Exception {
         try (InputStream input=getClass().getClassLoader().getResourceAsStream("catalog/components.json")) {
             assertNotNull(input);
             LocalCatalogRepository catalog=new LocalCatalogRepository(new CatalogJsonReader().read(new InputStreamReader(input,StandardCharsets.UTF_8)));

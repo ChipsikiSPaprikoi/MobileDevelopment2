@@ -23,7 +23,7 @@ public class BuildStorageTest {
     private String name;
     @Before public void open() {
         context=ApplicationProvider.getApplicationContext(); name="build-test-"+UUID.randomUUID()+".db";
-        db=Room.databaseBuilder(context,PlayerDatabase.class,name).addMigrations(PlayerDatabase.MIGRATION_1_2,PlayerDatabase.MIGRATION_2_3).build();
+        db=Room.databaseBuilder(context,PlayerDatabase.class,name).addMigrations(PlayerDatabase.MIGRATION_1_2,PlayerDatabase.MIGRATION_2_3,PlayerDatabase.MIGRATION_3_4).build();
     }
     @After public void close() { db.close(); context.deleteDatabase(name); }
     private Map<ComponentCategory,OwnedComponent> seed(String owner) {
@@ -79,7 +79,7 @@ public class BuildStorageTest {
             old.execSQL("INSERT INTO inventory_entries VALUES('existing','old-offer','amd-ryzen-3-4100',4800,123)");
             old.setVersion(1);
         }
-        db=Room.databaseBuilder(context,PlayerDatabase.class,name).addMigrations(PlayerDatabase.MIGRATION_1_2,PlayerDatabase.MIGRATION_2_3).build();
+        db=Room.databaseBuilder(context,PlayerDatabase.class,name).addMigrations(PlayerDatabase.MIGRATION_1_2,PlayerDatabase.MIGRATION_2_3,PlayerDatabase.MIGRATION_3_4).build();
         PlayerDao.Snapshot restored=db.players().load("existing");
         assertEquals(43210,restored.player.balance); assertEquals(1,restored.inventory.size());
         assertEquals("old-offer",restored.inventory.get(0).offerId); assertTrue(restored.builds.isEmpty());

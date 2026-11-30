@@ -1,0 +1,439 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 4,
+    "identityHash": "dc430f02d9843c60f0a1e79f49f401a7",
+    "entities": [
+      {
+        "tableName": "player_accounts",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`ownerId` TEXT NOT NULL, `balance` INTEGER NOT NULL, `experience` INTEGER NOT NULL DEFAULT 0, `priceBookVersion` INTEGER NOT NULL DEFAULT 0, PRIMARY KEY(`ownerId`))",
+        "fields": [
+          {
+            "fieldPath": "ownerId",
+            "columnName": "ownerId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "balance",
+            "columnName": "balance",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "experience",
+            "columnName": "experience",
+            "affinity": "INTEGER",
+            "notNull": true,
+            "defaultValue": "0"
+          },
+          {
+            "fieldPath": "priceBookVersion",
+            "columnName": "priceBookVersion",
+            "affinity": "INTEGER",
+            "notNull": true,
+            "defaultValue": "0"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "ownerId"
+          ]
+        }
+      },
+      {
+        "tableName": "inventory_entries",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`ownerId` TEXT NOT NULL, `offerId` TEXT NOT NULL, `componentId` TEXT NOT NULL, `paidPrice` INTEGER NOT NULL, `purchasedAt` INTEGER NOT NULL, PRIMARY KEY(`ownerId`, `offerId`), FOREIGN KEY(`ownerId`) REFERENCES `player_accounts`(`ownerId`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "ownerId",
+            "columnName": "ownerId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "offerId",
+            "columnName": "offerId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "componentId",
+            "columnName": "componentId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "paidPrice",
+            "columnName": "paidPrice",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "purchasedAt",
+            "columnName": "purchasedAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "ownerId",
+            "offerId"
+          ]
+        },
+        "foreignKeys": [
+          {
+            "table": "player_accounts",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "ownerId"
+            ],
+            "referencedColumns": [
+              "ownerId"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "saved_builds",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`ownerId` TEXT NOT NULL, `buildId` TEXT NOT NULL, `number` INTEGER NOT NULL, `createdAt` INTEGER NOT NULL, `rank` TEXT NOT NULL, `soldOrderId` TEXT, PRIMARY KEY(`ownerId`, `buildId`), FOREIGN KEY(`ownerId`) REFERENCES `player_accounts`(`ownerId`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "ownerId",
+            "columnName": "ownerId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "buildId",
+            "columnName": "buildId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "number",
+            "columnName": "number",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "createdAt",
+            "columnName": "createdAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "rank",
+            "columnName": "rank",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "soldOrderId",
+            "columnName": "soldOrderId",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "ownerId",
+            "buildId"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_saved_builds_ownerId_number",
+            "unique": true,
+            "columnNames": [
+              "ownerId",
+              "number"
+            ],
+            "orders": [],
+            "createSql": "CREATE UNIQUE INDEX IF NOT EXISTS `index_saved_builds_ownerId_number` ON `${TABLE_NAME}` (`ownerId`, `number`)"
+          }
+        ],
+        "foreignKeys": [
+          {
+            "table": "player_accounts",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "ownerId"
+            ],
+            "referencedColumns": [
+              "ownerId"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "build_parts",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`ownerId` TEXT NOT NULL, `buildId` TEXT NOT NULL, `category` TEXT NOT NULL, `offerId` TEXT NOT NULL, PRIMARY KEY(`ownerId`, `buildId`, `category`), FOREIGN KEY(`ownerId`, `buildId`) REFERENCES `saved_builds`(`ownerId`, `buildId`) ON UPDATE NO ACTION ON DELETE CASCADE , FOREIGN KEY(`ownerId`, `offerId`) REFERENCES `inventory_entries`(`ownerId`, `offerId`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "ownerId",
+            "columnName": "ownerId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "buildId",
+            "columnName": "buildId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "category",
+            "columnName": "category",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "offerId",
+            "columnName": "offerId",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "ownerId",
+            "buildId",
+            "category"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_build_parts_ownerId_offerId",
+            "unique": true,
+            "columnNames": [
+              "ownerId",
+              "offerId"
+            ],
+            "orders": [],
+            "createSql": "CREATE UNIQUE INDEX IF NOT EXISTS `index_build_parts_ownerId_offerId` ON `${TABLE_NAME}` (`ownerId`, `offerId`)"
+          }
+        ],
+        "foreignKeys": [
+          {
+            "table": "saved_builds",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "ownerId",
+              "buildId"
+            ],
+            "referencedColumns": [
+              "ownerId",
+              "buildId"
+            ]
+          },
+          {
+            "table": "inventory_entries",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "ownerId",
+              "offerId"
+            ],
+            "referencedColumns": [
+              "ownerId",
+              "offerId"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "customer_orders",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`ownerId` TEXT NOT NULL, `orderId` TEXT NOT NULL, `number` INTEGER NOT NULL, `requiredRank` TEXT NOT NULL, `experienceReward` INTEGER NOT NULL, `budget` INTEGER, `minimumRamGb` INTEGER, `minimumStorageGb` INTEGER, `storageKind` TEXT, `soldBuildId` TEXT, `soldBuildRank` TEXT, `soldBuildNumber` INTEGER NOT NULL, `marketValue` INTEGER NOT NULL, `coins` INTEGER NOT NULL, `experienceBefore` INTEGER NOT NULL, `completedAt` INTEGER NOT NULL, PRIMARY KEY(`ownerId`, `orderId`), FOREIGN KEY(`ownerId`) REFERENCES `player_accounts`(`ownerId`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "ownerId",
+            "columnName": "ownerId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "orderId",
+            "columnName": "orderId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "number",
+            "columnName": "number",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "requiredRank",
+            "columnName": "requiredRank",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "experienceReward",
+            "columnName": "experienceReward",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "budget",
+            "columnName": "budget",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "minimumRamGb",
+            "columnName": "minimumRamGb",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "minimumStorageGb",
+            "columnName": "minimumStorageGb",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "storageKind",
+            "columnName": "storageKind",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "soldBuildId",
+            "columnName": "soldBuildId",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "soldBuildRank",
+            "columnName": "soldBuildRank",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "soldBuildNumber",
+            "columnName": "soldBuildNumber",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "marketValue",
+            "columnName": "marketValue",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "coins",
+            "columnName": "coins",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "experienceBefore",
+            "columnName": "experienceBefore",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "completedAt",
+            "columnName": "completedAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "ownerId",
+            "orderId"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_customer_orders_ownerId_number",
+            "unique": true,
+            "columnNames": [
+              "ownerId",
+              "number"
+            ],
+            "orders": [],
+            "createSql": "CREATE UNIQUE INDEX IF NOT EXISTS `index_customer_orders_ownerId_number` ON `${TABLE_NAME}` (`ownerId`, `number`)"
+          }
+        ],
+        "foreignKeys": [
+          {
+            "table": "player_accounts",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "ownerId"
+            ],
+            "referencedColumns": [
+              "ownerId"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "order_required_parts",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`ownerId` TEXT NOT NULL, `orderId` TEXT NOT NULL, `category` TEXT NOT NULL, `componentId` TEXT NOT NULL, PRIMARY KEY(`ownerId`, `orderId`, `category`), FOREIGN KEY(`ownerId`, `orderId`) REFERENCES `customer_orders`(`ownerId`, `orderId`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "ownerId",
+            "columnName": "ownerId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "orderId",
+            "columnName": "orderId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "category",
+            "columnName": "category",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "componentId",
+            "columnName": "componentId",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "ownerId",
+            "orderId",
+            "category"
+          ]
+        },
+        "foreignKeys": [
+          {
+            "table": "customer_orders",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "ownerId",
+              "orderId"
+            ],
+            "referencedColumns": [
+              "ownerId",
+              "orderId"
+            ]
+          }
+        ]
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, 'dc430f02d9843c60f0a1e79f49f401a7')"
+    ]
+  }
+}

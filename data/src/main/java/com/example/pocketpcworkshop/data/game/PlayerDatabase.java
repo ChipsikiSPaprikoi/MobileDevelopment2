@@ -5,9 +5,14 @@ import androidx.room.*;
 import androidx.room.migration.Migration;
 import androidx.sqlite.db.SupportSQLiteDatabase;
 
-@Database(entities = {PlayerEntity.class, InventoryEntity.class, SavedBuildEntity.class, BuildPartEntity.class, CustomerOrderEntity.class, OrderPartEntity.class}, version = 3, exportSchema = true)
+@Database(entities = {PlayerEntity.class, InventoryEntity.class, SavedBuildEntity.class, BuildPartEntity.class, CustomerOrderEntity.class, OrderPartEntity.class}, version = 4, exportSchema = true)
 public abstract class PlayerDatabase extends RoomDatabase {
     public abstract PlayerDao players();
+    public static final Migration MIGRATION_3_4 = new Migration(3,4) {
+        @Override public void migrate(@NonNull SupportSQLiteDatabase db) {
+            db.execSQL("ALTER TABLE player_accounts ADD COLUMN priceBookVersion INTEGER NOT NULL DEFAULT 0");
+        }
+    };
     public static final Migration MIGRATION_2_3 = new Migration(2,3) {
         @Override public void migrate(@NonNull SupportSQLiteDatabase db) {
             db.execSQL("ALTER TABLE player_accounts ADD COLUMN experience INTEGER NOT NULL DEFAULT 0");

@@ -22,7 +22,7 @@ public class LocalCatalogRepositoryTest {
         }
     }
 
-    @Test public void everyCategoryHasTwoCompleteComponentsOfEveryRank() throws Exception {
+    @Test public void everyCategoryHasFourCompleteComponentsOfEveryRank() throws Exception {
         LocalCatalogRepository repository = new LocalCatalogRepository(readPackagedCatalog());
         Set<String> ids = new HashSet<>();
         assertEquals(9, repository.getCategories().size());
@@ -40,9 +40,9 @@ public class LocalCatalogRepositoryTest {
                 previousRank = component.getRank().ordinal();
                 counts.merge(component.getRank(), 1, Integer::sum);
             }
-            for (Rank rank : Rank.values()) assertEquals(category + ": " + rank, Integer.valueOf(2), counts.get(rank));
+            for (Rank rank : Rank.values()) assertEquals(category + ": " + rank, Integer.valueOf(4), counts.get(rank));
         }
-        assertEquals(90, ids.size());
+        assertEquals(180, ids.size());
     }
 
     @Test public void originalCardIdentifiersStillResolve() throws Exception {

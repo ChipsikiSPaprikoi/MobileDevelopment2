@@ -13,6 +13,11 @@ public final class GenerateOrderUseCase {
         for (Rank rank:Rank.values()) if (!this.templates.containsKey(rank)) throw new IllegalArgumentException("Missing order template: "+rank);
         this.random = random;
     }
+    /** Client budget based on a feasible reference PC and a 20% allowance. */
+    public long budgetForRank(Rank rank) {
+        long price = SalePrice.forMarketValue(templates.get(rank).getMarketValue());
+        return ((price + price / 5 + 999) / 1000) * 1000;
+    }
     public CustomerOrder execute(String ownerId, long number, PlayerProgress progress, List<CustomerOrder> active) {
         Rank maximum = progress.getUnlockedRank();
         boolean needsCurrent = active.stream().noneMatch(o -> !o.isCompleted() && o.getRequirements().getMinimumRank() == maximum);
@@ -31,8 +36,7 @@ public final class GenerateOrderUseCase {
             requested.put(slot,template.getParts().get(slot));
         }
         if (variant==4) {
-            long price=SalePrice.forMarketValue(template.getMarketValue());
-            budget=((price+price/5+999)/1000)*1000;
+            budget=budgetForRank(rank);
         }
         OrderRequirements requirements = new OrderRequirements(rank,budget,ram,storage,kind,requested);
         return new CustomerOrder(UUID.randomUUID().toString(),ownerId,number,requirements,

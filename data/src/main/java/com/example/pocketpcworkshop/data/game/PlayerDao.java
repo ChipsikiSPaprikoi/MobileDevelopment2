@@ -48,6 +48,8 @@ public abstract class PlayerDao {
     protected abstract int markBuildSold(String ownerId,String buildId,String orderId);
     @Query("UPDATE player_accounts SET balance=:balance, experience=:experience WHERE ownerId=:ownerId")
     protected abstract int updateProgress(String ownerId,long balance,long experience);
+    @Query("UPDATE player_accounts SET priceBookVersion=:version WHERE ownerId=:ownerId")
+    protected abstract void updatePriceBookVersion(String ownerId, long version);
     @Update protected abstract void updateOrder(CustomerOrderEntity order);
 
     public static final class Snapshot {
